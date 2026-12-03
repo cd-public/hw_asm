@@ -2,7 +2,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.8.25">
+<meta name="generator" content="quarto-1.6.30">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
@@ -21,9 +21,8 @@ ul.task-list li input[type="checkbox"] {
   vertical-align: middle;
 }
 /* CSS for syntax highlighting */
-html { -webkit-text-size-adjust: 100%; }
 pre > code.sourceCode { white-space: pre; position: relative; }
-pre > code.sourceCode > span { display: inline-block; line-height: 1.25; }
+pre > code.sourceCode > span { line-height: 1.25; }
 pre > code.sourceCode > span:empty { height: 1.2em; }
 .sourceCode { overflow: visible; }
 code.sourceCode > span { color: inherit; text-decoration: inherit; }
@@ -34,7 +33,7 @@ div.sourceCode { overflow: auto; }
 }
 @media print {
 pre > code.sourceCode { white-space: pre-wrap; }
-pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
+pre > code.sourceCode > span { display: inline-block; text-indent: -5em; padding-left: 5em; }
 }
 pre.numberSource code
   { counter-reset: source-line 0; }
@@ -67,17 +66,15 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <meta name="quarto:offset" content="./">
 <link href="./30.html" rel="next">
 <link href="./20.html" rel="prev">
-<script src="site_libs/quarto-html/quarto.js" type="module"></script>
-<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
-<script src="site_libs/quarto-html/axe/axe-check.js" type="module"></script>
+<script src="site_libs/quarto-html/quarto.js"></script>
 <script src="site_libs/quarto-html/popper.min.js"></script>
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="site_libs/quarto-html/anchor.min.js"></script>
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-707d8167ce6003fca903bfe2be84ab7f.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-a4a11d514c7d463668e07712114998e6.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-40a160e28a8c0a8ad2fc184c8ba4238c.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-fc9c1a4fc1048689359919db0170c3de.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="dark">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -120,7 +117,7 @@ const typesetMath = (el) => {
     var macros = [];
     for (var i = 0; i < mathElements.length; i++) {
       var texText = mathElements[i].firstChild;
-      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+      if (mathElements[i].tagName == "SPAN") {
         window.katex.render(texText.data, mathElements[i], {
           displayMode: mathElements[i].classList.contains('display'),
           throwOnError: false,
@@ -138,7 +135,7 @@ window.Quarto = {
 
 </head>
 
-<body class="nav-sidebar floating quarto-light">
+<body class="nav-sidebar floating">
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top">
@@ -161,8 +158,9 @@ window.Quarto = {
 <!-- sidebar -->
   <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto">
     <div class="pt-lg-2 mt-2 text-left sidebar-header">
-      <a href="./index.html" class="sidebar-logo-link">
-      </a>
+    <div class="sidebar-title mb-0 py-0">
+      <a href="./">HW &amp; asm</a> 
+    </div>
       </div>
         <div class="mt-2 flex-shrink-0 align-items-center">
         <div class="sidebar-search">
@@ -379,24 +377,8 @@ window.Quarto = {
   <li><a href="#how" id="toc-how" class="nav-link" data-scroll-target="#how">How?</a></li>
   <li><a href="#recall-transistor-count-1" id="toc-recall-transistor-count-1" class="nav-link" data-scroll-target="#recall-transistor-count-1">Recall: Transistor Count</a></li>
   <li><a href="#boolean-algebra-laws" id="toc-boolean-algebra-laws" class="nav-link" data-scroll-target="#boolean-algebra-laws">Boolean Algebra Laws</a></li>
-  <li><a href="#boolean-algebra-practice" id="toc-boolean-algebra-practice" class="nav-link" data-scroll-target="#boolean-algebra-practice">Boolean Algebra Practice</a></li>
-  <li><a href="#boolean-algebra-practice-1" id="toc-boolean-algebra-practice-1" class="nav-link" data-scroll-target="#boolean-algebra-practice-1">Boolean Algebra Practice</a></li>
-  <li><a href="#comparing-number-of-transistors-used" id="toc-comparing-number-of-transistors-used" class="nav-link" data-scroll-target="#comparing-number-of-transistors-used">Comparing Number of Transistors Used</a></li>
-  <li><a href="#boolean-algebra-practice-2" id="toc-boolean-algebra-practice-2" class="nav-link" data-scroll-target="#boolean-algebra-practice-2">Boolean Algebra Practice</a></li>
-  <li><a href="#boolean-algebra-practice-3" id="toc-boolean-algebra-practice-3" class="nav-link" data-scroll-target="#boolean-algebra-practice-3">Boolean Algebra Practice</a></li>
-  <li><a href="#recall-de-morgans-theorem" id="toc-recall-de-morgans-theorem" class="nav-link" data-scroll-target="#recall-de-morgans-theorem">Recall: De Morgan’s Theorem</a></li>
-  <li><a href="#applying-demorgans" id="toc-applying-demorgans" class="nav-link" data-scroll-target="#applying-demorgans">Applying DeMorgan’s</a></li>
-  <li><a href="#demorgans-practice" id="toc-demorgans-practice" class="nav-link" data-scroll-target="#demorgans-practice">DeMorgan’s Practice</a></li>
-  <li><a href="#demorgans-practice-1" id="toc-demorgans-practice-1" class="nav-link" data-scroll-target="#demorgans-practice-1">DeMorgan’s Practice</a></li>
-  <li><a href="#demorgans-practice-2" id="toc-demorgans-practice-2" class="nav-link" data-scroll-target="#demorgans-practice-2">DeMorgan’s Practice</a></li>
-  <li><a href="#demorgans-practice-3" id="toc-demorgans-practice-3" class="nav-link" data-scroll-target="#demorgans-practice-3">DeMorgan’s Practice</a></li>
-  <li><a href="#can-we-optimize-this" id="toc-can-we-optimize-this" class="nav-link" data-scroll-target="#can-we-optimize-this">Can we optimize this?</a></li>
-  <li><a href="#simplify-the-following-boolean-expression" id="toc-simplify-the-following-boolean-expression" class="nav-link" data-scroll-target="#simplify-the-following-boolean-expression">Simplify the following Boolean expression</a></li>
-  <li><a href="#solution-1" id="toc-solution-1" class="nav-link" data-scroll-target="#solution-1">Solution</a></li>
-  <li><a href="#optimizing-our-gates" id="toc-optimizing-our-gates" class="nav-link" data-scroll-target="#optimizing-our-gates">Optimizing Our Gates</a></li>
-  <li><a href="#recall-our-problem-from-earlier" id="toc-recall-our-problem-from-earlier" class="nav-link" data-scroll-target="#recall-our-problem-from-earlier">Recall: Our Problem from Earlier</a></li>
-  <li><a href="#simplify" id="toc-simplify" class="nav-link" data-scroll-target="#simplify">Simplify?</a></li>
-  <li><a href="#our-problem-from-earlier" id="toc-our-problem-from-earlier" class="nav-link" data-scroll-target="#our-problem-from-earlier">Our Problem from Earlier</a></li>
+  <li><a href="#practice" id="toc-practice" class="nav-link" data-scroll-target="#practice">Practice</a></li>
+  <li><a href="#number-of-transistors" id="toc-number-of-transistors" class="nav-link" data-scroll-target="#number-of-transistors">Number of Transistors</a></li>
   </ul></li>
   </ul>
 <div class="quarto-alternate-formats"><h2>Other Formats</h2><ul><li><a href="21.rjs.html"><i class="bi bi-file-slides"></i>RevealJS</a></li></ul></div></nav>
@@ -1820,8 +1802,8 @@ window.Quarto = {
 <li>In this case: <span class="math inline">\(A_1\overline{B_1}\)</span> captures 4 of 6 cases.</li>
 <li>Other two are:
 <ul>
-<li>$A_0</li>
-<li>$A_1A_0</li>
+<li><span class="math inline">\(A_0\overline{B_1B_0}\)</span></li>
+<li><span class="math inline">\(A_1A_0\overline{B_0}\)</span></li>
 </ul></li>
 <li>That… seems easier!</li>
 </ul></li>
@@ -1901,343 +1883,101 @@ window.Quarto = {
 </tbody>
 </table>
 </section>
-<section id="boolean-algebra-laws" class="level2">
-<h2 class="anchored" data-anchor-id="boolean-algebra-laws">Boolean Algebra Laws</h2>
+<section id="boolean-algebra-laws" class="level2 smaller">
+<h2 class="smaller anchored" data-anchor-id="boolean-algebra-laws">Boolean Algebra Laws</h2>
 <table class="caption-top table">
 <colgroup>
-<col style="width: 20%">
-<col style="width: 14%">
-<col style="width: 5%">
-<col style="width: 24%">
-<col style="width: 5%">
-<col style="width: 5%">
-<col style="width: 24%">
+<col style="width: 23%">
+<col style="width: 38%">
+<col style="width: 38%">
 </colgroup>
 <thead>
 <tr class="header">
-<th></th>
 <th>Name</th>
-<th></th>
 <th>OR Form</th>
-<th></th>
-<th></th>
 <th>AND Form</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
-<td></td>
 <td>Identity</td>
-<td></td>
-<td>A + 0 = A</td>
-<td></td>
-<td></td>
-<td>A · 1 = A</td>
+<td><span class="math inline">\(A + 0 = A\)</span></td>
+<td><span class="math inline">\(A \times 1 = A\)</span></td>
 </tr>
 <tr class="even">
-<td></td>
 <td>Null</td>
-<td></td>
-<td>A + 1 = 1</td>
-<td></td>
-<td></td>
-<td>A · 0 = 0</td>
+<td><span class="math inline">\(A + 1 = 1\)</span></td>
+<td><span class="math inline">\(A \times 0 = 0\)</span></td>
 </tr>
 <tr class="odd">
 <td>Idempotent</td>
-<td></td>
-<td></td>
-<td>A + A = A</td>
-<td></td>
-<td></td>
-<td>A · A = A</td>
+<td><span class="math inline">\(A + A  = A\)</span></td>
+<td><span class="math inline">\(A \times A = A\)</span></td>
 </tr>
 <tr class="even">
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td>ഥ</td>
-<td></td>
-<td>ഥ</td>
-</tr>
-<tr class="odd">
 <td>Complement</td>
-<td></td>
-<td></td>
-<td>A + A = 1</td>
-<td></td>
-<td></td>
-<td>A · A = 0</td>
+<td><span class="math inline">\(A + \overline{A} = 1\)</span></td>
+<td><span class="math inline">\(A \times \overline{A} = 0\)</span></td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td>Commutative</td>
-<td></td>
-<td></td>
-<td>A + B = B + A</td>
-<td></td>
-<td></td>
-<td>A · B = B · A</td>
-</tr>
-</tbody>
-</table>
-<p>Associative (A + B) + C = A + (B + C) (A · B) · C = A · (B · C) Distributive A · (B + C) = (A · B) + (A · C) A + (B · C) = (A + B) · (A + C) ഥ ഥ ഥ ഥ | De Morgan’s | | A | + B | = A · B | A · B | = A + B | | ———– | — | — | —- | ———- | —– | ——— |</p>
-</section>
-<section id="boolean-algebra-practice" class="level2">
-<h2 class="anchored" data-anchor-id="boolean-algebra-practice">Boolean Algebra Practice</h2>
-<p>Using the laws that you have just learned, simplify the following Boolean expression: A · (A + B)</p>
-</section>
-<section id="boolean-algebra-practice-1" class="level2">
-<h2 class="anchored" data-anchor-id="boolean-algebra-practice-1">Boolean Algebra Practice</h2>
-<p>A · (A + B) | | | Name | OR Form | | AND Form | | | —– | — | ———– | ————- | — | ————- | — | | 𝐴𝐴 + | 𝐴𝐵 | Identity | A + 0 = A | | A · 1 = A | | | | | Null | A + 1 = 1 | | A · 0 = 0 | | | 𝐴 + | 𝐴𝐵 | | | | | | | | | Idempotent | A + A = A | | A · A = A | | | 𝐴 1 + | 𝐵 | | | | | | | | | | | ഥ | | ഥ | | | | Complement | A + A = 1 | | A · A = 0 | | | 𝐴 | 1 | | | | | | | | | Commutative | A + B = B + A | | A · B = B · A | | 𝐴 Associative (A + B) + C = A + (B + C) (A · B) · C = A · (B · C) Distributive A · (B + C) = (A · B) + (A · C) A + (B · C) = (A + B) · (A + C) | | | De Morgan’s | A + B | = A ഥ · B ഥ | A · B = A | ഥ + B ഥ | | — | — | ———– | —— | ———— | ——— | ——- | Absorption Law: A · (A + B) = A</p>
-</section>
-<section id="comparing-number-of-transistors-used" class="level2">
-<h2 class="anchored" data-anchor-id="comparing-number-of-transistors-used">Comparing Number of Transistors Used</h2>
-<p>Original Circuit Simplified Circuit Y = A · (A + B) Y = A Number of Transistors = 12 Number of Transistors = 0</p>
-</section>
-<section id="boolean-algebra-practice-2" class="level2">
-<h2 class="anchored" data-anchor-id="boolean-algebra-practice-2">Boolean Algebra Practice</h2>
-<p>Simplify the following Boolean expression: ഥ 𝑩 + 𝑩𝑪 | | Name | OR Form | | AND Form | | | ———– | ——– | ————- | —– | ————- | —– | | | Identity | A + 0 = A | | A · 1 = A | | | | Null | A + 1 = 1 | | A · 0 = 0 | | | Idempotent | | A + A = A | | A · A = A | | | | | | ഥ = 1 | | ഥ = 0 | | Complement | | A + A | | A · A | | | Commutative | | A + B = B + A | | A · B = B · A | | Associative (A + B) + C = A + (B + C) (A · B) · C = A · (B · C) Distributive A · (B + C) = (A · B) + (A · C) A + (B · C) = (A + B) · (A + C) | De Morgan’s | | A + B | = A ഥ · B ഥ | A · B = A | ഥ + B ഥ | | ———– | — | —— | ———— | ——— | ——- | Absorption | | | A · (A + B) = A | | A + (A · B) = A | | | — | — | ————— | — | ————— | — |</p>
-</section>
-<section id="boolean-algebra-practice-3" class="level2">
-<h2 class="anchored" data-anchor-id="boolean-algebra-practice-3">Boolean Algebra Practice</h2>
-<p>ഥ 𝑩 + 𝑩𝑪 | | | | Name | OR Form | | AND Form | | | —– | —– | —- | ———– | ————- | — | ————- | — | | | | | Identity | A + 0 = A | | A · 1 = A | | | | ത | | Null | A + 1 = 1 | | A · 0 = 0 | | | (𝐵 + | 𝐵)(𝐵 | + 𝐶) | | | | | | | | | | Idempotent | A + A = A | | A · A = A | | | (1)(𝐵 | + | 𝐶) | | | | | | | | | | | | ഥ | | ഥ | | | | | Complement | A + A = 1 | | A · A = 0 | | | | 𝐵 + 𝐶 | | | | | | | | | | | Commutative | A + B = B + A | | A · B = B · A | | Associative (A + B) + C = A + (B + C) (A · B) · C = A · (B · C) Distributive A · (B + C) = (A · B) + (A · C) A + (B · C) = (A + B) · (A + C) | | | | De Morgan’s | A + B | = A ഥ · B ഥ | A · B = A | ഥ + B ഥ | | — | — | — | ———– | —— | ———— | ——— | ——- |</p>
-</section>
-<section id="recall-de-morgans-theorem" class="level2">
-<h2 class="anchored" data-anchor-id="recall-de-morgans-theorem">Recall: De Morgan’s Theorem</h2>
-<p>De Morgan’s Theorem: express conjunctions &amp; disjunctions (ANDS, ORS) solely in terms of negation! | | | | | ഥ | ഥ | | | — | — | — | — | — | — | — | | A | + | B | = | A | · B | | | | | | | ഥ | | ഥ | | | AB | | = | A | + | B |</p>
-</section>
-<section id="applying-demorgans" class="level2">
-<h2 class="anchored" data-anchor-id="applying-demorgans">Applying DeMorgan’s</h2>
-<table class="caption-top">
-<thead>
-<tr class="header">
-<th>𝐴𝐵</th>
-<th>+ 𝐶𝐷</th>
-<th></th>
-</tr>
-</thead>
-<tbody>
-</tbody>
-</table>
-<p>■ How would you apply DeMorgan’s to this expression? – We group our terms based on the lowest operator precedence under the bar – The order of operations for Boolean Algebra is NOT, then AND, then OR. Expressions inside brackets are always evaluated first. – In this case, the operator with the lowest precedence is OR (𝐴𝐵)(𝐶𝐷) | ҧ | ത | ҧ ഥ | | —- | —- | —- | | (𝐴 + | 𝐵)(𝐶 | + 𝐷) |</p>
-</section>
-<section id="demorgans-practice" class="level2">
-<h2 class="anchored" data-anchor-id="demorgans-practice">DeMorgan’s Practice</h2>
-<p>ҧ ҧ 𝐴𝐵 + 𝐶 ■ How would you apply DeMorgan’s to this expression?</p>
-</section>
-<section id="demorgans-practice-1" class="level2">
-<h2 class="anchored" data-anchor-id="demorgans-practice-1">DeMorgan’s Practice</h2>
-<p>ҧ ҧ 𝐴𝐵 + 𝐶 ■ How would you apply DeMorgan’s to this expression? ҧ 𝐴𝐵𝐶 ത (𝐴 + 𝐵)𝐶</p>
-</section>
-<section id="demorgans-practice-2" class="level2">
-<h2 class="anchored" data-anchor-id="demorgans-practice-2">DeMorgan’s Practice</h2>
-<p>■ How would you apply DeMorgan’s to this expression? ҧ | 𝐴 + | 𝐵 𝐶 | + 𝐷 | 𝐸 + | 𝐹 + | 𝐺 | | — | — | — | — | — | — |</p>
-</section>
-<section id="demorgans-practice-3" class="level2">
-<h2 class="anchored" data-anchor-id="demorgans-practice-3">DeMorgan’s Practice</h2>
-<p>■ How would you apply DeMorgan’s to this expression? ҧ | 𝐴 | + | 𝐵 | 𝐶 | + | 𝐷 | 𝐸 + | 𝐹 | + | 𝐺 | | — | — | — | — | — | — | — | — | — | —- | | | ҧ | | | | | | | | ҧ | | 𝐴 | + | 𝐵 | 𝐶 | + | 𝐷 | 𝐸 + | 𝐹 | | ∙ 𝐺 | | | ҧ | | | | | | | | ҧ | | ( 𝐴 | + | 𝐵 | + | 𝐶 + | 𝐷 | + 𝐸 | + | 𝐹) | ∙ 𝐺 | | | | ത | | ҧ ഥ | | | | | ҧ | | | (𝐴𝐵 | | + | 𝐶𝐷 | + | 𝐸 + | 𝐹) | ∙ | 𝐺 |</p>
-</section>
-<section id="can-we-optimize-this" class="level2">
-<h2 class="anchored" data-anchor-id="can-we-optimize-this">Can we optimize this?</h2>
-</section>
-<section id="simplify-the-following-boolean-expression" class="level2">
-<h2 class="anchored" data-anchor-id="simplify-the-following-boolean-expression">Simplify the following Boolean expression</h2>
-<table class="caption-top">
-<thead>
-<tr class="header">
-<th>𝐴𝐵𝐶</th>
-<th>+ 𝐴𝐵𝐶</th>
-<th>ҧ + 𝐴𝐶𝐵</th>
-<th>+ 𝐴𝐶𝐵</th>
-<th>+ 𝐴𝐵𝐶 𝐷</th>
-<th>ഥ ഥ +</th>
-<th>𝐴𝐵 ҧ +</th>
-<th>𝐶 ҧ</th>
-</tr>
-</thead>
-<tbody>
-</tbody>
-</table>
-</section>
-<section id="solution-1" class="level2">
-<h2 class="anchored" data-anchor-id="solution-1">Solution</h2>
-<table class="caption-top table">
-<colgroup>
-<col style="width: 5%">
-<col style="width: 5%">
-<col style="width: 8%">
-<col style="width: 5%">
-<col style="width: 5%">
-<col style="width: 5%">
-<col style="width: 7%">
-<col style="width: 5%">
-<col style="width: 5%">
-<col style="width: 5%">
-<col style="width: 8%">
-<col style="width: 7%">
-<col style="width: 8%">
-<col style="width: 12%">
-<col style="width: 5%">
-</colgroup>
-<thead>
-<tr class="header">
-<th></th>
-<th></th>
-<th></th>
-<th></th>
-<th>ҧ</th>
-<th></th>
-<th></th>
-<th></th>
-<th></th>
-<th></th>
-<th></th>
-<th>ഥ</th>
-<th>ഥ</th>
-<th>ҧ</th>
-<th>ҧ</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td>𝐴𝐵𝐶</td>
-<td></td>
-<td>+ 𝐴𝐵𝐶</td>
-<td></td>
-<td>+</td>
-<td>𝐴𝐶𝐵</td>
-<td>+</td>
-<td>𝐴𝐶𝐵</td>
-<td></td>
-<td>+</td>
-<td>𝐴𝐵𝐶 𝐷</td>
-<td></td>
-<td>+</td>
-<td>𝐴𝐵 +</td>
-<td>𝐶</td>
+<td><span class="math inline">\(A + B = B + A\)</span></td>
+<td><span class="math inline">\(A \times B = B \times A\)</span></td>
 </tr>
 <tr class="even">
-<td></td>
-<td></td>
-<td></td>
-<td>ҧ</td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td>ҧ</td>
-<td></td>
+<td>Associative</td>
+<td><span class="math inline">\((A + B) + C = A + (B + C)\)</span></td>
+<td><span class="math inline">\((A \times B) \times C = A \times (B \times C)\)</span></td>
 </tr>
 <tr class="odd">
-<td>𝐴𝐵</td>
-<td>𝐶</td>
-<td>+ 𝐶</td>
-<td>+</td>
-<td>𝐵</td>
-<td>𝐴𝐶</td>
-<td>+</td>
-<td>𝐴𝐶</td>
-<td>+</td>
-<td>𝐴𝐵</td>
-<td>+</td>
-<td>𝐶</td>
-<td>+ 𝐷</td>
-<td>+ (𝐴𝐵)𝐶</td>
-<td></td>
+<td>Distributive</td>
+<td><span class="math inline">\(A \times (B + C) = (A \times B) + (A \times C)\)</span></td>
+<td><span class="math inline">\(A + (B \times C) = (A + B) \times (A + C)\)</span></td>
 </tr>
 <tr class="even">
-<td></td>
-<td>𝐴𝐵</td>
-<td>1</td>
-<td>+</td>
-<td>𝐵</td>
-<td>1</td>
-<td>+ 𝐴𝐵</td>
-<td></td>
-<td>+ 𝐶</td>
-<td>+</td>
-<td>𝐷</td>
-<td>+ (𝐴</td>
-<td>+ 𝐵)𝐶</td>
-<td>ത</td>
-<td></td>
+<td>De Morgan’s</td>
+<td><span class="math inline">\(\overline{A+B} = \overline{A}  \times \overline{B}\)</span></td>
+<td><span class="math inline">\(\overline{A}  \times \overline{B} = \overline{A+B}\)</span></td>
 </tr>
 </tbody>
 </table>
-<p>ത | | | 𝐴𝐵 | + | 𝐵 | + | 𝐴𝐵 | + 𝐶 | + | 𝐷 | + 𝐴𝐶 | | + 𝐵𝐶 | | | | — | — | — | — | — | — | — | — | — | — | —- | — | —- | — | — | ത | | | | 𝐴𝐵 | + | 𝐵 | + 𝐶 | + | 𝐷 | + 𝐴𝐶 | | + 𝐵𝐶 | | | | | — | — | — | — | — | — | — | — | — | —- | — | —- | — | — | — | ത | | | | 𝐵 | 𝐴 + | 1 | + | 𝐶 | 1 + | 𝐴 | + 𝐵𝐶 | | + 𝐷 | | | | — | — | — | — | — | — | — | — | — | — | —- | — | — | — | — | ത | | | | | 𝐵 | 1 | + 𝐶 | 1 | + 𝐵𝐶 | | | + 𝐷 | | | | | — | — | — | — | — | — | — | — | —- | — | — | — | — | — | — | ത | | | | | | 𝐵 | + 𝐶 | + 𝐵𝐶 | | + | 𝐷 | | | | | | — | — | — | — | — | — | — | —- | — | — | — | — | — | — | — | ത | | | | | | 𝐵 | + 𝐶(1 | | + 𝐵) | | + 𝐷 | | | | | | — | — | — | — | — | — | —– | —— | —- | — | — | — | — | — | — | | | | | | | | 𝐵 | + 𝐶(1) | | + | 𝐷 | | | | | | | | | | | | 𝐵 | + 𝐶 | + | 𝐷 | | | | | |</p>
 </section>
-<section id="optimizing-our-gates" class="level2">
-<h2 class="anchored" data-anchor-id="optimizing-our-gates">Optimizing Our Gates</h2>
-<p>Yay! We did it!</p>
+<section id="practice" class="level2">
+<h2 class="anchored" data-anchor-id="practice">Practice</h2>
+<p>Using the laws that you have just learned, simplify the following Boolean expression:</p>
+<p><span class="math display">\[
+A \times (A + B)
+\]</span></p>
 </section>
-<section id="recall-our-problem-from-earlier" class="level2">
-<h2 class="anchored" data-anchor-id="recall-our-problem-from-earlier">Recall: Our Problem from Earlier</h2>
+<section id="number-of-transistors" class="level2">
+<h2 class="anchored" data-anchor-id="number-of-transistors">Number of Transistors</h2>
+<details>
+<p><span class="math display">\[
+A \times (A + B) = A
+\]</span></p>
 <table class="caption-top table">
 <thead>
 <tr class="header">
-<th>A</th>
-<th>A</th>
-<th>B</th>
-<th>B</th>
-<th>Y</th>
-<th></th>
-<th></th>
-<th></th>
+<th>Original</th>
+<th>Simplified</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
-<td>1</td>
-<td>0</td>
-<td>1</td>
-<td>0</td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
+<td>1 by AND (6)</td>
+<td>No AND</td>
 </tr>
-</tbody>
-</table>
-<p>I want to build a circuit that will output 1 if | 0 | 0 | 0 | 0 | 0 | | | | | — | — | — | — | — | — | — | — | A &gt; B, and 0 if A &lt;= B. A and B are both | 0 | 0 | 1 | 0 | 0 | | | | | — | — | — | — | — | — | — | — | two-bit unsigned numbers. | 0 | 0 | 0 | 1 | 0 | | | | | — | — | — | — | — | ———————- | —– | ————– | | 0 | 0 | 1 | 1 | 0 | | | | | | | | | | Additionally, define 𝐴 | and 𝐵 | as the left | | 1 | 0 | 0 | 0 | 1 | | | | | | | | | | | 1 | 1 | | 1 | 0 | 1 | 0 | 0 | bits of A and B, and 𝐴 | and 𝐵 | as the right | | | | | | | | 0 | 0 | bits. | 1 | 0 | 0 | 1 | 1 | | | | | — | — | — | — | — | — | — | — | | 1 | 0 | 1 | 1 | 0 | | | | | 0 | 1 | 0 | 0 | 1 | | | | | 0 | 1 | 1 | 0 | 0 | | | | | 0 | 1 | 0 | 1 | 0 | | | | | 0 | 1 | 1 | 1 | 0 | | | | | 1 | 1 | 0 | 0 | 1 | | | | | 1 | 1 | 1 | 0 | 1 | | | | Is the simplest possible form?? | 1 | 1 | 0 | 1 | 1 | | | | | — | — | — | — | — | — | — | — | | 1 | 1 | 1 | 1 | 0 | | | |</p>
-</section>
-<section id="simplify" class="level2">
-<h2 class="anchored" data-anchor-id="simplify">Simplify?</h2>
-</section>
-<section id="our-problem-from-earlier" class="level2">
-<h2 class="anchored" data-anchor-id="our-problem-from-earlier">Our Problem from Earlier</h2>
-<table class="caption-top table">
-<thead>
-<tr class="header">
-<th>A</th>
-<th>A</th>
-<th>B</th>
-<th>B</th>
-<th>Y</th>
-<th></th>
-<th></th>
-<th></th>
+<tr class="even">
+<td>1 by OR (6)</td>
+<td>No OR</td>
 </tr>
-</thead>
-<tbody>
 <tr class="odd">
-<td>1</td>
-<td>0</td>
-<td>1</td>
-<td>0</td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
+<td>12 total</td>
+<td>0 total</td>
 </tr>
 </tbody>
 </table>
-<p>I want to build a circuit that will output 1 if | 0 | 0 | 0 | 0 | 0 | | | | | — | — | — | — | — | — | — | — | A &gt; B, and 0 if A &lt;= B. A and B are both | 0 | 0 | 1 | 0 | 0 | | | | | — | — | — | — | — | — | — | — | two-bit unsigned numbers. | 0 | 0 | 0 | 1 | 0 | | | | | — | — | — | — | — | ———————- | —– | ————– | | 0 | 0 | 1 | 1 | 0 | | | | | | | | | | Additionally, define 𝐴 | and 𝐵 | as the left | | 1 | 0 | 0 | 0 | 1 | | | | | | | | | | | 1 | 1 | | 1 | 0 | 1 | 0 | 0 | bits of A and B, and 𝐴 | and 𝐵 | as the right | | | | | | | | 0 | 0 | bits. | 1 | 0 | 0 | 1 | 1 | | | | | — | — | — | — | — | — | — | — | | 1 | 0 | 1 | 1 | 0 | | | | | 0 | 1 | 0 | 0 | 1 | | | | | 0 | 1 | 1 | 0 | 1 | | | | | 0 | 1 | 0 | 1 | 0 | | | | | 0 | 1 | 1 | 1 | 0 | | | | | 1 | 1 | 0 | 0 | 1 | | | | | 1 | 1 | 1 | 0 | 1 | | | | | 1 | 1 | 0 | 1 | 1 | | | | | 1 | 1 | 1 | 1 | 0 | | | |</p>
+</details>
 
 
 <!-- -->
@@ -2247,294 +1987,290 @@ window.Quarto = {
 
 </main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
-  window.document.addEventListener("DOMContentLoaded", function (event) {
-    const icon = "";
-    const anchorJS = new window.AnchorJS();
-    anchorJS.options = {
-      placement: 'right',
-      icon: icon
-    };
-    anchorJS.add('.anchored');
-    const isCodeAnnotation = (el) => {
-      for (const clz of el.classList) {
-        if (clz.startsWith('code-annotation-')) {                     
-          return true;
-        }
-      }
-      return false;
+window.document.addEventListener("DOMContentLoaded", function (event) {
+  const toggleBodyColorMode = (bsSheetEl) => {
+    const mode = bsSheetEl.getAttribute("data-mode");
+    const bodyEl = window.document.querySelector("body");
+    if (mode === "dark") {
+      bodyEl.classList.add("quarto-dark");
+      bodyEl.classList.remove("quarto-light");
+    } else {
+      bodyEl.classList.add("quarto-light");
+      bodyEl.classList.remove("quarto-dark");
     }
-    const onCopySuccess = function(e) {
-      // button target
-      const button = e.trigger;
-      // don't keep focus
-      button.blur();
-      // flash "checked"
-      button.classList.add('code-copy-button-checked');
-      var currentTitle = button.getAttribute("title");
-      button.setAttribute("title", "Copied!");
-      let tooltip;
-      if (window.bootstrap) {
-        button.setAttribute("data-bs-toggle", "tooltip");
-        button.setAttribute("data-bs-placement", "left");
-        button.setAttribute("data-bs-title", "Copied!");
-        tooltip = new bootstrap.Tooltip(button, 
-          { trigger: "manual", 
-            customClass: "code-copy-button-tooltip",
-            offset: [0, -8]});
-        tooltip.show();    
-      }
-      setTimeout(function() {
-        if (tooltip) {
-          tooltip.hide();
-          button.removeAttribute("data-bs-title");
-          button.removeAttribute("data-bs-toggle");
-          button.removeAttribute("data-bs-placement");
-        }
-        button.setAttribute("title", currentTitle);
-        button.classList.remove('code-copy-button-checked');
-      }, 1000);
-      // clear code selection
-      e.clearSelection();
+  }
+  const toggleBodyColorPrimary = () => {
+    const bsSheetEl = window.document.querySelector("link#quarto-bootstrap");
+    if (bsSheetEl) {
+      toggleBodyColorMode(bsSheetEl);
     }
-    const getTextToCopy = function(trigger) {
-      const outerScaffold = trigger.parentElement.cloneNode(true);
-      const codeEl = outerScaffold.querySelector('code');
+  }
+  toggleBodyColorPrimary();  
+  const icon = "";
+  const anchorJS = new window.AnchorJS();
+  anchorJS.options = {
+    placement: 'right',
+    icon: icon
+  };
+  anchorJS.add('.anchored');
+  const isCodeAnnotation = (el) => {
+    for (const clz of el.classList) {
+      if (clz.startsWith('code-annotation-')) {                     
+        return true;
+      }
+    }
+    return false;
+  }
+  const onCopySuccess = function(e) {
+    // button target
+    const button = e.trigger;
+    // don't keep focus
+    button.blur();
+    // flash "checked"
+    button.classList.add('code-copy-button-checked');
+    var currentTitle = button.getAttribute("title");
+    button.setAttribute("title", "Copied!");
+    let tooltip;
+    if (window.bootstrap) {
+      button.setAttribute("data-bs-toggle", "tooltip");
+      button.setAttribute("data-bs-placement", "left");
+      button.setAttribute("data-bs-title", "Copied!");
+      tooltip = new bootstrap.Tooltip(button, 
+        { trigger: "manual", 
+          customClass: "code-copy-button-tooltip",
+          offset: [0, -8]});
+      tooltip.show();    
+    }
+    setTimeout(function() {
+      if (tooltip) {
+        tooltip.hide();
+        button.removeAttribute("data-bs-title");
+        button.removeAttribute("data-bs-toggle");
+        button.removeAttribute("data-bs-placement");
+      }
+      button.setAttribute("title", currentTitle);
+      button.classList.remove('code-copy-button-checked');
+    }, 1000);
+    // clear code selection
+    e.clearSelection();
+  }
+  const getTextToCopy = function(trigger) {
+      const codeEl = trigger.previousElementSibling.cloneNode(true);
       for (const childEl of codeEl.children) {
         if (isCodeAnnotation(childEl)) {
           childEl.remove();
         }
       }
       return codeEl.innerText;
-    }
-    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
-      text: getTextToCopy
+  }
+  const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+    text: getTextToCopy
+  });
+  clipboard.on('success', onCopySuccess);
+  if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+    // For code content inside modals, clipBoardJS needs to be initialized with a container option
+    // TODO: Check when it could be a function (https://github.com/zenorocha/clipboard.js/issues/860)
+    const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+      text: getTextToCopy,
+      container: window.document.getElementById('quarto-embedded-source-code-modal')
     });
-    clipboard.on('success', onCopySuccess);
-    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
-      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
-        text: getTextToCopy,
-        container: window.document.getElementById('quarto-embedded-source-code-modal')
-      });
-      clipboardModal.on('success', onCopySuccess);
-    }
-    const viewSource = window.document.getElementById('quarto-view-source') ||
-                       window.document.getElementById('quarto-code-tools-source');
-    if (viewSource) {
-      const sourceUrl = viewSource.getAttribute("data-quarto-source-url");
-      viewSource.addEventListener("click", function(e) {
-        if (sourceUrl) {
-          // rstudio viewer pane
-          if (/\bcapabilities=\b/.test(window.location)) {
-            window.open(sourceUrl);
-          } else {
-            window.location.href = sourceUrl;
-          }
+    clipboardModal.on('success', onCopySuccess);
+  }
+  const viewSource = window.document.getElementById('quarto-view-source') ||
+                     window.document.getElementById('quarto-code-tools-source');
+  if (viewSource) {
+    const sourceUrl = viewSource.getAttribute("data-quarto-source-url");
+    viewSource.addEventListener("click", function(e) {
+      if (sourceUrl) {
+        // rstudio viewer pane
+        if (/\bcapabilities=\b/.test(window.location)) {
+          window.open(sourceUrl);
         } else {
-          const modal = new bootstrap.Modal(document.getElementById('quarto-embedded-source-code-modal'));
-          modal.show();
-        }
-        return false;
-      });
-    }
-    function toggleCodeHandler(show) {
-      return function(e) {
-        const detailsSrc = window.document.querySelectorAll(".cell > details > .sourceCode");
-        for (let i=0; i<detailsSrc.length; i++) {
-          const details = detailsSrc[i].parentElement;
-          if (show) {
-            details.open = true;
-          } else {
-            details.removeAttribute("open");
-          }
-        }
-        const cellCodeDivs = window.document.querySelectorAll(".cell > .sourceCode");
-        const fromCls = show ? "hidden" : "unhidden";
-        const toCls = show ? "unhidden" : "hidden";
-        for (let i=0; i<cellCodeDivs.length; i++) {
-          const codeDiv = cellCodeDivs[i];
-          if (codeDiv.classList.contains(fromCls)) {
-            codeDiv.classList.remove(fromCls);
-            codeDiv.classList.add(toCls);
-          } 
-        }
-        return false;
-      }
-    }
-    const hideAllCode = window.document.getElementById("quarto-hide-all-code");
-    if (hideAllCode) {
-      hideAllCode.addEventListener("click", toggleCodeHandler(false));
-    }
-    const showAllCode = window.document.getElementById("quarto-show-all-code");
-    if (showAllCode) {
-      showAllCode.addEventListener("click", toggleCodeHandler(true));
-    }
-      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
-      var mailtoRegex = new RegExp(/^mailto:/);
-        var filterRegex = new RegExp('/' + window.location.host + '/');
-      var isInternal = (href) => {
-          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
-      }
-      // Inspect non-navigation links and adorn them if external
-     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
-      for (var i=0; i<links.length; i++) {
-        const link = links[i];
-        if (!isInternal(link.href)) {
-          // undo the damage that might have been done by quarto-nav.js in the case of
-          // links that we want to consider external
-          if (link.dataset.originalHref !== undefined) {
-            link.href = link.dataset.originalHref;
-          }
-        }
-      }
-    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
-      const config = {
-        allowHTML: true,
-        maxWidth: 500,
-        delay: 100,
-        arrow: false,
-        appendTo: function(el) {
-            return el.parentElement;
-        },
-        interactive: true,
-        interactiveBorder: 10,
-        theme: 'quarto',
-        placement: 'bottom-start',
-      };
-      if (contentFn) {
-        config.content = contentFn;
-      }
-      if (onTriggerFn) {
-        config.onTrigger = onTriggerFn;
-      }
-      if (onUntriggerFn) {
-        config.onUntrigger = onUntriggerFn;
-      }
-      window.tippy(el, config); 
-    }
-    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
-    for (var i=0; i<noterefs.length; i++) {
-      const ref = noterefs[i];
-      tippyHover(ref, function() {
-        // use id or data attribute instead here
-        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
-        try { href = new URL(href).hash; } catch {}
-        const id = href.replace(/^#\/?/, "");
-        const note = window.document.getElementById(id);
-        if (note) {
-          return note.innerHTML;
-        } else {
-          return "";
-        }
-      });
-    }
-    const xrefs = window.document.querySelectorAll('a.quarto-xref');
-    const processXRef = (id, note) => {
-      // Strip column container classes
-      const stripColumnClz = (el) => {
-        el.classList.remove("page-full", "page-columns");
-        if (el.children) {
-          for (const child of el.children) {
-            stripColumnClz(child);
-          }
-        }
-      }
-      stripColumnClz(note)
-      if (id === null || id.startsWith('sec-')) {
-        // Special case sections, only their first couple elements
-        const container = document.createElement("div");
-        if (note.children && note.children.length > 2) {
-          container.appendChild(note.children[0].cloneNode(true));
-          for (let i = 1; i < note.children.length; i++) {
-            const child = note.children[i];
-            if (child.tagName === "P" && child.innerText === "") {
-              continue;
-            } else {
-              container.appendChild(child.cloneNode(true));
-              break;
-            }
-          }
-          if (window.Quarto?.typesetMath) {
-            window.Quarto.typesetMath(container);
-          }
-          return container.innerHTML
-        } else {
-          if (window.Quarto?.typesetMath) {
-            window.Quarto.typesetMath(note);
-          }
-          return note.innerHTML;
+          window.location.href = sourceUrl;
         }
       } else {
-        // Remove any anchor links if they are present
-        const anchorLink = note.querySelector('a.anchorjs-link');
-        if (anchorLink) {
-          anchorLink.remove();
+        const modal = new bootstrap.Modal(document.getElementById('quarto-embedded-source-code-modal'));
+        modal.show();
+      }
+      return false;
+    });
+  }
+  function toggleCodeHandler(show) {
+    return function(e) {
+      const detailsSrc = window.document.querySelectorAll(".cell > details > .sourceCode");
+      for (let i=0; i<detailsSrc.length; i++) {
+        const details = detailsSrc[i].parentElement;
+        if (show) {
+          details.open = true;
+        } else {
+          details.removeAttribute("open");
         }
+      }
+      const cellCodeDivs = window.document.querySelectorAll(".cell > .sourceCode");
+      const fromCls = show ? "hidden" : "unhidden";
+      const toCls = show ? "unhidden" : "hidden";
+      for (let i=0; i<cellCodeDivs.length; i++) {
+        const codeDiv = cellCodeDivs[i];
+        if (codeDiv.classList.contains(fromCls)) {
+          codeDiv.classList.remove(fromCls);
+          codeDiv.classList.add(toCls);
+        } 
+      }
+      return false;
+    }
+  }
+  const hideAllCode = window.document.getElementById("quarto-hide-all-code");
+  if (hideAllCode) {
+    hideAllCode.addEventListener("click", toggleCodeHandler(false));
+  }
+  const showAllCode = window.document.getElementById("quarto-show-all-code");
+  if (showAllCode) {
+    showAllCode.addEventListener("click", toggleCodeHandler(true));
+  }
+    var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+    var mailtoRegex = new RegExp(/^mailto:/);
+      var filterRegex = new RegExp('/' + window.location.host + '/');
+    var isInternal = (href) => {
+        return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+    }
+    // Inspect non-navigation links and adorn them if external
+ 	var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+    for (var i=0; i<links.length; i++) {
+      const link = links[i];
+      if (!isInternal(link.href)) {
+        // undo the damage that might have been done by quarto-nav.js in the case of
+        // links that we want to consider external
+        if (link.dataset.originalHref !== undefined) {
+          link.href = link.dataset.originalHref;
+        }
+      }
+    }
+  function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+    const config = {
+      allowHTML: true,
+      maxWidth: 500,
+      delay: 100,
+      arrow: false,
+      appendTo: function(el) {
+          return el.parentElement;
+      },
+      interactive: true,
+      interactiveBorder: 10,
+      theme: 'quarto',
+      placement: 'bottom-start',
+    };
+    if (contentFn) {
+      config.content = contentFn;
+    }
+    if (onTriggerFn) {
+      config.onTrigger = onTriggerFn;
+    }
+    if (onUntriggerFn) {
+      config.onUntrigger = onUntriggerFn;
+    }
+    window.tippy(el, config); 
+  }
+  const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+  for (var i=0; i<noterefs.length; i++) {
+    const ref = noterefs[i];
+    tippyHover(ref, function() {
+      // use id or data attribute instead here
+      let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+      try { href = new URL(href).hash; } catch {}
+      const id = href.replace(/^#\/?/, "");
+      const note = window.document.getElementById(id);
+      if (note) {
+        return note.innerHTML;
+      } else {
+        return "";
+      }
+    });
+  }
+  const xrefs = window.document.querySelectorAll('a.quarto-xref');
+  const processXRef = (id, note) => {
+    // Strip column container classes
+    const stripColumnClz = (el) => {
+      el.classList.remove("page-full", "page-columns");
+      if (el.children) {
+        for (const child of el.children) {
+          stripColumnClz(child);
+        }
+      }
+    }
+    stripColumnClz(note)
+    if (id === null || id.startsWith('sec-')) {
+      // Special case sections, only their first couple elements
+      const container = document.createElement("div");
+      if (note.children && note.children.length > 2) {
+        container.appendChild(note.children[0].cloneNode(true));
+        for (let i = 1; i < note.children.length; i++) {
+          const child = note.children[i];
+          if (child.tagName === "P" && child.innerText === "") {
+            continue;
+          } else {
+            container.appendChild(child.cloneNode(true));
+            break;
+          }
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(container);
+        }
+        return container.innerHTML
+      } else {
         if (window.Quarto?.typesetMath) {
           window.Quarto.typesetMath(note);
         }
-        if (note.classList.contains("callout")) {
-          return note.outerHTML;
-        } else {
-          return note.innerHTML;
-        }
+        return note.innerHTML;
+      }
+    } else {
+      // Remove any anchor links if they are present
+      const anchorLink = note.querySelector('a.anchorjs-link');
+      if (anchorLink) {
+        anchorLink.remove();
+      }
+      if (window.Quarto?.typesetMath) {
+        window.Quarto.typesetMath(note);
+      }
+      // TODO in 1.5, we should make sure this works without a callout special case
+      if (note.classList.contains("callout")) {
+        return note.outerHTML;
+      } else {
+        return note.innerHTML;
       }
     }
-    for (var i=0; i<xrefs.length; i++) {
-      const xref = xrefs[i];
-      tippyHover(xref, undefined, function(instance) {
-        instance.disable();
-        let url = xref.getAttribute('href');
-        let hash = undefined; 
-        if (url.startsWith('#')) {
-          hash = url;
-        } else {
-          try { hash = new URL(url).hash; } catch {}
-        }
-        if (hash) {
-          const id = hash.replace(/^#\/?/, "");
-          const note = window.document.getElementById(id);
-          if (note !== null) {
-            try {
-              const html = processXRef(id, note.cloneNode(true));
-              instance.setContent(html);
-            } finally {
-              instance.enable();
-              instance.show();
-            }
-          } else {
-            // See if we can fetch this
-            fetch(url.split('#')[0])
-            .then(res => res.text())
-            .then(html => {
-              const parser = new DOMParser();
-              const htmlDoc = parser.parseFromString(html, "text/html");
-              const note = htmlDoc.getElementById(id);
-              if (note !== null) {
-                const html = processXRef(id, note);
-                instance.setContent(html);
-              } 
-            }).finally(() => {
-              instance.enable();
-              instance.show();
-            });
+  }
+  for (var i=0; i<xrefs.length; i++) {
+    const xref = xrefs[i];
+    tippyHover(xref, undefined, function(instance) {
+      instance.disable();
+      let url = xref.getAttribute('href');
+      let hash = undefined; 
+      if (url.startsWith('#')) {
+        hash = url;
+      } else {
+        try { hash = new URL(url).hash; } catch {}
+      }
+      if (hash) {
+        const id = hash.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note !== null) {
+          try {
+            const html = processXRef(id, note.cloneNode(true));
+            instance.setContent(html);
+          } finally {
+            instance.enable();
+            instance.show();
           }
         } else {
-          // See if we can fetch a full url (with no hash to target)
-          // This is a special case and we should probably do some content thinning / targeting
-          fetch(url)
+          // See if we can fetch this
+          fetch(url.split('#')[0])
           .then(res => res.text())
           .then(html => {
             const parser = new DOMParser();
             const htmlDoc = parser.parseFromString(html, "text/html");
-            const note = htmlDoc.querySelector('main.content');
+            const note = htmlDoc.getElementById(id);
             if (note !== null) {
-              // This should only happen for chapter cross references
-              // (since there is no id in the URL)
-              // remove the first header
-              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
-                note.children[0].remove();
-              }
-              const html = processXRef(null, note);
+              const html = processXRef(id, note);
               instance.setContent(html);
             } 
           }).finally(() => {
@@ -2542,161 +2278,185 @@ window.Quarto = {
             instance.show();
           });
         }
-      }, function(instance) {
-      });
-    }
-        let selectedAnnoteEl;
-        const selectorForAnnotation = ( cell, annotation) => {
-          let cellAttr = 'data-code-cell="' + cell + '"';
-          let lineAttr = 'data-code-annotation="' +  annotation + '"';
-          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
-          return selector;
-        }
-        const selectCodeLines = (annoteEl) => {
-          const doc = window.document;
-          const targetCell = annoteEl.getAttribute("data-target-cell");
-          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
-          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
-          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
-          const lineIds = lines.map((line) => {
-            return targetCell + "-" + line;
-          })
-          let top = null;
-          let height = null;
-          let parent = null;
-          if (lineIds.length > 0) {
-              //compute the position of the single el (top and bottom and make a div)
-              const el = window.document.getElementById(lineIds[0]);
-              top = el.offsetTop;
-              height = el.offsetHeight;
-              parent = el.parentElement.parentElement;
-            if (lineIds.length > 1) {
-              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
-              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
-              height = bottom - top;
-            }
-            if (top !== null && height !== null && parent !== null) {
-              // cook up a div (if necessary) and position it 
-              let div = window.document.getElementById("code-annotation-line-highlight");
-              if (div === null) {
-                div = window.document.createElement("div");
-                div.setAttribute("id", "code-annotation-line-highlight");
-                div.style.position = 'absolute';
-                parent.appendChild(div);
-              }
-              div.style.top = top - 2 + "px";
-              div.style.height = height + 4 + "px";
-              div.style.left = 0;
-              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
-              if (gutterDiv === null) {
-                gutterDiv = window.document.createElement("div");
-                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
-                gutterDiv.style.position = 'absolute';
-                const codeCell = window.document.getElementById(targetCell);
-                const gutter = codeCell.querySelector('.code-annotation-gutter');
-                gutter.appendChild(gutterDiv);
-              }
-              gutterDiv.style.top = top - 2 + "px";
-              gutterDiv.style.height = height + 4 + "px";
-            }
-            selectedAnnoteEl = annoteEl;
-          }
-        };
-        const unselectCodeLines = () => {
-          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
-          elementsIds.forEach((elId) => {
-            const div = window.document.getElementById(elId);
-            if (div) {
-              div.remove();
-            }
-          });
-          selectedAnnoteEl = undefined;
-        };
-          // Handle positioning of the toggle
-      window.addEventListener(
-        "resize",
-        throttle(() => {
-          elRect = undefined;
-          if (selectedAnnoteEl) {
-            selectCodeLines(selectedAnnoteEl);
-          }
-        }, 10)
-      );
-      function throttle(fn, ms) {
-      let throttle = false;
-      let timer;
-        return (...args) => {
-          if(!throttle) { // first call gets through
-              fn.apply(this, args);
-              throttle = true;
-          } else { // all the others get throttled
-              if(timer) clearTimeout(timer); // cancel #2
-              timer = setTimeout(() => {
-                fn.apply(this, args);
-                timer = throttle = false;
-              }, ms);
-          }
-        };
-      }
-        // Attach click handler to the DT
-        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
-        for (const annoteDlNode of annoteDls) {
-          annoteDlNode.addEventListener('click', (event) => {
-            const clickedEl = event.target;
-            if (clickedEl !== selectedAnnoteEl) {
-              unselectCodeLines();
-              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
-              if (activeEl) {
-                activeEl.classList.remove('code-annotation-active');
-              }
-              selectCodeLines(clickedEl);
-              clickedEl.classList.add('code-annotation-active');
-            } else {
-              // Unselect the line
-              unselectCodeLines();
-              clickedEl.classList.remove('code-annotation-active');
-            }
-          });
-        }
-    const findCites = (el) => {
-      const parentEl = el.parentElement;
-      if (parentEl) {
-        const cites = parentEl.dataset.cites;
-        if (cites) {
-          return {
-            el,
-            cites: cites.split(' ')
-          };
-        } else {
-          return findCites(el.parentElement)
-        }
       } else {
-        return undefined;
-      }
-    };
-    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
-    for (var i=0; i<bibliorefs.length; i++) {
-      const ref = bibliorefs[i];
-      const citeInfo = findCites(ref);
-      if (citeInfo) {
-        tippyHover(citeInfo.el, function() {
-          var popup = window.document.createElement('div');
-          citeInfo.cites.forEach(function(cite) {
-            var citeDiv = window.document.createElement('div');
-            citeDiv.classList.add('hanging-indent');
-            citeDiv.classList.add('csl-entry');
-            var biblioDiv = window.document.getElementById('ref-' + cite);
-            if (biblioDiv) {
-              citeDiv.innerHTML = biblioDiv.innerHTML;
+        // See if we can fetch a full url (with no hash to target)
+        // This is a special case and we should probably do some content thinning / targeting
+        fetch(url)
+        .then(res => res.text())
+        .then(html => {
+          const parser = new DOMParser();
+          const htmlDoc = parser.parseFromString(html, "text/html");
+          const note = htmlDoc.querySelector('main.content');
+          if (note !== null) {
+            // This should only happen for chapter cross references
+            // (since there is no id in the URL)
+            // remove the first header
+            if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+              note.children[0].remove();
             }
-            popup.appendChild(citeDiv);
-          });
-          return popup.innerHTML;
+            const html = processXRef(null, note);
+            instance.setContent(html);
+          } 
+        }).finally(() => {
+          instance.enable();
+          instance.show();
         });
       }
+    }, function(instance) {
+    });
+  }
+      let selectedAnnoteEl;
+      const selectorForAnnotation = ( cell, annotation) => {
+        let cellAttr = 'data-code-cell="' + cell + '"';
+        let lineAttr = 'data-code-annotation="' +  annotation + '"';
+        const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+        return selector;
+      }
+      const selectCodeLines = (annoteEl) => {
+        const doc = window.document;
+        const targetCell = annoteEl.getAttribute("data-target-cell");
+        const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+        const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+        const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+        const lineIds = lines.map((line) => {
+          return targetCell + "-" + line;
+        })
+        let top = null;
+        let height = null;
+        let parent = null;
+        if (lineIds.length > 0) {
+            //compute the position of the single el (top and bottom and make a div)
+            const el = window.document.getElementById(lineIds[0]);
+            top = el.offsetTop;
+            height = el.offsetHeight;
+            parent = el.parentElement.parentElement;
+          if (lineIds.length > 1) {
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+            height = bottom - top;
+          }
+          if (top !== null && height !== null && parent !== null) {
+            // cook up a div (if necessary) and position it 
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            div.style.top = top - 2 + "px";
+            div.style.height = height + 4 + "px";
+            div.style.left = 0;
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            gutterDiv.style.top = top - 2 + "px";
+            gutterDiv.style.height = height + 4 + "px";
+          }
+          selectedAnnoteEl = annoteEl;
+        }
+      };
+      const unselectCodeLines = () => {
+        const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+        elementsIds.forEach((elId) => {
+          const div = window.document.getElementById(elId);
+          if (div) {
+            div.remove();
+          }
+        });
+        selectedAnnoteEl = undefined;
+      };
+        // Handle positioning of the toggle
+    window.addEventListener(
+      "resize",
+      throttle(() => {
+        elRect = undefined;
+        if (selectedAnnoteEl) {
+          selectCodeLines(selectedAnnoteEl);
+        }
+      }, 10)
+    );
+    function throttle(fn, ms) {
+    let throttle = false;
+    let timer;
+      return (...args) => {
+        if(!throttle) { // first call gets through
+            fn.apply(this, args);
+            throttle = true;
+        } else { // all the others get throttled
+            if(timer) clearTimeout(timer); // cancel #2
+            timer = setTimeout(() => {
+              fn.apply(this, args);
+              timer = throttle = false;
+            }, ms);
+        }
+      };
     }
-  });
-  </script>
+      // Attach click handler to the DT
+      const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+      for (const annoteDlNode of annoteDls) {
+        annoteDlNode.addEventListener('click', (event) => {
+          const clickedEl = event.target;
+          if (clickedEl !== selectedAnnoteEl) {
+            unselectCodeLines();
+            const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+            if (activeEl) {
+              activeEl.classList.remove('code-annotation-active');
+            }
+            selectCodeLines(clickedEl);
+            clickedEl.classList.add('code-annotation-active');
+          } else {
+            // Unselect the line
+            unselectCodeLines();
+            clickedEl.classList.remove('code-annotation-active');
+          }
+        });
+      }
+  const findCites = (el) => {
+    const parentEl = el.parentElement;
+    if (parentEl) {
+      const cites = parentEl.dataset.cites;
+      if (cites) {
+        return {
+          el,
+          cites: cites.split(' ')
+        };
+      } else {
+        return findCites(el.parentElement)
+      }
+    } else {
+      return undefined;
+    }
+  };
+  var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+  for (var i=0; i<bibliorefs.length; i++) {
+    const ref = bibliorefs[i];
+    const citeInfo = findCites(ref);
+    if (citeInfo) {
+      tippyHover(citeInfo.el, function() {
+        var popup = window.document.createElement('div');
+        citeInfo.cites.forEach(function(cite) {
+          var citeDiv = window.document.createElement('div');
+          citeDiv.classList.add('hanging-indent');
+          citeDiv.classList.add('csl-entry');
+          var biblioDiv = window.document.getElementById('ref-' + cite);
+          if (biblioDiv) {
+            citeDiv.innerHTML = biblioDiv.innerHTML;
+          }
+          popup.appendChild(citeDiv);
+        });
+        return popup.innerHTML;
+      });
+    }
+  }
+});
+</script>
 <nav class="page-navigation">
   <div class="nav-page nav-page-previous">
       <a href="./20.html" class="pagination-link" aria-label="Gates">
@@ -2709,7 +2469,7 @@ window.Quarto = {
       </a>
   </div>
 </nav><div class="modal fade" id="quarto-embedded-source-code-modal" tabindex="-1" aria-labelledby="quarto-embedded-source-code-modal-label" aria-hidden="true"><div class="modal-dialog modal-dialog-scrollable"><div class="modal-content"><div class="modal-header"><h5 class="modal-title" id="quarto-embedded-source-code-modal-label">Source Code</h5><button class="btn-close" data-bs-dismiss="modal"></button></div><div class="modal-body"><div class="">
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1" data-shortcodes="false"><pre class="sourceCode numberSource markdown number-lines code-with-copy"><code class="sourceCode markdown"><span id="cb1-1"><a href="#cb1-1"></a><span class="co">---</span></span>
+<div class="sourceCode" id="cb1" data-shortcodes="false"><pre class="sourceCode numberSource markdown number-lines code-with-copy"><code class="sourceCode markdown"><span id="cb1-1"><a href="#cb1-1"></a><span class="co">---</span></span>
 <span id="cb1-2"><a href="#cb1-2"></a><span class="an">title:</span><span class="co"> Multigate</span></span>
 <span id="cb1-3"><a href="#cb1-3"></a><span class="an">subtitle:</span><span class="co"> "w2d1"</span></span>
 <span id="cb1-4"><a href="#cb1-4"></a><span class="co">---</span></span>
@@ -2738,16 +2498,16 @@ window.Quarto = {
 <span id="cb1-27"><a href="#cb1-27"></a></span>
 <span id="cb1-28"><a href="#cb1-28"></a>::: {.column width="50%"}</span>
 <span id="cb1-29"><a href="#cb1-29"></a></span>
-<span id="cb1-30"><a href="#cb1-30"></a><span class="pp">|</span> A   <span class="pp">|</span> B   <span class="pp">|</span> C   <span class="pp">|</span> Y   <span class="pp">|</span></span>
-<span id="cb1-31"><a href="#cb1-31"></a><span class="pp">| ---</span> <span class="pp">| ---</span> <span class="pp">| ---</span> <span class="pp">| ---</span> <span class="pp">|</span></span>
-<span id="cb1-32"><a href="#cb1-32"></a><span class="pp">|</span> 0   <span class="pp">|</span> 0   <span class="pp">|</span> 0   <span class="pp">|</span> 0   <span class="pp">|</span></span>
-<span id="cb1-33"><a href="#cb1-33"></a><span class="pp">|</span> 0   <span class="pp">|</span> 0   <span class="pp">|</span> 1   <span class="pp">|</span> 0   <span class="pp">|</span></span>
-<span id="cb1-34"><a href="#cb1-34"></a><span class="pp">|</span> 0   <span class="pp">|</span> 1   <span class="pp">|</span> 0   <span class="pp">|</span> 0   <span class="pp">|</span></span>
-<span id="cb1-35"><a href="#cb1-35"></a><span class="pp">|</span> 0   <span class="pp">|</span> 1   <span class="pp">|</span> 1   <span class="pp">|</span> 0   <span class="pp">|</span></span>
-<span id="cb1-36"><a href="#cb1-36"></a><span class="pp">|</span> 1   <span class="pp">|</span> 0   <span class="pp">|</span> 0   <span class="pp">|</span> 0   <span class="pp">|</span></span>
-<span id="cb1-37"><a href="#cb1-37"></a><span class="pp">|</span> 1   <span class="pp">|</span> 0   <span class="pp">|</span> 1   <span class="pp">|</span> 0   <span class="pp">|</span></span>
-<span id="cb1-38"><a href="#cb1-38"></a><span class="pp">|</span> 1   <span class="pp">|</span> 1   <span class="pp">|</span> 0   <span class="pp">|</span> 0   <span class="pp">|</span></span>
-<span id="cb1-39"><a href="#cb1-39"></a><span class="pp">|</span> 1   <span class="pp">|</span> 1   <span class="pp">|</span> 1   <span class="pp">|</span> 1   <span class="pp">|</span></span>
+<span id="cb1-30"><a href="#cb1-30"></a>| A   | B   | C   | Y   |</span>
+<span id="cb1-31"><a href="#cb1-31"></a>| --- | --- | --- | --- |</span>
+<span id="cb1-32"><a href="#cb1-32"></a>| 0   | 0   | 0   | 0   |</span>
+<span id="cb1-33"><a href="#cb1-33"></a>| 0   | 0   | 1   | 0   |</span>
+<span id="cb1-34"><a href="#cb1-34"></a>| 0   | 1   | 0   | 0   |</span>
+<span id="cb1-35"><a href="#cb1-35"></a>| 0   | 1   | 1   | 0   |</span>
+<span id="cb1-36"><a href="#cb1-36"></a>| 1   | 0   | 0   | 0   |</span>
+<span id="cb1-37"><a href="#cb1-37"></a>| 1   | 0   | 1   | 0   |</span>
+<span id="cb1-38"><a href="#cb1-38"></a>| 1   | 1   | 0   | 0   |</span>
+<span id="cb1-39"><a href="#cb1-39"></a>| 1   | 1   | 1   | 1   |</span>
 <span id="cb1-40"><a href="#cb1-40"></a></span>
 <span id="cb1-41"><a href="#cb1-41"></a>:::</span>
 <span id="cb1-42"><a href="#cb1-42"></a></span>
@@ -2769,16 +2529,16 @@ window.Quarto = {
 <span id="cb1-58"><a href="#cb1-58"></a></span>
 <span id="cb1-59"><a href="#cb1-59"></a>::: {.column width="50%"}</span>
 <span id="cb1-60"><a href="#cb1-60"></a></span>
-<span id="cb1-61"><a href="#cb1-61"></a><span class="pp">|</span> A   <span class="pp">|</span> B   <span class="pp">|</span> C   <span class="pp">|</span> Y   <span class="pp">|</span></span>
-<span id="cb1-62"><a href="#cb1-62"></a><span class="pp">| ---</span> <span class="pp">| ---</span> <span class="pp">| ---</span> <span class="pp">| ---</span> <span class="pp">|</span></span>
-<span id="cb1-63"><a href="#cb1-63"></a><span class="pp">|</span> 0   <span class="pp">|</span> 0   <span class="pp">|</span> 0   <span class="pp">|</span> 0   <span class="pp">|</span></span>
-<span id="cb1-64"><a href="#cb1-64"></a><span class="pp">|</span> 0   <span class="pp">|</span> 0   <span class="pp">|</span> 1   <span class="pp">|</span> 1   <span class="pp">|</span></span>
-<span id="cb1-65"><a href="#cb1-65"></a><span class="pp">|</span> 0   <span class="pp">|</span> 1   <span class="pp">|</span> 0   <span class="pp">|</span> 1   <span class="pp">|</span></span>
-<span id="cb1-66"><a href="#cb1-66"></a><span class="pp">|</span> 0   <span class="pp">|</span> 1   <span class="pp">|</span> 1   <span class="pp">|</span> 1   <span class="pp">|</span></span>
-<span id="cb1-67"><a href="#cb1-67"></a><span class="pp">|</span> 1   <span class="pp">|</span> 0   <span class="pp">|</span> 0   <span class="pp">|</span> 1   <span class="pp">|</span></span>
-<span id="cb1-68"><a href="#cb1-68"></a><span class="pp">|</span> 1   <span class="pp">|</span> 0   <span class="pp">|</span> 1   <span class="pp">|</span> 1   <span class="pp">|</span></span>
-<span id="cb1-69"><a href="#cb1-69"></a><span class="pp">|</span> 1   <span class="pp">|</span> 1   <span class="pp">|</span> 0   <span class="pp">|</span> 1   <span class="pp">|</span></span>
-<span id="cb1-70"><a href="#cb1-70"></a><span class="pp">|</span> 1   <span class="pp">|</span> 1   <span class="pp">|</span> 1   <span class="pp">|</span> 1   <span class="pp">|</span></span>
+<span id="cb1-61"><a href="#cb1-61"></a>| A   | B   | C   | Y   |</span>
+<span id="cb1-62"><a href="#cb1-62"></a>| --- | --- | --- | --- |</span>
+<span id="cb1-63"><a href="#cb1-63"></a>| 0   | 0   | 0   | 0   |</span>
+<span id="cb1-64"><a href="#cb1-64"></a>| 0   | 0   | 1   | 1   |</span>
+<span id="cb1-65"><a href="#cb1-65"></a>| 0   | 1   | 0   | 1   |</span>
+<span id="cb1-66"><a href="#cb1-66"></a>| 0   | 1   | 1   | 1   |</span>
+<span id="cb1-67"><a href="#cb1-67"></a>| 1   | 0   | 0   | 1   |</span>
+<span id="cb1-68"><a href="#cb1-68"></a>| 1   | 0   | 1   | 1   |</span>
+<span id="cb1-69"><a href="#cb1-69"></a>| 1   | 1   | 0   | 1   |</span>
+<span id="cb1-70"><a href="#cb1-70"></a>| 1   | 1   | 1   | 1   |</span>
 <span id="cb1-71"><a href="#cb1-71"></a></span>
 <span id="cb1-72"><a href="#cb1-72"></a>:::</span>
 <span id="cb1-73"><a href="#cb1-73"></a></span>
@@ -2799,16 +2559,16 @@ window.Quarto = {
 <span id="cb1-88"><a href="#cb1-88"></a></span>
 <span id="cb1-89"><a href="#cb1-89"></a>::: {.column width="50%"}</span>
 <span id="cb1-90"><a href="#cb1-90"></a></span>
-<span id="cb1-91"><a href="#cb1-91"></a><span class="pp">|</span> A   <span class="pp">|</span> B   <span class="pp">|</span> C   <span class="pp">|</span> Y   <span class="pp">|</span></span>
-<span id="cb1-92"><a href="#cb1-92"></a><span class="pp">| ---</span> <span class="pp">| ---</span> <span class="pp">| ---</span> <span class="pp">| ---</span> <span class="pp">|</span></span>
-<span id="cb1-93"><a href="#cb1-93"></a><span class="pp">|</span> 0   <span class="pp">|</span> 0   <span class="pp">|</span> 0   <span class="pp">|</span> 1   <span class="pp">|</span></span>
-<span id="cb1-94"><a href="#cb1-94"></a><span class="pp">|</span> 0   <span class="pp">|</span> 0   <span class="pp">|</span> 1   <span class="pp">|</span> 1   <span class="pp">|</span></span>
-<span id="cb1-95"><a href="#cb1-95"></a><span class="pp">|</span> 0   <span class="pp">|</span> 1   <span class="pp">|</span> 0   <span class="pp">|</span> 1   <span class="pp">|</span></span>
-<span id="cb1-96"><a href="#cb1-96"></a><span class="pp">|</span> 0   <span class="pp">|</span> 1   <span class="pp">|</span> 1   <span class="pp">|</span> 1   <span class="pp">|</span></span>
-<span id="cb1-97"><a href="#cb1-97"></a><span class="pp">|</span> 1   <span class="pp">|</span> 0   <span class="pp">|</span> 0   <span class="pp">|</span> 1   <span class="pp">|</span></span>
-<span id="cb1-98"><a href="#cb1-98"></a><span class="pp">|</span> 1   <span class="pp">|</span> 0   <span class="pp">|</span> 1   <span class="pp">|</span> 1   <span class="pp">|</span></span>
-<span id="cb1-99"><a href="#cb1-99"></a><span class="pp">|</span> 1   <span class="pp">|</span> 1   <span class="pp">|</span> 0   <span class="pp">|</span> 1   <span class="pp">|</span></span>
-<span id="cb1-100"><a href="#cb1-100"></a><span class="pp">|</span> 1   <span class="pp">|</span> 1   <span class="pp">|</span> 1   <span class="pp">|</span> 0   <span class="pp">|</span></span>
+<span id="cb1-91"><a href="#cb1-91"></a>| A   | B   | C   | Y   |</span>
+<span id="cb1-92"><a href="#cb1-92"></a>| --- | --- | --- | --- |</span>
+<span id="cb1-93"><a href="#cb1-93"></a>| 0   | 0   | 0   | 1   |</span>
+<span id="cb1-94"><a href="#cb1-94"></a>| 0   | 0   | 1   | 1   |</span>
+<span id="cb1-95"><a href="#cb1-95"></a>| 0   | 1   | 0   | 1   |</span>
+<span id="cb1-96"><a href="#cb1-96"></a>| 0   | 1   | 1   | 1   |</span>
+<span id="cb1-97"><a href="#cb1-97"></a>| 1   | 0   | 0   | 1   |</span>
+<span id="cb1-98"><a href="#cb1-98"></a>| 1   | 0   | 1   | 1   |</span>
+<span id="cb1-99"><a href="#cb1-99"></a>| 1   | 1   | 0   | 1   |</span>
+<span id="cb1-100"><a href="#cb1-100"></a>| 1   | 1   | 1   | 0   |</span>
 <span id="cb1-101"><a href="#cb1-101"></a></span>
 <span id="cb1-102"><a href="#cb1-102"></a>:::</span>
 <span id="cb1-103"><a href="#cb1-103"></a></span>
@@ -2829,16 +2589,16 @@ window.Quarto = {
 <span id="cb1-118"><a href="#cb1-118"></a></span>
 <span id="cb1-119"><a href="#cb1-119"></a>::: {.column width="50%"}</span>
 <span id="cb1-120"><a href="#cb1-120"></a></span>
-<span id="cb1-121"><a href="#cb1-121"></a><span class="pp">|</span> A   <span class="pp">|</span> B   <span class="pp">|</span> C   <span class="pp">|</span> Y   <span class="pp">|</span></span>
-<span id="cb1-122"><a href="#cb1-122"></a><span class="pp">| ---</span> <span class="pp">| ---</span> <span class="pp">| ---</span> <span class="pp">| ---</span> <span class="pp">|</span></span>
-<span id="cb1-123"><a href="#cb1-123"></a><span class="pp">|</span> 0   <span class="pp">|</span> 0   <span class="pp">|</span> 0   <span class="pp">|</span> 1   <span class="pp">|</span></span>
-<span id="cb1-124"><a href="#cb1-124"></a><span class="pp">|</span> 0   <span class="pp">|</span> 0   <span class="pp">|</span> 1   <span class="pp">|</span> 0   <span class="pp">|</span></span>
-<span id="cb1-125"><a href="#cb1-125"></a><span class="pp">|</span> 0   <span class="pp">|</span> 1   <span class="pp">|</span> 0   <span class="pp">|</span> 0   <span class="pp">|</span></span>
-<span id="cb1-126"><a href="#cb1-126"></a><span class="pp">|</span> 0   <span class="pp">|</span> 1   <span class="pp">|</span> 1   <span class="pp">|</span> 0   <span class="pp">|</span></span>
-<span id="cb1-127"><a href="#cb1-127"></a><span class="pp">|</span> 1   <span class="pp">|</span> 0   <span class="pp">|</span> 0   <span class="pp">|</span> 0   <span class="pp">|</span></span>
-<span id="cb1-128"><a href="#cb1-128"></a><span class="pp">|</span> 1   <span class="pp">|</span> 0   <span class="pp">|</span> 1   <span class="pp">|</span> 0   <span class="pp">|</span></span>
-<span id="cb1-129"><a href="#cb1-129"></a><span class="pp">|</span> 1   <span class="pp">|</span> 1   <span class="pp">|</span> 0   <span class="pp">|</span> 0   <span class="pp">|</span></span>
-<span id="cb1-130"><a href="#cb1-130"></a><span class="pp">|</span> 1   <span class="pp">|</span> 1   <span class="pp">|</span> 1   <span class="pp">|</span> 0   <span class="pp">|</span></span>
+<span id="cb1-121"><a href="#cb1-121"></a>| A   | B   | C   | Y   |</span>
+<span id="cb1-122"><a href="#cb1-122"></a>| --- | --- | --- | --- |</span>
+<span id="cb1-123"><a href="#cb1-123"></a>| 0   | 0   | 0   | 1   |</span>
+<span id="cb1-124"><a href="#cb1-124"></a>| 0   | 0   | 1   | 0   |</span>
+<span id="cb1-125"><a href="#cb1-125"></a>| 0   | 1   | 0   | 0   |</span>
+<span id="cb1-126"><a href="#cb1-126"></a>| 0   | 1   | 1   | 0   |</span>
+<span id="cb1-127"><a href="#cb1-127"></a>| 1   | 0   | 0   | 0   |</span>
+<span id="cb1-128"><a href="#cb1-128"></a>| 1   | 0   | 1   | 0   |</span>
+<span id="cb1-129"><a href="#cb1-129"></a>| 1   | 1   | 0   | 0   |</span>
+<span id="cb1-130"><a href="#cb1-130"></a>| 1   | 1   | 1   | 0   |</span>
 <span id="cb1-131"><a href="#cb1-131"></a></span>
 <span id="cb1-132"><a href="#cb1-132"></a>:::</span>
 <span id="cb1-133"><a href="#cb1-133"></a></span>
@@ -2858,16 +2618,16 @@ window.Quarto = {
 <span id="cb1-147"><a href="#cb1-147"></a></span>
 <span id="cb1-148"><a href="#cb1-148"></a>::: {.column width="50%"}</span>
 <span id="cb1-149"><a href="#cb1-149"></a></span>
-<span id="cb1-150"><a href="#cb1-150"></a><span class="pp">|</span> A   <span class="pp">|</span> B   <span class="pp">|</span> C   <span class="pp">|</span> Y   <span class="pp">|</span></span>
-<span id="cb1-151"><a href="#cb1-151"></a><span class="pp">| ---</span> <span class="pp">| ---</span> <span class="pp">| ---</span> <span class="pp">| ---</span> <span class="pp">|</span></span>
-<span id="cb1-152"><a href="#cb1-152"></a><span class="pp">|</span> 0   <span class="pp">|</span> 0   <span class="pp">|</span> 0   <span class="pp">|</span> 0   <span class="pp">|</span></span>
-<span id="cb1-153"><a href="#cb1-153"></a><span class="pp">|</span> 0   <span class="pp">|</span> 0   <span class="pp">|</span> 1   <span class="pp">|</span> 1   <span class="pp">|</span></span>
-<span id="cb1-154"><a href="#cb1-154"></a><span class="pp">|</span> 0   <span class="pp">|</span> 1   <span class="pp">|</span> 0   <span class="pp">|</span> 1   <span class="pp">|</span></span>
-<span id="cb1-155"><a href="#cb1-155"></a><span class="pp">|</span> 0   <span class="pp">|</span> 1   <span class="pp">|</span> 1   <span class="pp">|</span> 0   <span class="pp">|</span></span>
-<span id="cb1-156"><a href="#cb1-156"></a><span class="pp">|</span> 1   <span class="pp">|</span> 0   <span class="pp">|</span> 0   <span class="pp">|</span> 1   <span class="pp">|</span></span>
-<span id="cb1-157"><a href="#cb1-157"></a><span class="pp">|</span> 1   <span class="pp">|</span> 0   <span class="pp">|</span> 1   <span class="pp">|</span> 0   <span class="pp">|</span></span>
-<span id="cb1-158"><a href="#cb1-158"></a><span class="pp">|</span> 1   <span class="pp">|</span> 1   <span class="pp">|</span> 0   <span class="pp">|</span> 0   <span class="pp">|</span></span>
-<span id="cb1-159"><a href="#cb1-159"></a><span class="pp">|</span> 1   <span class="pp">|</span> 1   <span class="pp">|</span> 1   <span class="pp">|</span> 1   <span class="pp">|</span></span>
+<span id="cb1-150"><a href="#cb1-150"></a>| A   | B   | C   | Y   |</span>
+<span id="cb1-151"><a href="#cb1-151"></a>| --- | --- | --- | --- |</span>
+<span id="cb1-152"><a href="#cb1-152"></a>| 0   | 0   | 0   | 0   |</span>
+<span id="cb1-153"><a href="#cb1-153"></a>| 0   | 0   | 1   | 1   |</span>
+<span id="cb1-154"><a href="#cb1-154"></a>| 0   | 1   | 0   | 1   |</span>
+<span id="cb1-155"><a href="#cb1-155"></a>| 0   | 1   | 1   | 0   |</span>
+<span id="cb1-156"><a href="#cb1-156"></a>| 1   | 0   | 0   | 1   |</span>
+<span id="cb1-157"><a href="#cb1-157"></a>| 1   | 0   | 1   | 0   |</span>
+<span id="cb1-158"><a href="#cb1-158"></a>| 1   | 1   | 0   | 0   |</span>
+<span id="cb1-159"><a href="#cb1-159"></a>| 1   | 1   | 1   | 1   |</span>
 <span id="cb1-160"><a href="#cb1-160"></a></span>
 <span id="cb1-161"><a href="#cb1-161"></a>:::</span>
 <span id="cb1-162"><a href="#cb1-162"></a></span>
@@ -2877,12 +2637,12 @@ window.Quarto = {
 <span id="cb1-166"><a href="#cb1-166"></a></span>
 <span id="cb1-167"><a href="#cb1-167"></a>For any number of inputs, the output is 1 when an odd number of inputs is 1</span>
 <span id="cb1-168"><a href="#cb1-168"></a></span>
-<span id="cb1-169"><a href="#cb1-169"></a><span class="pp">|</span> A   <span class="pp">|</span> B   <span class="pp">|</span> C   <span class="pp">|</span> Y   <span class="pp">|</span></span>
-<span id="cb1-170"><a href="#cb1-170"></a><span class="pp">| ---</span> <span class="pp">| ---</span> <span class="pp">| ---</span> <span class="pp">| ---</span> <span class="pp">|</span></span>
-<span id="cb1-171"><a href="#cb1-171"></a><span class="pp">|</span> 0   <span class="pp">|</span> 0   <span class="pp">|</span> 1   <span class="pp">|</span> 1   <span class="pp">|</span></span>
-<span id="cb1-172"><a href="#cb1-172"></a><span class="pp">|</span> 0   <span class="pp">|</span> 1   <span class="pp">|</span> 0   <span class="pp">|</span> 1   <span class="pp">|</span></span>
-<span id="cb1-173"><a href="#cb1-173"></a><span class="pp">|</span> 1   <span class="pp">|</span> 0   <span class="pp">|</span> 0   <span class="pp">|</span> 1   <span class="pp">|</span></span>
-<span id="cb1-174"><a href="#cb1-174"></a><span class="pp">|</span> 1   <span class="pp">|</span> 1   <span class="pp">|</span> 1   <span class="pp">|</span> 1   <span class="pp">|</span></span>
+<span id="cb1-169"><a href="#cb1-169"></a>| A   | B   | C   | Y   |</span>
+<span id="cb1-170"><a href="#cb1-170"></a>| --- | --- | --- | --- |</span>
+<span id="cb1-171"><a href="#cb1-171"></a>| 0   | 0   | 1   | 1   |</span>
+<span id="cb1-172"><a href="#cb1-172"></a>| 0   | 1   | 0   | 1   |</span>
+<span id="cb1-173"><a href="#cb1-173"></a>| 1   | 0   | 0   | 1   |</span>
+<span id="cb1-174"><a href="#cb1-174"></a>| 1   | 1   | 1   | 1   |</span>
 <span id="cb1-175"><a href="#cb1-175"></a></span>
 <span id="cb1-176"><a href="#cb1-176"></a><span class="fu">## 3-input XNOR</span></span>
 <span id="cb1-177"><a href="#cb1-177"></a></span>
@@ -2898,16 +2658,16 @@ window.Quarto = {
 <span id="cb1-187"><a href="#cb1-187"></a></span>
 <span id="cb1-188"><a href="#cb1-188"></a>::: {.column width="50%"}</span>
 <span id="cb1-189"><a href="#cb1-189"></a></span>
-<span id="cb1-190"><a href="#cb1-190"></a><span class="pp">|</span> A   <span class="pp">|</span> B   <span class="pp">|</span> C   <span class="pp">|</span> Y   <span class="pp">|</span></span>
-<span id="cb1-191"><a href="#cb1-191"></a><span class="pp">| ---</span> <span class="pp">| ---</span> <span class="pp">| ---</span> <span class="pp">| ---</span> <span class="pp">|</span></span>
-<span id="cb1-192"><a href="#cb1-192"></a><span class="pp">|</span> 0   <span class="pp">|</span> 0   <span class="pp">|</span> 0   <span class="pp">|</span> 1   <span class="pp">|</span></span>
-<span id="cb1-193"><a href="#cb1-193"></a><span class="pp">|</span> 0   <span class="pp">|</span> 0   <span class="pp">|</span> 1   <span class="pp">|</span> 0   <span class="pp">|</span></span>
-<span id="cb1-194"><a href="#cb1-194"></a><span class="pp">|</span> 0   <span class="pp">|</span> 1   <span class="pp">|</span> 0   <span class="pp">|</span> 0   <span class="pp">|</span></span>
-<span id="cb1-195"><a href="#cb1-195"></a><span class="pp">|</span> 0   <span class="pp">|</span> 1   <span class="pp">|</span> 1   <span class="pp">|</span> 1   <span class="pp">|</span></span>
-<span id="cb1-196"><a href="#cb1-196"></a><span class="pp">|</span> 1   <span class="pp">|</span> 0   <span class="pp">|</span> 0   <span class="pp">|</span> 0   <span class="pp">|</span></span>
-<span id="cb1-197"><a href="#cb1-197"></a><span class="pp">|</span> 1   <span class="pp">|</span> 0   <span class="pp">|</span> 1   <span class="pp">|</span> 1   <span class="pp">|</span></span>
-<span id="cb1-198"><a href="#cb1-198"></a><span class="pp">|</span> 1   <span class="pp">|</span> 1   <span class="pp">|</span> 0   <span class="pp">|</span> 1   <span class="pp">|</span></span>
-<span id="cb1-199"><a href="#cb1-199"></a><span class="pp">|</span> 1   <span class="pp">|</span> 1   <span class="pp">|</span> 1   <span class="pp">|</span> 0   <span class="pp">|</span></span>
+<span id="cb1-190"><a href="#cb1-190"></a>| A   | B   | C   | Y   |</span>
+<span id="cb1-191"><a href="#cb1-191"></a>| --- | --- | --- | --- |</span>
+<span id="cb1-192"><a href="#cb1-192"></a>| 0   | 0   | 0   | 1   |</span>
+<span id="cb1-193"><a href="#cb1-193"></a>| 0   | 0   | 1   | 0   |</span>
+<span id="cb1-194"><a href="#cb1-194"></a>| 0   | 1   | 0   | 0   |</span>
+<span id="cb1-195"><a href="#cb1-195"></a>| 0   | 1   | 1   | 1   |</span>
+<span id="cb1-196"><a href="#cb1-196"></a>| 1   | 0   | 0   | 0   |</span>
+<span id="cb1-197"><a href="#cb1-197"></a>| 1   | 0   | 1   | 1   |</span>
+<span id="cb1-198"><a href="#cb1-198"></a>| 1   | 1   | 0   | 1   |</span>
+<span id="cb1-199"><a href="#cb1-199"></a>| 1   | 1   | 1   | 0   |</span>
 <span id="cb1-200"><a href="#cb1-200"></a></span>
 <span id="cb1-201"><a href="#cb1-201"></a>:::</span>
 <span id="cb1-202"><a href="#cb1-202"></a></span>
@@ -2916,33 +2676,33 @@ window.Quarto = {
 <span id="cb1-205"><a href="#cb1-205"></a></span>
 <span id="cb1-206"><a href="#cb1-206"></a><span class="fu">## Recall: Transistor Count</span></span>
 <span id="cb1-207"><a href="#cb1-207"></a></span>
-<span id="cb1-208"><a href="#cb1-208"></a><span class="pp">|</span> Gate<span class="pp">|</span>   Number of Transistors<span class="pp">|</span></span>
-<span id="cb1-209"><a href="#cb1-209"></a><span class="pp">|</span>-<span class="pp">|</span>:-:<span class="pp">|</span></span>
-<span id="cb1-210"><a href="#cb1-210"></a><span class="pp">|</span> NOT  <span class="pp">|</span> 2<span class="pp">|</span></span>
-<span id="cb1-211"><a href="#cb1-211"></a><span class="pp">|</span> AND  <span class="pp">|</span> 6<span class="pp">|</span></span>
-<span id="cb1-212"><a href="#cb1-212"></a><span class="pp">|</span> OR   <span class="pp">|</span> 6<span class="pp">|</span></span>
-<span id="cb1-213"><a href="#cb1-213"></a><span class="pp">|</span> NAND <span class="pp">|</span> 4<span class="pp">|</span></span>
-<span id="cb1-214"><a href="#cb1-214"></a><span class="pp">|</span> NOR  <span class="pp">|</span> 4<span class="pp">|</span></span>
-<span id="cb1-215"><a href="#cb1-215"></a><span class="pp">|</span> XOR  <span class="pp">|</span> 12<span class="pp">|</span></span>
-<span id="cb1-216"><a href="#cb1-216"></a><span class="pp">|</span> XNOR <span class="pp">|</span> 12<span class="pp">|</span></span>
+<span id="cb1-208"><a href="#cb1-208"></a>| Gate|   Number of Transistors|</span>
+<span id="cb1-209"><a href="#cb1-209"></a>|-|:-:|</span>
+<span id="cb1-210"><a href="#cb1-210"></a>| NOT  | 2|</span>
+<span id="cb1-211"><a href="#cb1-211"></a>| AND  | 6|</span>
+<span id="cb1-212"><a href="#cb1-212"></a>| OR   | 6|</span>
+<span id="cb1-213"><a href="#cb1-213"></a>| NAND | 4|</span>
+<span id="cb1-214"><a href="#cb1-214"></a>| NOR  | 4|</span>
+<span id="cb1-215"><a href="#cb1-215"></a>| XOR  | 12|</span>
+<span id="cb1-216"><a href="#cb1-216"></a>| XNOR | 12|</span>
 <span id="cb1-217"><a href="#cb1-217"></a></span>
 <span id="cb1-218"><a href="#cb1-218"></a><span class="fu">## Transistor Count</span></span>
 <span id="cb1-219"><a href="#cb1-219"></a></span>
-<span id="cb1-220"><a href="#cb1-220"></a><span class="pp">|</span> Gate <span class="pp">|</span> # of Transistors <span class="pp">|</span></span>
-<span id="cb1-221"><a href="#cb1-221"></a><span class="pp">|</span>-<span class="pp">|</span>:-:<span class="pp">|</span></span>
-<span id="cb1-222"><a href="#cb1-222"></a><span class="pp">|</span> n-input   AND  <span class="pp">|</span> 2n + 2  <span class="pp">|</span></span>
-<span id="cb1-223"><a href="#cb1-223"></a><span class="pp">|</span> n-input   OR   <span class="pp">|</span> 2n + 2     <span class="pp">|</span></span>
-<span id="cb1-224"><a href="#cb1-224"></a><span class="pp">|</span> n-input   NAND <span class="pp">|</span> 2n       <span class="pp">|</span></span>
-<span id="cb1-225"><a href="#cb1-225"></a><span class="pp">|</span> n-input   NOR  <span class="pp">|</span> 2n        <span class="pp">|</span></span>
+<span id="cb1-220"><a href="#cb1-220"></a>| Gate | # of Transistors |</span>
+<span id="cb1-221"><a href="#cb1-221"></a>|-|:-:|</span>
+<span id="cb1-222"><a href="#cb1-222"></a>| n-input   AND  | 2n + 2  |</span>
+<span id="cb1-223"><a href="#cb1-223"></a>| n-input   OR   | 2n + 2     |</span>
+<span id="cb1-224"><a href="#cb1-224"></a>| n-input   NAND | 2n       |</span>
+<span id="cb1-225"><a href="#cb1-225"></a>| n-input   NOR  | 2n        |</span>
 <span id="cb1-226"><a href="#cb1-226"></a></span>
 <span id="cb1-227"><a href="#cb1-227"></a><span class="fu">## Transistor Count</span></span>
 <span id="cb1-228"><a href="#cb1-228"></a></span>
-<span id="cb1-229"><a href="#cb1-229"></a><span class="pp">|</span> Gate <span class="pp">|</span> # of Transistors <span class="pp">|</span></span>
-<span id="cb1-230"><a href="#cb1-230"></a><span class="pp">|</span>-<span class="pp">|</span>:-:<span class="pp">|</span></span>
-<span id="cb1-231"><a href="#cb1-231"></a><span class="pp">|</span> 2-input   XOR  <span class="pp">|</span> 12        <span class="pp">|</span></span>
-<span id="cb1-232"><a href="#cb1-232"></a><span class="pp">|</span> 3-input   XOR  <span class="pp">|</span> 28        <span class="pp">|</span></span>
-<span id="cb1-233"><a href="#cb1-233"></a><span class="pp">|</span> 2-input   XNOR <span class="pp">|</span> 12       <span class="pp">|</span></span>
-<span id="cb1-234"><a href="#cb1-234"></a><span class="pp">|</span> 3-input   XNOR <span class="pp">|</span> 28       <span class="pp">|</span></span>
+<span id="cb1-229"><a href="#cb1-229"></a>| Gate | # of Transistors |</span>
+<span id="cb1-230"><a href="#cb1-230"></a>|-|:-:|</span>
+<span id="cb1-231"><a href="#cb1-231"></a>| 2-input   XOR  | 12        |</span>
+<span id="cb1-232"><a href="#cb1-232"></a>| 3-input   XOR  | 28        |</span>
+<span id="cb1-233"><a href="#cb1-233"></a>| 2-input   XNOR | 12       |</span>
+<span id="cb1-234"><a href="#cb1-234"></a>| 3-input   XNOR | 28       |</span>
 <span id="cb1-235"><a href="#cb1-235"></a></span>
 <span id="cb1-236"><a href="#cb1-236"></a><span class="fu"># Equations from Truth Tables </span></span>
 <span id="cb1-237"><a href="#cb1-237"></a></span>
@@ -2950,51 +2710,51 @@ window.Quarto = {
 <span id="cb1-239"><a href="#cb1-239"></a></span>
 <span id="cb1-240"><a href="#cb1-240"></a><span class="ss">- </span>When two or more products (AND) are summed (OR) together</span>
 <span id="cb1-241"><a href="#cb1-241"></a></span>
-<span id="cb1-242"><a href="#cb1-242"></a><span class="pp">|</span> Sum of Products  <span class="pp">|</span>   Not Sum of Products <span class="pp">|</span></span>
-<span id="cb1-243"><a href="#cb1-243"></a><span class="pp">| ----------------</span> <span class="pp">| ---------------------</span> <span class="pp">|</span></span>
-<span id="cb1-244"><a href="#cb1-244"></a><span class="pp">|</span> $Y = AB + AC$    <span class="pp">|</span>  $Y = (A+B)(C+A)$  <span class="pp">|</span></span>
+<span id="cb1-242"><a href="#cb1-242"></a>| Sum of Products  |   Not Sum of Products |</span>
+<span id="cb1-243"><a href="#cb1-243"></a>| ---------------- | --------------------- |</span>
+<span id="cb1-244"><a href="#cb1-244"></a>| $Y = AB + AC$    |  $Y = (A+B)(C+A)$  |</span>
 <span id="cb1-245"><a href="#cb1-245"></a></span>
 <span id="cb1-246"><a href="#cb1-246"></a><span class="ss">- </span>"Simply" write down a boolean expression for every ‘1’ in the output.</span>
 <span id="cb1-247"><a href="#cb1-247"></a></span>
 <span id="cb1-248"><a href="#cb1-248"></a><span class="fu">## Example</span></span>
 <span id="cb1-249"><a href="#cb1-249"></a></span>
-<span id="cb1-250"><a href="#cb1-250"></a><span class="pp">|</span> A   <span class="pp">|</span> B   <span class="pp">|</span> C   <span class="pp">|</span> Y   <span class="pp">|</span></span>
-<span id="cb1-251"><a href="#cb1-251"></a><span class="pp">| ---</span> <span class="pp">| ---</span> <span class="pp">| ---</span> <span class="pp">| ---</span> <span class="pp">|</span></span>
-<span id="cb1-252"><a href="#cb1-252"></a><span class="pp">|</span> 0   <span class="pp">|</span> 0   <span class="pp">|</span> 0   <span class="pp">|</span> 1   <span class="pp">|</span></span>
-<span id="cb1-253"><a href="#cb1-253"></a><span class="pp">|</span> 0   <span class="pp">|</span> 0   <span class="pp">|</span> 1   <span class="pp">|</span> 0   <span class="pp">|</span></span>
-<span id="cb1-254"><a href="#cb1-254"></a><span class="pp">|</span> 0   <span class="pp">|</span> 1   <span class="pp">|</span> 0   <span class="pp">|</span> 1   <span class="pp">|</span></span>
-<span id="cb1-255"><a href="#cb1-255"></a><span class="pp">|</span> 0   <span class="pp">|</span> 1   <span class="pp">|</span> 1   <span class="pp">|</span> 0   <span class="pp">|</span></span>
-<span id="cb1-256"><a href="#cb1-256"></a><span class="pp">|</span> 1   <span class="pp">|</span> 0   <span class="pp">|</span> 0   <span class="pp">|</span> 0   <span class="pp">|</span></span>
-<span id="cb1-257"><a href="#cb1-257"></a><span class="pp">|</span> 1   <span class="pp">|</span> 0   <span class="pp">|</span> 1   <span class="pp">|</span> 1   <span class="pp">|</span></span>
-<span id="cb1-258"><a href="#cb1-258"></a><span class="pp">|</span> 1   <span class="pp">|</span> 1   <span class="pp">|</span> 0   <span class="pp">|</span> 0   <span class="pp">|</span></span>
-<span id="cb1-259"><a href="#cb1-259"></a><span class="pp">|</span> 1   <span class="pp">|</span> 1   <span class="pp">|</span> 1   <span class="pp">|</span> 0   <span class="pp">|</span></span>
+<span id="cb1-250"><a href="#cb1-250"></a>| A   | B   | C   | Y   |</span>
+<span id="cb1-251"><a href="#cb1-251"></a>| --- | --- | --- | --- |</span>
+<span id="cb1-252"><a href="#cb1-252"></a>| 0   | 0   | 0   | 1   |</span>
+<span id="cb1-253"><a href="#cb1-253"></a>| 0   | 0   | 1   | 0   |</span>
+<span id="cb1-254"><a href="#cb1-254"></a>| 0   | 1   | 0   | 1   |</span>
+<span id="cb1-255"><a href="#cb1-255"></a>| 0   | 1   | 1   | 0   |</span>
+<span id="cb1-256"><a href="#cb1-256"></a>| 1   | 0   | 0   | 0   |</span>
+<span id="cb1-257"><a href="#cb1-257"></a>| 1   | 0   | 1   | 1   |</span>
+<span id="cb1-258"><a href="#cb1-258"></a>| 1   | 1   | 0   | 0   |</span>
+<span id="cb1-259"><a href="#cb1-259"></a>| 1   | 1   | 1   | 0   |</span>
 <span id="cb1-260"><a href="#cb1-260"></a></span>
 <span id="cb1-261"><a href="#cb1-261"></a><span class="fu">## Add Column</span></span>
 <span id="cb1-262"><a href="#cb1-262"></a></span>
-<span id="cb1-263"><a href="#cb1-263"></a><span class="pp">|</span> A   <span class="pp">|</span> B   <span class="pp">|</span> C   <span class="pp">|</span> Y   <span class="pp">|</span>     <span class="pp">|</span></span>
-<span id="cb1-264"><a href="#cb1-264"></a><span class="pp">| ---</span> <span class="pp">| ---</span> <span class="pp">| ---</span> <span class="pp">| ---</span> <span class="pp">| ---</span> <span class="pp">|</span></span>
-<span id="cb1-265"><a href="#cb1-265"></a><span class="pp">|</span> 0   <span class="pp">|</span> 0   <span class="pp">|</span> 0   <span class="pp">|</span> 1   <span class="pp">|</span>     <span class="pp">|</span></span>
-<span id="cb1-266"><a href="#cb1-266"></a><span class="pp">|</span> 0   <span class="pp">|</span> 0   <span class="pp">|</span> 1   <span class="pp">|</span> 0   <span class="pp">|</span>     <span class="pp">|</span></span>
-<span id="cb1-267"><a href="#cb1-267"></a><span class="pp">|</span> 0   <span class="pp">|</span> 1   <span class="pp">|</span> 0   <span class="pp">|</span> 1   <span class="pp">|</span>     <span class="pp">|</span></span>
-<span id="cb1-268"><a href="#cb1-268"></a><span class="pp">|</span> 0   <span class="pp">|</span> 1   <span class="pp">|</span> 1   <span class="pp">|</span> 0   <span class="pp">|</span>     <span class="pp">|</span></span>
-<span id="cb1-269"><a href="#cb1-269"></a><span class="pp">|</span> 1   <span class="pp">|</span> 0   <span class="pp">|</span> 0   <span class="pp">|</span> 0   <span class="pp">|</span>     <span class="pp">|</span></span>
-<span id="cb1-270"><a href="#cb1-270"></a><span class="pp">|</span> 1   <span class="pp">|</span> 0   <span class="pp">|</span> 1   <span class="pp">|</span> 1   <span class="pp">|</span>     <span class="pp">|</span></span>
-<span id="cb1-271"><a href="#cb1-271"></a><span class="pp">|</span> 1   <span class="pp">|</span> 1   <span class="pp">|</span> 0   <span class="pp">|</span> 0   <span class="pp">|</span>     <span class="pp">|</span></span>
-<span id="cb1-272"><a href="#cb1-272"></a><span class="pp">|</span> 1   <span class="pp">|</span> 1   <span class="pp">|</span> 1   <span class="pp">|</span> 0   <span class="pp">|</span>     <span class="pp">|</span></span>
+<span id="cb1-263"><a href="#cb1-263"></a>| A   | B   | C   | Y   |     |</span>
+<span id="cb1-264"><a href="#cb1-264"></a>| --- | --- | --- | --- | --- |</span>
+<span id="cb1-265"><a href="#cb1-265"></a>| 0   | 0   | 0   | 1   |     |</span>
+<span id="cb1-266"><a href="#cb1-266"></a>| 0   | 0   | 1   | 0   |     |</span>
+<span id="cb1-267"><a href="#cb1-267"></a>| 0   | 1   | 0   | 1   |     |</span>
+<span id="cb1-268"><a href="#cb1-268"></a>| 0   | 1   | 1   | 0   |     |</span>
+<span id="cb1-269"><a href="#cb1-269"></a>| 1   | 0   | 0   | 0   |     |</span>
+<span id="cb1-270"><a href="#cb1-270"></a>| 1   | 0   | 1   | 1   |     |</span>
+<span id="cb1-271"><a href="#cb1-271"></a>| 1   | 1   | 0   | 0   |     |</span>
+<span id="cb1-272"><a href="#cb1-272"></a>| 1   | 1   | 1   | 0   |     |</span>
 <span id="cb1-273"><a href="#cb1-273"></a></span>
 <span id="cb1-274"><a href="#cb1-274"></a></span>
 <span id="cb1-275"><a href="#cb1-275"></a><span class="fu">## Express Requirements</span></span>
 <span id="cb1-276"><a href="#cb1-276"></a></span>
-<span id="cb1-277"><a href="#cb1-277"></a><span class="pp">|</span> A   <span class="pp">|</span> B   <span class="pp">|</span> C   <span class="pp">|</span> Y   <span class="pp">|</span>     <span class="pp">|</span></span>
-<span id="cb1-278"><a href="#cb1-278"></a><span class="pp">| ---</span> <span class="pp">| ---</span> <span class="pp">| ---</span> <span class="pp">| ---</span> <span class="pp">| ---</span> <span class="pp">|</span></span>
-<span id="cb1-279"><a href="#cb1-279"></a><span class="pp">|</span> 0   <span class="pp">|</span> 0   <span class="pp">|</span> 0   <span class="pp">|</span> 1   <span class="pp">|</span> <span class="in">`!A &amp; !B &amp; !C`</span>    <span class="pp">|</span></span>
-<span id="cb1-280"><a href="#cb1-280"></a><span class="pp">|</span> 0   <span class="pp">|</span> 0   <span class="pp">|</span> 1   <span class="pp">|</span> 0   <span class="pp">|</span>     <span class="pp">|</span></span>
-<span id="cb1-281"><a href="#cb1-281"></a><span class="pp">|</span> 0   <span class="pp">|</span> 1   <span class="pp">|</span> 0   <span class="pp">|</span> 1   <span class="pp">|</span>  <span class="in">`!A &amp; B &amp; !C`</span>   <span class="pp">|</span></span>
-<span id="cb1-282"><a href="#cb1-282"></a><span class="pp">|</span> 0   <span class="pp">|</span> 1   <span class="pp">|</span> 1   <span class="pp">|</span> 0   <span class="pp">|</span>     <span class="pp">|</span></span>
-<span id="cb1-283"><a href="#cb1-283"></a><span class="pp">|</span> 1   <span class="pp">|</span> 0   <span class="pp">|</span> 0   <span class="pp">|</span> 0   <span class="pp">|</span>     <span class="pp">|</span></span>
-<span id="cb1-284"><a href="#cb1-284"></a><span class="pp">|</span> 1   <span class="pp">|</span> 0   <span class="pp">|</span> 1   <span class="pp">|</span> 1   <span class="pp">|</span>  <span class="in">`A &amp; !B &amp; C`</span>   <span class="pp">|</span></span>
-<span id="cb1-285"><a href="#cb1-285"></a><span class="pp">|</span> 1   <span class="pp">|</span> 1   <span class="pp">|</span> 0   <span class="pp">|</span> 0   <span class="pp">|</span>     <span class="pp">|</span></span>
-<span id="cb1-286"><a href="#cb1-286"></a><span class="pp">|</span> 1   <span class="pp">|</span> 1   <span class="pp">|</span> 1   <span class="pp">|</span> 0   <span class="pp">|</span>     <span class="pp">|</span></span>
+<span id="cb1-277"><a href="#cb1-277"></a>| A   | B   | C   | Y   |     |</span>
+<span id="cb1-278"><a href="#cb1-278"></a>| --- | --- | --- | --- | --- |</span>
+<span id="cb1-279"><a href="#cb1-279"></a>| 0   | 0   | 0   | 1   | <span class="in">`!A &amp; !B &amp; !C`</span>    |</span>
+<span id="cb1-280"><a href="#cb1-280"></a>| 0   | 0   | 1   | 0   |     |</span>
+<span id="cb1-281"><a href="#cb1-281"></a>| 0   | 1   | 0   | 1   |  <span class="in">`!A &amp; B &amp; !C`</span>   |</span>
+<span id="cb1-282"><a href="#cb1-282"></a>| 0   | 1   | 1   | 0   |     |</span>
+<span id="cb1-283"><a href="#cb1-283"></a>| 1   | 0   | 0   | 0   |     |</span>
+<span id="cb1-284"><a href="#cb1-284"></a>| 1   | 0   | 1   | 1   |  <span class="in">`A &amp; !B &amp; C`</span>   |</span>
+<span id="cb1-285"><a href="#cb1-285"></a>| 1   | 1   | 0   | 0   |     |</span>
+<span id="cb1-286"><a href="#cb1-286"></a>| 1   | 1   | 1   | 0   |     |</span>
 <span id="cb1-287"><a href="#cb1-287"></a></span>
 <span id="cb1-288"><a href="#cb1-288"></a><span class="fu">## Sum Requirements</span></span>
 <span id="cb1-289"><a href="#cb1-289"></a></span>
@@ -3013,20 +2773,20 @@ window.Quarto = {
 <span id="cb1-302"><a href="#cb1-302"></a></span>
 <span id="cb1-303"><a href="#cb1-303"></a><span class="fu">## Exercise</span></span>
 <span id="cb1-304"><a href="#cb1-304"></a></span>
-<span id="cb1-305"><a href="#cb1-305"></a><span class="pp">|</span> A   <span class="pp">|</span> B   <span class="pp">|</span> C   <span class="pp">|</span> Y   <span class="pp">|</span></span>
-<span id="cb1-306"><a href="#cb1-306"></a><span class="pp">| ---</span> <span class="pp">| ---</span> <span class="pp">| ---</span> <span class="pp">| ---</span> <span class="pp">|</span></span>
-<span id="cb1-307"><a href="#cb1-307"></a><span class="pp">|</span> 0   <span class="pp">|</span> 0   <span class="pp">|</span> 0   <span class="pp">|</span> 0   <span class="pp">|</span></span>
-<span id="cb1-308"><a href="#cb1-308"></a><span class="pp">|</span> 0   <span class="pp">|</span> 0   <span class="pp">|</span> 1   <span class="pp">|</span> 1   <span class="pp">|</span></span>
-<span id="cb1-309"><a href="#cb1-309"></a><span class="pp">|</span> 0   <span class="pp">|</span> 1   <span class="pp">|</span> 0   <span class="pp">|</span> 0   <span class="pp">|</span></span>
-<span id="cb1-310"><a href="#cb1-310"></a><span class="pp">|</span> 0   <span class="pp">|</span> 1   <span class="pp">|</span> 1   <span class="pp">|</span> 0   <span class="pp">|</span></span>
-<span id="cb1-311"><a href="#cb1-311"></a><span class="pp">|</span> 1   <span class="pp">|</span> 0   <span class="pp">|</span> 0   <span class="pp">|</span> 1   <span class="pp">|</span></span>
-<span id="cb1-312"><a href="#cb1-312"></a><span class="pp">|</span> 1   <span class="pp">|</span> 0   <span class="pp">|</span> 1   <span class="pp">|</span> 0   <span class="pp">|</span></span>
-<span id="cb1-313"><a href="#cb1-313"></a><span class="pp">|</span> 1   <span class="pp">|</span> 1   <span class="pp">|</span> 0   <span class="pp">|</span> 1   <span class="pp">|</span></span>
-<span id="cb1-314"><a href="#cb1-314"></a><span class="pp">|</span> 1   <span class="pp">|</span> 1   <span class="pp">|</span> 1   <span class="pp">|</span> 1   <span class="pp">|</span></span>
+<span id="cb1-305"><a href="#cb1-305"></a>| A   | B   | C   | Y   |</span>
+<span id="cb1-306"><a href="#cb1-306"></a>| --- | --- | --- | --- |</span>
+<span id="cb1-307"><a href="#cb1-307"></a>| 0   | 0   | 0   | 0   |</span>
+<span id="cb1-308"><a href="#cb1-308"></a>| 0   | 0   | 1   | 1   |</span>
+<span id="cb1-309"><a href="#cb1-309"></a>| 0   | 1   | 0   | 0   |</span>
+<span id="cb1-310"><a href="#cb1-310"></a>| 0   | 1   | 1   | 0   |</span>
+<span id="cb1-311"><a href="#cb1-311"></a>| 1   | 0   | 0   | 1   |</span>
+<span id="cb1-312"><a href="#cb1-312"></a>| 1   | 0   | 1   | 0   |</span>
+<span id="cb1-313"><a href="#cb1-313"></a>| 1   | 1   | 0   | 1   |</span>
+<span id="cb1-314"><a href="#cb1-314"></a>| 1   | 1   | 1   | 1   |</span>
 <span id="cb1-315"><a href="#cb1-315"></a></span>
 <span id="cb1-316"><a href="#cb1-316"></a><span class="fu">## Solution</span></span>
 <span id="cb1-317"><a href="#cb1-317"></a></span>
-<span id="cb1-318"><a href="#cb1-318"></a><span class="dt">&lt;</span><span class="kw">details</span><span class="dt">&gt;</span></span>
+<span id="cb1-318"><a href="#cb1-318"></a>&lt;details&gt;</span>
 <span id="cb1-319"><a href="#cb1-319"></a></span>
 <span id="cb1-320"><a href="#cb1-320"></a><span class="in">`(!A &amp; !B &amp; C) |`</span></span>
 <span id="cb1-321"><a href="#cb1-321"></a><span class="in">`(A &amp; !B &amp; !C) |`</span></span>
@@ -3037,7 +2797,7 @@ window.Quarto = {
 <span id="cb1-326"><a href="#cb1-326"></a>(\neg A \land \neg B \land C) \lor (A \land \neg B \land \neg C) \lor (A \land B \land \neg C) \lor (A \land B \land C)</span>
 <span id="cb1-327"><a href="#cb1-327"></a>$$</span>
 <span id="cb1-328"><a href="#cb1-328"></a></span>
-<span id="cb1-329"><a href="#cb1-329"></a><span class="dt">&lt;/</span><span class="kw">details</span><span class="dt">&gt;</span></span>
+<span id="cb1-329"><a href="#cb1-329"></a>&lt;/details&gt;</span>
 <span id="cb1-330"><a href="#cb1-330"></a></span>
 <span id="cb1-331"><a href="#cb1-331"></a><span class="fu">## A Systematic Design Approach</span></span>
 <span id="cb1-332"><a href="#cb1-332"></a></span>
@@ -3069,16 +2829,16 @@ window.Quarto = {
 <span id="cb1-358"><a href="#cb1-358"></a>::: {.column width="50%"}</span>
 <span id="cb1-359"><a href="#cb1-359"></a></span>
 <span id="cb1-360"><a href="#cb1-360"></a></span>
-<span id="cb1-361"><a href="#cb1-361"></a><span class="pp">|</span> A   <span class="pp">|</span> B   <span class="pp">|</span> C   <span class="pp">|</span> Y   <span class="pp">|</span></span>
-<span id="cb1-362"><a href="#cb1-362"></a><span class="pp">| ---</span> <span class="pp">| ---</span> <span class="pp">| ---</span> <span class="pp">| ---</span> <span class="pp">|</span></span>
-<span id="cb1-363"><a href="#cb1-363"></a><span class="pp">|</span> 0   <span class="pp">|</span> 0   <span class="pp">|</span> 0   <span class="pp">|</span> 1   <span class="pp">|</span></span>
-<span id="cb1-364"><a href="#cb1-364"></a><span class="pp">|</span> 0   <span class="pp">|</span> 0   <span class="pp">|</span> 1   <span class="pp">|</span> 0   <span class="pp">|</span></span>
-<span id="cb1-365"><a href="#cb1-365"></a><span class="pp">|</span> 0   <span class="pp">|</span> 1   <span class="pp">|</span> 0   <span class="pp">|</span> 1   <span class="pp">|</span></span>
-<span id="cb1-366"><a href="#cb1-366"></a><span class="pp">|</span> 0   <span class="pp">|</span> 1   <span class="pp">|</span> 1   <span class="pp">|</span> 0   <span class="pp">|</span></span>
-<span id="cb1-367"><a href="#cb1-367"></a><span class="pp">|</span> 1   <span class="pp">|</span> 0   <span class="pp">|</span> 0   <span class="pp">|</span> 0   <span class="pp">|</span></span>
-<span id="cb1-368"><a href="#cb1-368"></a><span class="pp">|</span> 1   <span class="pp">|</span> 0   <span class="pp">|</span> 1   <span class="pp">|</span> 1   <span class="pp">|</span></span>
-<span id="cb1-369"><a href="#cb1-369"></a><span class="pp">|</span> 1   <span class="pp">|</span> 1   <span class="pp">|</span> 0   <span class="pp">|</span> 0   <span class="pp">|</span></span>
-<span id="cb1-370"><a href="#cb1-370"></a><span class="pp">|</span> 1   <span class="pp">|</span> 1   <span class="pp">|</span> 1   <span class="pp">|</span> 0   <span class="pp">|</span></span>
+<span id="cb1-361"><a href="#cb1-361"></a>| A   | B   | C   | Y   |</span>
+<span id="cb1-362"><a href="#cb1-362"></a>| --- | --- | --- | --- |</span>
+<span id="cb1-363"><a href="#cb1-363"></a>| 0   | 0   | 0   | 1   |</span>
+<span id="cb1-364"><a href="#cb1-364"></a>| 0   | 0   | 1   | 0   |</span>
+<span id="cb1-365"><a href="#cb1-365"></a>| 0   | 1   | 0   | 1   |</span>
+<span id="cb1-366"><a href="#cb1-366"></a>| 0   | 1   | 1   | 0   |</span>
+<span id="cb1-367"><a href="#cb1-367"></a>| 1   | 0   | 0   | 0   |</span>
+<span id="cb1-368"><a href="#cb1-368"></a>| 1   | 0   | 1   | 1   |</span>
+<span id="cb1-369"><a href="#cb1-369"></a>| 1   | 1   | 0   | 0   |</span>
+<span id="cb1-370"><a href="#cb1-370"></a>| 1   | 1   | 1   | 0   |</span>
 <span id="cb1-371"><a href="#cb1-371"></a></span>
 <span id="cb1-372"><a href="#cb1-372"></a>:::</span>
 <span id="cb1-373"><a href="#cb1-373"></a></span>
@@ -3115,7 +2875,7 @@ window.Quarto = {
 <span id="cb1-404"><a href="#cb1-404"></a>::: {.column width="50%"}</span>
 <span id="cb1-405"><a href="#cb1-405"></a></span>
 <span id="cb1-406"><a href="#cb1-406"></a></span>
-<span id="cb1-407"><a href="#cb1-407"></a><span class="dt">&lt;</span><span class="kw">img</span><span class="ot"> style</span><span class="op">=</span><span class="st">"transform:scale(2);transform-origin: top left"</span><span class="ot"> src</span><span class="op">=</span><span class="st">"drawio/21_synthesis.drawio.svg"</span><span class="dt">&gt;</span></span>
+<span id="cb1-407"><a href="#cb1-407"></a>&lt;img style="transform:scale(2);transform-origin: top left" src="drawio/21_synthesis.drawio.svg"&gt;</span>
 <span id="cb1-408"><a href="#cb1-408"></a></span>
 <span id="cb1-409"><a href="#cb1-409"></a>:::</span>
 <span id="cb1-410"><a href="#cb1-410"></a></span>
@@ -3160,32 +2920,32 @@ window.Quarto = {
 <span id="cb1-449"><a href="#cb1-449"></a></span>
 <span id="cb1-450"><a href="#cb1-450"></a>::: {.column width="50%"}</span>
 <span id="cb1-451"><a href="#cb1-451"></a></span>
-<span id="cb1-452"><a href="#cb1-452"></a><span class="pp">|</span> $A_1$ <span class="pp">|</span> $A_0$ <span class="pp">|</span> $B_1$ <span class="pp">|</span> $B_0$ <span class="pp">|</span> $Y$ <span class="pp">|</span></span>
-<span id="cb1-453"><a href="#cb1-453"></a><span class="pp">| :---:</span> <span class="pp">| :---:</span> <span class="pp">| :---:</span> <span class="pp">| :---:</span> <span class="pp">| :---:</span> <span class="pp">|</span></span>
-<span id="cb1-454"><a href="#cb1-454"></a><span class="pp">|</span> 0 <span class="pp">|</span> 0 <span class="pp">|</span> 0 <span class="pp">|</span> 0 <span class="pp">|</span> 0 <span class="pp">|</span></span>
-<span id="cb1-455"><a href="#cb1-455"></a><span class="pp">|</span> 0 <span class="pp">|</span> 0 <span class="pp">|</span> 1 <span class="pp">|</span> 0 <span class="pp">|</span> 0 <span class="pp">|</span></span>
-<span id="cb1-456"><a href="#cb1-456"></a><span class="pp">|</span> 0 <span class="pp">|</span> 0 <span class="pp">|</span> 0 <span class="pp">|</span> 1 <span class="pp">|</span> 0 <span class="pp">|</span></span>
-<span id="cb1-457"><a href="#cb1-457"></a><span class="pp">|</span> 0 <span class="pp">|</span> 0 <span class="pp">|</span> 1 <span class="pp">|</span> 1 <span class="pp">|</span> 0 <span class="pp">|</span></span>
-<span id="cb1-458"><a href="#cb1-458"></a><span class="pp">|</span> 1 <span class="pp">|</span> 0 <span class="pp">|</span> 0 <span class="pp">|</span> 0 <span class="pp">|</span> 1 <span class="pp">|</span></span>
-<span id="cb1-459"><a href="#cb1-459"></a><span class="pp">|</span> 1 <span class="pp">|</span> 0 <span class="pp">|</span> 1 <span class="pp">|</span> 0 <span class="pp">|</span> 0 <span class="pp">|</span></span>
-<span id="cb1-460"><a href="#cb1-460"></a><span class="pp">|</span> 1 <span class="pp">|</span> 0 <span class="pp">|</span> 0 <span class="pp">|</span> 1 <span class="pp">|</span> 1 <span class="pp">|</span></span>
-<span id="cb1-461"><a href="#cb1-461"></a><span class="pp">|</span> 1 <span class="pp">|</span> 0 <span class="pp">|</span> 1 <span class="pp">|</span> 1 <span class="pp">|</span> 0 <span class="pp">|</span></span>
+<span id="cb1-452"><a href="#cb1-452"></a>| $A_1$ | $A_0$ | $B_1$ | $B_0$ | $Y$ |</span>
+<span id="cb1-453"><a href="#cb1-453"></a>| :---: | :---: | :---: | :---: | :---: |</span>
+<span id="cb1-454"><a href="#cb1-454"></a>| 0 | 0 | 0 | 0 | 0 |</span>
+<span id="cb1-455"><a href="#cb1-455"></a>| 0 | 0 | 1 | 0 | 0 |</span>
+<span id="cb1-456"><a href="#cb1-456"></a>| 0 | 0 | 0 | 1 | 0 |</span>
+<span id="cb1-457"><a href="#cb1-457"></a>| 0 | 0 | 1 | 1 | 0 |</span>
+<span id="cb1-458"><a href="#cb1-458"></a>| 1 | 0 | 0 | 0 | 1 |</span>
+<span id="cb1-459"><a href="#cb1-459"></a>| 1 | 0 | 1 | 0 | 0 |</span>
+<span id="cb1-460"><a href="#cb1-460"></a>| 1 | 0 | 0 | 1 | 1 |</span>
+<span id="cb1-461"><a href="#cb1-461"></a>| 1 | 0 | 1 | 1 | 0 |</span>
 <span id="cb1-462"><a href="#cb1-462"></a></span>
 <span id="cb1-463"><a href="#cb1-463"></a></span>
 <span id="cb1-464"><a href="#cb1-464"></a>:::</span>
 <span id="cb1-465"><a href="#cb1-465"></a></span>
 <span id="cb1-466"><a href="#cb1-466"></a>::: {.column width="50%"}</span>
 <span id="cb1-467"><a href="#cb1-467"></a></span>
-<span id="cb1-468"><a href="#cb1-468"></a><span class="pp">|</span> $A_1$ <span class="pp">|</span> $A_0$ <span class="pp">|</span> $B_1$ <span class="pp">|</span> $B_0$ <span class="pp">|</span> $Y$ <span class="pp">|</span></span>
-<span id="cb1-469"><a href="#cb1-469"></a><span class="pp">| :---:</span> <span class="pp">| :---:</span> <span class="pp">| :---:</span> <span class="pp">| :---:</span> <span class="pp">| :---:</span> <span class="pp">|</span></span>
-<span id="cb1-470"><a href="#cb1-470"></a><span class="pp">|</span> 0 <span class="pp">|</span> 1 <span class="pp">|</span> 0 <span class="pp">|</span> 0 <span class="pp">|</span> 1 <span class="pp">|</span></span>
-<span id="cb1-471"><a href="#cb1-471"></a><span class="pp">|</span> 0 <span class="pp">|</span> 1 <span class="pp">|</span> 1 <span class="pp">|</span> 0 <span class="pp">|</span> 0 <span class="pp">|</span></span>
-<span id="cb1-472"><a href="#cb1-472"></a><span class="pp">|</span> 0 <span class="pp">|</span> 1 <span class="pp">|</span> 0 <span class="pp">|</span> 1 <span class="pp">|</span> 0 <span class="pp">|</span></span>
-<span id="cb1-473"><a href="#cb1-473"></a><span class="pp">|</span> 0 <span class="pp">|</span> 1 <span class="pp">|</span> 1 <span class="pp">|</span> 1 <span class="pp">|</span> 0 <span class="pp">|</span></span>
-<span id="cb1-474"><a href="#cb1-474"></a><span class="pp">|</span> 1 <span class="pp">|</span> 1 <span class="pp">|</span> 0 <span class="pp">|</span> 0 <span class="pp">|</span> 1 <span class="pp">|</span></span>
-<span id="cb1-475"><a href="#cb1-475"></a><span class="pp">|</span> 1 <span class="pp">|</span> 1 <span class="pp">|</span> 1 <span class="pp">|</span> 0 <span class="pp">|</span> 1 <span class="pp">|</span></span>
-<span id="cb1-476"><a href="#cb1-476"></a><span class="pp">|</span> 1 <span class="pp">|</span> 1 <span class="pp">|</span> 0 <span class="pp">|</span> 1 <span class="pp">|</span> 1 <span class="pp">|</span></span>
-<span id="cb1-477"><a href="#cb1-477"></a><span class="pp">|</span> 1 <span class="pp">|</span> 1 <span class="pp">|</span> 1 <span class="pp">|</span> 1 <span class="pp">|</span> 0 <span class="pp">|</span> </span>
+<span id="cb1-468"><a href="#cb1-468"></a>| $A_1$ | $A_0$ | $B_1$ | $B_0$ | $Y$ |</span>
+<span id="cb1-469"><a href="#cb1-469"></a>| :---: | :---: | :---: | :---: | :---: |</span>
+<span id="cb1-470"><a href="#cb1-470"></a>| 0 | 1 | 0 | 0 | 1 |</span>
+<span id="cb1-471"><a href="#cb1-471"></a>| 0 | 1 | 1 | 0 | 0 |</span>
+<span id="cb1-472"><a href="#cb1-472"></a>| 0 | 1 | 0 | 1 | 0 |</span>
+<span id="cb1-473"><a href="#cb1-473"></a>| 0 | 1 | 1 | 1 | 0 |</span>
+<span id="cb1-474"><a href="#cb1-474"></a>| 1 | 1 | 0 | 0 | 1 |</span>
+<span id="cb1-475"><a href="#cb1-475"></a>| 1 | 1 | 1 | 0 | 1 |</span>
+<span id="cb1-476"><a href="#cb1-476"></a>| 1 | 1 | 0 | 1 | 1 |</span>
+<span id="cb1-477"><a href="#cb1-477"></a>| 1 | 1 | 1 | 1 | 0 | </span>
 <span id="cb1-478"><a href="#cb1-478"></a></span>
 <span id="cb1-479"><a href="#cb1-479"></a>:::</span>
 <span id="cb1-480"><a href="#cb1-480"></a></span>
@@ -3194,57 +2954,57 @@ window.Quarto = {
 <span id="cb1-483"><a href="#cb1-483"></a><span class="fu">## Ones Only{.smaller}</span></span>
 <span id="cb1-484"><a href="#cb1-484"></a></span>
 <span id="cb1-485"><a href="#cb1-485"></a></span>
-<span id="cb1-486"><a href="#cb1-486"></a><span class="pp">|</span> $A_1$ <span class="pp">|</span> $A_0$ <span class="pp">|</span> $B_1$ <span class="pp">|</span> $B_0$ <span class="pp">|</span> $Y$ <span class="pp">|</span></span>
-<span id="cb1-487"><a href="#cb1-487"></a><span class="pp">| :---:</span> <span class="pp">| :---:</span> <span class="pp">| :---:</span> <span class="pp">| :---:</span> <span class="pp">| :---:</span> <span class="pp">|</span></span>
-<span id="cb1-488"><a href="#cb1-488"></a><span class="pp">|</span> 1 <span class="pp">|</span> 0 <span class="pp">|</span> 0 <span class="pp">|</span> 0 <span class="pp">|</span> 1 <span class="pp">|</span></span>
-<span id="cb1-489"><a href="#cb1-489"></a><span class="pp">|</span> 1 <span class="pp">|</span> 0 <span class="pp">|</span> 0 <span class="pp">|</span> 1 <span class="pp">|</span> 1 <span class="pp">|</span></span>
-<span id="cb1-490"><a href="#cb1-490"></a><span class="pp">|</span> 0 <span class="pp">|</span> 1 <span class="pp">|</span> 0 <span class="pp">|</span> 0 <span class="pp">|</span> 1 <span class="pp">|</span></span>
-<span id="cb1-491"><a href="#cb1-491"></a><span class="pp">|</span> 1 <span class="pp">|</span> 1 <span class="pp">|</span> 0 <span class="pp">|</span> 0 <span class="pp">|</span> 1 <span class="pp">|</span></span>
-<span id="cb1-492"><a href="#cb1-492"></a><span class="pp">|</span> 1 <span class="pp">|</span> 1 <span class="pp">|</span> 1 <span class="pp">|</span> 0 <span class="pp">|</span> 1 <span class="pp">|</span></span>
-<span id="cb1-493"><a href="#cb1-493"></a><span class="pp">|</span> 1 <span class="pp">|</span> 1 <span class="pp">|</span> 0 <span class="pp">|</span> 1 <span class="pp">|</span> 1 <span class="pp">|</span></span>
+<span id="cb1-486"><a href="#cb1-486"></a>| $A_1$ | $A_0$ | $B_1$ | $B_0$ | $Y$ |</span>
+<span id="cb1-487"><a href="#cb1-487"></a>| :---: | :---: | :---: | :---: | :---: |</span>
+<span id="cb1-488"><a href="#cb1-488"></a>| 1 | 0 | 0 | 0 | 1 |</span>
+<span id="cb1-489"><a href="#cb1-489"></a>| 1 | 0 | 0 | 1 | 1 |</span>
+<span id="cb1-490"><a href="#cb1-490"></a>| 0 | 1 | 0 | 0 | 1 |</span>
+<span id="cb1-491"><a href="#cb1-491"></a>| 1 | 1 | 0 | 0 | 1 |</span>
+<span id="cb1-492"><a href="#cb1-492"></a>| 1 | 1 | 1 | 0 | 1 |</span>
+<span id="cb1-493"><a href="#cb1-493"></a>| 1 | 1 | 0 | 1 | 1 |</span>
 <span id="cb1-494"><a href="#cb1-494"></a></span>
 <span id="cb1-495"><a href="#cb1-495"></a><span class="fu">## $\LaTeX$ Aside</span></span>
 <span id="cb1-496"><a href="#cb1-496"></a></span>
 <span id="cb1-497"><a href="#cb1-497"></a><span class="ss">- </span>You can use a variety of techniques to show negation.</span>
 <span id="cb1-498"><a href="#cb1-498"></a><span class="ss">- </span>Thus far I have often used:</span>
 <span id="cb1-499"><a href="#cb1-499"></a></span>
-<span id="cb1-500"><a href="#cb1-500"></a><span class="pp">|||</span></span>
-<span id="cb1-501"><a href="#cb1-501"></a><span class="pp">|</span>-<span class="pp">|</span>-<span class="pp">|</span></span>
-<span id="cb1-502"><a href="#cb1-502"></a><span class="pp">|</span><span class="in">`\neg A`</span> <span class="pp">|</span> $\neg A$ <span class="pp">|</span></span>
+<span id="cb1-500"><a href="#cb1-500"></a>|||</span>
+<span id="cb1-501"><a href="#cb1-501"></a>|-|-|</span>
+<span id="cb1-502"><a href="#cb1-502"></a>|<span class="in">`\neg A`</span> | $\neg A$ |</span>
 <span id="cb1-503"><a href="#cb1-503"></a></span>
 <span id="cb1-504"><a href="#cb1-504"></a><span class="ss">- </span>It is not uncommon, but often clunky to use:</span>
 <span id="cb1-505"><a href="#cb1-505"></a></span>
-<span id="cb1-506"><a href="#cb1-506"></a><span class="pp">|||</span></span>
-<span id="cb1-507"><a href="#cb1-507"></a><span class="pp">|</span>-<span class="pp">|</span>-<span class="pp">|</span></span>
-<span id="cb1-508"><a href="#cb1-508"></a><span class="pp">|</span><span class="in">`\not A`</span> <span class="pp">|</span> $\not A$ <span class="pp">|</span></span>
+<span id="cb1-506"><a href="#cb1-506"></a>|||</span>
+<span id="cb1-507"><a href="#cb1-507"></a>|-|-|</span>
+<span id="cb1-508"><a href="#cb1-508"></a>|<span class="in">`\not A`</span> | $\not A$ |</span>
 <span id="cb1-509"><a href="#cb1-509"></a></span>
 <span id="cb1-510"><a href="#cb1-510"></a></span>
 <span id="cb1-511"><a href="#cb1-511"></a><span class="fu">## Bars</span></span>
 <span id="cb1-512"><a href="#cb1-512"></a></span>
 <span id="cb1-513"><a href="#cb1-513"></a><span class="ss">- </span>The cleanest is probably "bar"</span>
 <span id="cb1-514"><a href="#cb1-514"></a></span>
-<span id="cb1-515"><a href="#cb1-515"></a><span class="pp">|||</span></span>
-<span id="cb1-516"><a href="#cb1-516"></a><span class="pp">|</span>-<span class="pp">|</span>-<span class="pp">|</span></span>
-<span id="cb1-517"><a href="#cb1-517"></a><span class="pp">|</span><span class="in">`\bar A`</span> <span class="pp">|</span> $\bar A$ <span class="pp">|</span></span>
+<span id="cb1-515"><a href="#cb1-515"></a>|||</span>
+<span id="cb1-516"><a href="#cb1-516"></a>|-|-|</span>
+<span id="cb1-517"><a href="#cb1-517"></a>|<span class="in">`\bar A`</span> | $\bar A$ |</span>
 <span id="cb1-518"><a href="#cb1-518"></a></span>
 <span id="cb1-519"><a href="#cb1-519"></a><span class="ss">- </span>Often over expressions as "overline"</span>
 <span id="cb1-520"><a href="#cb1-520"></a></span>
-<span id="cb1-521"><a href="#cb1-521"></a><span class="pp">|||</span></span>
-<span id="cb1-522"><a href="#cb1-522"></a><span class="pp">|</span>-<span class="pp">|</span>-<span class="pp">|</span></span>
-<span id="cb1-523"><a href="#cb1-523"></a><span class="pp">|</span><span class="in">`\overline{A_0B_1}`</span> <span class="pp">|</span> $\overline{A_0B_1}$ <span class="pp">|</span></span>
+<span id="cb1-521"><a href="#cb1-521"></a>|||</span>
+<span id="cb1-522"><a href="#cb1-522"></a>|-|-|</span>
+<span id="cb1-523"><a href="#cb1-523"></a>|<span class="in">`\overline{A_0B_1}`</span> | $\overline{A_0B_1}$ |</span>
 <span id="cb1-524"><a href="#cb1-524"></a></span>
 <span id="cb1-525"><a href="#cb1-525"></a></span>
 <span id="cb1-526"><a href="#cb1-526"></a><span class="fu">## Expressions{.smaller}</span></span>
 <span id="cb1-527"><a href="#cb1-527"></a></span>
 <span id="cb1-528"><a href="#cb1-528"></a></span>
-<span id="cb1-529"><a href="#cb1-529"></a><span class="pp">|</span> $A_1$ <span class="pp">|</span> $A_0$ <span class="pp">|</span> $B_1$ <span class="pp">|</span> $B_0$ <span class="pp">|</span> $Y$ <span class="pp">|</span> Expression <span class="pp">|</span></span>
-<span id="cb1-530"><a href="#cb1-530"></a><span class="pp">| :---:</span> <span class="pp">| :---:</span> <span class="pp">| :---:</span> <span class="pp">| :---:</span> <span class="pp">|  :---:</span> <span class="pp">| :---:</span> <span class="pp">|</span> </span>
-<span id="cb1-531"><a href="#cb1-531"></a><span class="pp">|</span> 1 <span class="pp">|</span> 0 <span class="pp">|</span> 0 <span class="pp">|</span> 0 <span class="pp">|</span> 1 <span class="pp">|</span>$A_1\overline{A_0B_1B_0}$<span class="pp">|</span> </span>
-<span id="cb1-532"><a href="#cb1-532"></a><span class="pp">|</span> 1 <span class="pp">|</span> 0 <span class="pp">|</span> 0 <span class="pp">|</span> 1 <span class="pp">|</span> 1 <span class="pp">|</span>$A_1\overline{A_0B_1}B_0$<span class="pp">|</span> </span>
-<span id="cb1-533"><a href="#cb1-533"></a><span class="pp">|</span> 0 <span class="pp">|</span> 1 <span class="pp">|</span> 0 <span class="pp">|</span> 0 <span class="pp">|</span> 1 <span class="pp">|</span>$\overline{A_1}A_0\overline{B_1B_0}$<span class="pp">|</span> </span>
-<span id="cb1-534"><a href="#cb1-534"></a><span class="pp">|</span> 1 <span class="pp">|</span> 1 <span class="pp">|</span> 0 <span class="pp">|</span> 0 <span class="pp">|</span> 1 <span class="pp">|</span>$A_1A_0\overline{B_1B_0}$<span class="pp">|</span></span>
-<span id="cb1-535"><a href="#cb1-535"></a><span class="pp">|</span> 1 <span class="pp">|</span> 1 <span class="pp">|</span> 0 <span class="pp">|</span> 1 <span class="pp">|</span> 1 <span class="pp">|</span>$A_1A_0\overline{B_1}B_0$<span class="pp">|</span></span>
-<span id="cb1-536"><a href="#cb1-536"></a><span class="pp">|</span> 1 <span class="pp">|</span> 1 <span class="pp">|</span> 1 <span class="pp">|</span> 0 <span class="pp">|</span> 1 <span class="pp">|</span>$A_1A_0B_1\overline{B_0}$<span class="pp">|</span></span>
+<span id="cb1-529"><a href="#cb1-529"></a>| $A_1$ | $A_0$ | $B_1$ | $B_0$ | $Y$ | Expression |</span>
+<span id="cb1-530"><a href="#cb1-530"></a>| :---: | :---: | :---: | :---: |  :---: | :---: | </span>
+<span id="cb1-531"><a href="#cb1-531"></a>| 1 | 0 | 0 | 0 | 1 |$A_1\overline{A_0B_1B_0}$| </span>
+<span id="cb1-532"><a href="#cb1-532"></a>| 1 | 0 | 0 | 1 | 1 |$A_1\overline{A_0B_1}B_0$| </span>
+<span id="cb1-533"><a href="#cb1-533"></a>| 0 | 1 | 0 | 0 | 1 |$\overline{A_1}A_0\overline{B_1B_0}$| </span>
+<span id="cb1-534"><a href="#cb1-534"></a>| 1 | 1 | 0 | 0 | 1 |$A_1A_0\overline{B_1B_0}$|</span>
+<span id="cb1-535"><a href="#cb1-535"></a>| 1 | 1 | 0 | 1 | 1 |$A_1A_0\overline{B_1}B_0$|</span>
+<span id="cb1-536"><a href="#cb1-536"></a>| 1 | 1 | 1 | 0 | 1 |$A_1A_0B_1\overline{B_0}$|</span>
 <span id="cb1-537"><a href="#cb1-537"></a></span>
 <span id="cb1-538"><a href="#cb1-538"></a></span>
 <span id="cb1-539"><a href="#cb1-539"></a><span class="fu">## Altogether</span></span>
@@ -3265,8 +3025,8 @@ window.Quarto = {
 <span id="cb1-554"><a href="#cb1-554"></a><span class="ss">- </span>There must be a better way?</span>
 <span id="cb1-555"><a href="#cb1-555"></a><span class="ss">    - </span>In this case: $A_1\overline{B_1}$ captures 4 of 6 cases.</span>
 <span id="cb1-556"><a href="#cb1-556"></a><span class="ss">    - </span>Other two are:</span>
-<span id="cb1-557"><a href="#cb1-557"></a><span class="ss">        - </span>$A_0\overline{B_1B_0}</span>
-<span id="cb1-558"><a href="#cb1-558"></a><span class="ss">        - </span>$A_1A_0\overline{B_0}</span>
+<span id="cb1-557"><a href="#cb1-557"></a><span class="ss">        - </span>$A_0\overline{B_1B_0}$</span>
+<span id="cb1-558"><a href="#cb1-558"></a><span class="ss">        - </span>$A_1A_0\overline{B_0}$</span>
 <span id="cb1-559"><a href="#cb1-559"></a><span class="ss">    - </span>That... seems easier!</span>
 <span id="cb1-560"><a href="#cb1-560"></a><span class="ss">- </span>I don't know if that's optimal, its just what I perceived!</span>
 <span id="cb1-561"><a href="#cb1-561"></a></span>
@@ -3291,279 +3051,52 @@ window.Quarto = {
 <span id="cb1-580"><a href="#cb1-580"></a></span>
 <span id="cb1-581"><a href="#cb1-581"></a><span class="fu">## Recall: Transistor Count</span></span>
 <span id="cb1-582"><a href="#cb1-582"></a></span>
-<span id="cb1-583"><a href="#cb1-583"></a><span class="pp">|</span> Gate<span class="pp">|</span>   Number of Transistors<span class="pp">|</span></span>
-<span id="cb1-584"><a href="#cb1-584"></a><span class="pp">|</span>-<span class="pp">|</span>:-:<span class="pp">|</span></span>
-<span id="cb1-585"><a href="#cb1-585"></a><span class="pp">|</span> NOT  <span class="pp">|</span> 2<span class="pp">|</span></span>
-<span id="cb1-586"><a href="#cb1-586"></a><span class="pp">|</span> AND  <span class="pp">|</span> 6<span class="pp">|</span></span>
-<span id="cb1-587"><a href="#cb1-587"></a><span class="pp">|</span> OR   <span class="pp">|</span> 6<span class="pp">|</span></span>
-<span id="cb1-588"><a href="#cb1-588"></a><span class="pp">|</span> NAND <span class="pp">|</span> 4<span class="pp">|</span></span>
-<span id="cb1-589"><a href="#cb1-589"></a><span class="pp">|</span> NOR  <span class="pp">|</span> 4<span class="pp">|</span></span>
-<span id="cb1-590"><a href="#cb1-590"></a><span class="pp">|</span> XOR  <span class="pp">|</span> 12<span class="pp">|</span></span>
-<span id="cb1-591"><a href="#cb1-591"></a><span class="pp">|</span> XNOR <span class="pp">|</span> 12<span class="pp">|</span></span>
+<span id="cb1-583"><a href="#cb1-583"></a>| Gate|   Number of Transistors|</span>
+<span id="cb1-584"><a href="#cb1-584"></a>|-|:-:|</span>
+<span id="cb1-585"><a href="#cb1-585"></a>| NOT  | 2|</span>
+<span id="cb1-586"><a href="#cb1-586"></a>| AND  | 6|</span>
+<span id="cb1-587"><a href="#cb1-587"></a>| OR   | 6|</span>
+<span id="cb1-588"><a href="#cb1-588"></a>| NAND | 4|</span>
+<span id="cb1-589"><a href="#cb1-589"></a>| NOR  | 4|</span>
+<span id="cb1-590"><a href="#cb1-590"></a>| XOR  | 12|</span>
+<span id="cb1-591"><a href="#cb1-591"></a>| XNOR | 12|</span>
 <span id="cb1-592"><a href="#cb1-592"></a></span>
-<span id="cb1-593"><a href="#cb1-593"></a><span class="fu">## Boolean Algebra Laws</span></span>
+<span id="cb1-593"><a href="#cb1-593"></a><span class="fu">## Boolean Algebra Laws{.smaller}</span></span>
 <span id="cb1-594"><a href="#cb1-594"></a></span>
-<span id="cb1-595"><a href="#cb1-595"></a><span class="pp">|</span>             <span class="pp">|</span> Name     <span class="pp">|</span>     <span class="pp">|</span> OR Form       <span class="pp">|</span>     <span class="pp">|</span>     <span class="pp">|</span> AND Form      <span class="pp">|</span></span>
-<span id="cb1-596"><a href="#cb1-596"></a><span class="pp">| -----------</span> <span class="pp">| --------</span> <span class="pp">| ---</span> <span class="pp">| -------------</span> <span class="pp">| ---</span> <span class="pp">| ---</span> <span class="pp">| -------------</span> <span class="pp">|</span></span>
-<span id="cb1-597"><a href="#cb1-597"></a><span class="pp">|</span>             <span class="pp">|</span> Identity <span class="pp">|</span>     <span class="pp">|</span> A + 0 = A     <span class="pp">|</span>     <span class="pp">|</span>     <span class="pp">|</span> A · 1 = A     <span class="pp">|</span></span>
-<span id="cb1-598"><a href="#cb1-598"></a><span class="pp">|</span>             <span class="pp">|</span> Null     <span class="pp">|</span>     <span class="pp">|</span> A + 1 = 1     <span class="pp">|</span>     <span class="pp">|</span>     <span class="pp">|</span> A · 0 = 0     <span class="pp">|</span></span>
-<span id="cb1-599"><a href="#cb1-599"></a><span class="pp">|</span> Idempotent  <span class="pp">|</span>          <span class="pp">|</span>     <span class="pp">|</span> A + A  = A    <span class="pp">|</span>     <span class="pp">|</span>     <span class="pp">|</span> A · A = A     <span class="pp">|</span></span>
-<span id="cb1-600"><a href="#cb1-600"></a><span class="pp">|</span>             <span class="pp">|</span>          <span class="pp">|</span>     <span class="pp">|</span>               <span class="pp">|</span> ഥ   <span class="pp">|</span>     <span class="pp">|</span> ഥ             <span class="pp">|</span></span>
-<span id="cb1-601"><a href="#cb1-601"></a><span class="pp">|</span> Complement  <span class="pp">|</span>          <span class="pp">|</span>     <span class="pp">|</span> A + A = 1     <span class="pp">|</span>     <span class="pp">|</span>     <span class="pp">|</span> A · A = 0     <span class="pp">|</span></span>
-<span id="cb1-602"><a href="#cb1-602"></a><span class="pp">|</span> Commutative <span class="pp">|</span>          <span class="pp">|</span>     <span class="pp">|</span> A + B = B + A <span class="pp">|</span>     <span class="pp">|</span>     <span class="pp">|</span> A · B = B · A <span class="pp">|</span></span>
-<span id="cb1-603"><a href="#cb1-603"></a>Associative (A + B) + C = A + (B + C) (A · B) · C = A · (B · C)</span>
-<span id="cb1-604"><a href="#cb1-604"></a>Distributive A · (B + C) = (A · B) + (A · C) A + (B · C) = (A + B) · (A + C)</span>
-<span id="cb1-605"><a href="#cb1-605"></a>ഥ ഥ ഥ ഥ</span>
-<span id="cb1-606"><a href="#cb1-606"></a><span class="pp">|</span> De Morgan’s <span class="pp">|</span>     <span class="pp">|</span> A   <span class="pp">|</span> +  B <span class="pp">|</span> =   A  · B <span class="pp">|</span> A · B <span class="pp">|</span> =   A + B <span class="pp">|</span></span>
-<span id="cb1-607"><a href="#cb1-607"></a><span class="pp">| -----------</span> <span class="pp">| ---</span> <span class="pp">| ---</span> <span class="pp">| ----</span> <span class="pp">| ----------</span> <span class="pp">| -----</span> <span class="pp">| ---------</span> <span class="pp">|</span></span>
-<span id="cb1-608"><a href="#cb1-608"></a></span>
-<span id="cb1-609"><a href="#cb1-609"></a><span class="fu">## Boolean Algebra Practice</span></span>
-<span id="cb1-610"><a href="#cb1-610"></a></span>
-<span id="cb1-611"><a href="#cb1-611"></a>Using the laws that you have just learned, simplify the following Boolean</span>
-<span id="cb1-612"><a href="#cb1-612"></a>expression:</span>
-<span id="cb1-613"><a href="#cb1-613"></a>A · (A + B)</span>
-<span id="cb1-614"><a href="#cb1-614"></a></span>
-<span id="cb1-615"><a href="#cb1-615"></a><span class="fu">## Boolean Algebra Practice</span></span>
-<span id="cb1-616"><a href="#cb1-616"></a></span>
-<span id="cb1-617"><a href="#cb1-617"></a>A · (A + B)</span>
-<span id="cb1-618"><a href="#cb1-618"></a><span class="pp">|</span>       <span class="pp">|</span>     <span class="pp">|</span> Name        <span class="pp">|</span> OR Form       <span class="pp">|</span>     <span class="pp">|</span> AND Form      <span class="pp">|</span>     <span class="pp">|</span></span>
-<span id="cb1-619"><a href="#cb1-619"></a><span class="pp">| -----</span> <span class="pp">| ---</span> <span class="pp">| -----------</span> <span class="pp">| -------------</span> <span class="pp">| ---</span> <span class="pp">| -------------</span> <span class="pp">| ---</span> <span class="pp">|</span></span>
-<span id="cb1-620"><a href="#cb1-620"></a><span class="pp">|</span> 𝐴𝐴 +  <span class="pp">|</span> 𝐴𝐵  <span class="pp">|</span> Identity    <span class="pp">|</span> A + 0 = A     <span class="pp">|</span>     <span class="pp">|</span> A · 1 = A     <span class="pp">|</span>     <span class="pp">|</span></span>
-<span id="cb1-621"><a href="#cb1-621"></a><span class="pp">|</span>       <span class="pp">|</span>     <span class="pp">|</span> Null        <span class="pp">|</span> A + 1 = 1     <span class="pp">|</span>     <span class="pp">|</span> A · 0 = 0     <span class="pp">|</span>     <span class="pp">|</span></span>
-<span id="cb1-622"><a href="#cb1-622"></a><span class="pp">|</span> 𝐴 +   <span class="pp">|</span> 𝐴𝐵  <span class="pp">|</span>             <span class="pp">|</span>               <span class="pp">|</span>     <span class="pp">|</span>               <span class="pp">|</span>     <span class="pp">|</span></span>
-<span id="cb1-623"><a href="#cb1-623"></a><span class="pp">|</span>       <span class="pp">|</span>     <span class="pp">|</span> Idempotent  <span class="pp">|</span> A + A  = A    <span class="pp">|</span>     <span class="pp">|</span> A · A = A     <span class="pp">|</span>     <span class="pp">|</span></span>
-<span id="cb1-624"><a href="#cb1-624"></a><span class="pp">|</span> 𝐴 1 + <span class="pp">|</span> 𝐵   <span class="pp">|</span>             <span class="pp">|</span>               <span class="pp">|</span>     <span class="pp">|</span>               <span class="pp">|</span>     <span class="pp">|</span></span>
-<span id="cb1-625"><a href="#cb1-625"></a><span class="pp">|</span>       <span class="pp">|</span>     <span class="pp">|</span>             <span class="pp">|</span>               <span class="pp">|</span> ഥ   <span class="pp">|</span>               <span class="pp">|</span> ഥ   <span class="pp">|</span></span>
-<span id="cb1-626"><a href="#cb1-626"></a><span class="pp">|</span>       <span class="pp">|</span>     <span class="pp">|</span> Complement  <span class="pp">|</span> A + A = 1     <span class="pp">|</span>     <span class="pp">|</span> A · A = 0     <span class="pp">|</span>     <span class="pp">|</span></span>
-<span id="cb1-627"><a href="#cb1-627"></a><span class="pp">|</span> 𝐴     <span class="pp">|</span> 1   <span class="pp">|</span>             <span class="pp">|</span>               <span class="pp">|</span>     <span class="pp">|</span>               <span class="pp">|</span>     <span class="pp">|</span></span>
-<span id="cb1-628"><a href="#cb1-628"></a><span class="pp">|</span>       <span class="pp">|</span>     <span class="pp">|</span> Commutative <span class="pp">|</span> A + B = B + A <span class="pp">|</span>     <span class="pp">|</span> A · B = B · A <span class="pp">|</span>     <span class="pp">|</span></span>
-<span id="cb1-629"><a href="#cb1-629"></a>𝐴</span>
-<span id="cb1-630"><a href="#cb1-630"></a>Associative (A + B) + C = A + (B + C) (A · B) · C = A · (B · C)</span>
-<span id="cb1-631"><a href="#cb1-631"></a>Distributive A · (B + C) = (A · B) + (A · C) A + (B · C) = (A + B) · (A + C)</span>
-<span id="cb1-632"><a href="#cb1-632"></a><span class="pp">|</span>     <span class="pp">|</span>     <span class="pp">|</span> De Morgan’s <span class="pp">|</span> A +  B <span class="pp">|</span> = A ഥ  · B ഥ <span class="pp">|</span> A · B = A <span class="pp">|</span> ഥ + B ഥ <span class="pp">|</span></span>
-<span id="cb1-633"><a href="#cb1-633"></a><span class="pp">| ---</span> <span class="pp">| ---</span> <span class="pp">| -----------</span> <span class="pp">| ------</span> <span class="pp">| ------------</span> <span class="pp">| ---------</span> <span class="pp">| -------</span> <span class="pp">|</span></span>
-<span id="cb1-634"><a href="#cb1-634"></a>Absorption Law: A · (A + B) = A</span>
-<span id="cb1-635"><a href="#cb1-635"></a></span>
-<span id="cb1-636"><a href="#cb1-636"></a><span class="fu">## Comparing Number of Transistors Used</span></span>
-<span id="cb1-637"><a href="#cb1-637"></a></span>
-<span id="cb1-638"><a href="#cb1-638"></a>Original Circuit Simplified Circuit</span>
-<span id="cb1-639"><a href="#cb1-639"></a>Y = A · (A + B) Y = A</span>
-<span id="cb1-640"><a href="#cb1-640"></a>Number of Transistors = 12 Number of Transistors = 0</span>
-<span id="cb1-641"><a href="#cb1-641"></a></span>
-<span id="cb1-642"><a href="#cb1-642"></a><span class="fu">## Boolean Algebra Practice</span></span>
-<span id="cb1-643"><a href="#cb1-643"></a></span>
-<span id="cb1-644"><a href="#cb1-644"></a>Simplify the following Boolean expression: ഥ</span>
-<span id="cb1-645"><a href="#cb1-645"></a>𝑩 +  𝑩𝑪</span>
-<span id="cb1-646"><a href="#cb1-646"></a><span class="pp">|</span>             <span class="pp">|</span> Name     <span class="pp">|</span> OR Form       <span class="pp">|</span>       <span class="pp">|</span> AND Form      <span class="pp">|</span>       <span class="pp">|</span></span>
-<span id="cb1-647"><a href="#cb1-647"></a><span class="pp">| -----------</span> <span class="pp">| --------</span> <span class="pp">| -------------</span> <span class="pp">| -----</span> <span class="pp">| -------------</span> <span class="pp">| -----</span> <span class="pp">|</span></span>
-<span id="cb1-648"><a href="#cb1-648"></a><span class="pp">|</span>             <span class="pp">|</span> Identity <span class="pp">|</span> A + 0 = A     <span class="pp">|</span>       <span class="pp">|</span> A · 1 = A     <span class="pp">|</span>       <span class="pp">|</span></span>
-<span id="cb1-649"><a href="#cb1-649"></a><span class="pp">|</span>             <span class="pp">|</span> Null     <span class="pp">|</span> A + 1 = 1     <span class="pp">|</span>       <span class="pp">|</span> A · 0 = 0     <span class="pp">|</span>       <span class="pp">|</span></span>
-<span id="cb1-650"><a href="#cb1-650"></a><span class="pp">|</span> Idempotent  <span class="pp">|</span>          <span class="pp">|</span> A + A  = A    <span class="pp">|</span>       <span class="pp">|</span> A · A = A     <span class="pp">|</span>       <span class="pp">|</span></span>
-<span id="cb1-651"><a href="#cb1-651"></a><span class="pp">|</span>             <span class="pp">|</span>          <span class="pp">|</span>               <span class="pp">|</span> ഥ = 1 <span class="pp">|</span>               <span class="pp">|</span> ഥ = 0 <span class="pp">|</span></span>
-<span id="cb1-652"><a href="#cb1-652"></a><span class="pp">|</span> Complement  <span class="pp">|</span>          <span class="pp">|</span> A + A         <span class="pp">|</span>       <span class="pp">|</span> A · A         <span class="pp">|</span>       <span class="pp">|</span></span>
-<span id="cb1-653"><a href="#cb1-653"></a><span class="pp">|</span> Commutative <span class="pp">|</span>          <span class="pp">|</span> A + B = B + A <span class="pp">|</span>       <span class="pp">|</span> A · B = B · A <span class="pp">|</span>       <span class="pp">|</span></span>
-<span id="cb1-654"><a href="#cb1-654"></a>Associative (A + B) + C = A + (B + C) (A · B) · C = A · (B · C)</span>
-<span id="cb1-655"><a href="#cb1-655"></a>Distributive A · (B + C) = (A · B) + (A · C) A + (B · C) = (A + B) · (A + C)</span>
-<span id="cb1-656"><a href="#cb1-656"></a><span class="pp">|</span> De Morgan’s <span class="pp">|</span>     <span class="pp">|</span> A +  B <span class="pp">|</span> = A ഥ  · B ഥ <span class="pp">|</span> A · B = A <span class="pp">|</span> ഥ + B ഥ <span class="pp">|</span></span>
-<span id="cb1-657"><a href="#cb1-657"></a><span class="pp">| -----------</span> <span class="pp">| ---</span> <span class="pp">| ------</span> <span class="pp">| ------------</span> <span class="pp">| ---------</span> <span class="pp">| -------</span> <span class="pp">|</span></span>
-<span id="cb1-658"><a href="#cb1-658"></a>Absorption</span>
-<span id="cb1-659"><a href="#cb1-659"></a><span class="pp">|</span>     <span class="pp">|</span>     <span class="pp">|</span> A · (A + B) = A <span class="pp">|</span>     <span class="pp">|</span> A + (A · B) = A <span class="pp">|</span>     <span class="pp">|</span></span>
-<span id="cb1-660"><a href="#cb1-660"></a><span class="pp">| ---</span> <span class="pp">| ---</span> <span class="pp">| ---------------</span> <span class="pp">| ---</span> <span class="pp">| ---------------</span> <span class="pp">| ---</span> <span class="pp">|</span></span>
-<span id="cb1-661"><a href="#cb1-661"></a></span>
-<span id="cb1-662"><a href="#cb1-662"></a><span class="fu">## Boolean Algebra Practice</span></span>
-<span id="cb1-663"><a href="#cb1-663"></a></span>
-<span id="cb1-664"><a href="#cb1-664"></a>ഥ</span>
-<span id="cb1-665"><a href="#cb1-665"></a>𝑩 +   𝑩𝑪</span>
-<span id="cb1-666"><a href="#cb1-666"></a><span class="pp">|</span>       <span class="pp">|</span>       <span class="pp">|</span>      <span class="pp">|</span> Name        <span class="pp">|</span> OR Form       <span class="pp">|</span>     <span class="pp">|</span> AND Form      <span class="pp">|</span>     <span class="pp">|</span></span>
-<span id="cb1-667"><a href="#cb1-667"></a><span class="pp">| -----</span> <span class="pp">| -----</span> <span class="pp">| ----</span> <span class="pp">| -----------</span> <span class="pp">| -------------</span> <span class="pp">| ---</span> <span class="pp">| -------------</span> <span class="pp">| ---</span> <span class="pp">|</span></span>
-<span id="cb1-668"><a href="#cb1-668"></a><span class="pp">|</span>       <span class="pp">|</span>       <span class="pp">|</span>      <span class="pp">|</span> Identity    <span class="pp">|</span> A + 0 = A     <span class="pp">|</span>     <span class="pp">|</span> A · 1 = A     <span class="pp">|</span>     <span class="pp">|</span></span>
-<span id="cb1-669"><a href="#cb1-669"></a><span class="pp">|</span>       <span class="pp">|</span> ത     <span class="pp">|</span>      <span class="pp">|</span> Null        <span class="pp">|</span> A + 1 = 1     <span class="pp">|</span>     <span class="pp">|</span> A · 0 = 0     <span class="pp">|</span>     <span class="pp">|</span></span>
-<span id="cb1-670"><a href="#cb1-670"></a><span class="pp">|</span> (𝐵 +  <span class="pp">|</span> 𝐵)(𝐵  <span class="pp">|</span> + 𝐶) <span class="pp">|</span>             <span class="pp">|</span>               <span class="pp">|</span>     <span class="pp">|</span>               <span class="pp">|</span>     <span class="pp">|</span></span>
-<span id="cb1-671"><a href="#cb1-671"></a><span class="pp">|</span>       <span class="pp">|</span>       <span class="pp">|</span>      <span class="pp">|</span> Idempotent  <span class="pp">|</span> A + A  = A    <span class="pp">|</span>     <span class="pp">|</span> A · A = A     <span class="pp">|</span>     <span class="pp">|</span></span>
-<span id="cb1-672"><a href="#cb1-672"></a><span class="pp">|</span> (1)(𝐵 <span class="pp">|</span> +     <span class="pp">|</span> 𝐶)   <span class="pp">|</span>             <span class="pp">|</span>               <span class="pp">|</span>     <span class="pp">|</span>               <span class="pp">|</span>     <span class="pp">|</span></span>
-<span id="cb1-673"><a href="#cb1-673"></a><span class="pp">|</span>       <span class="pp">|</span>       <span class="pp">|</span>      <span class="pp">|</span>             <span class="pp">|</span>               <span class="pp">|</span> ഥ   <span class="pp">|</span>               <span class="pp">|</span> ഥ   <span class="pp">|</span></span>
-<span id="cb1-674"><a href="#cb1-674"></a><span class="pp">|</span>       <span class="pp">|</span>       <span class="pp">|</span>      <span class="pp">|</span> Complement  <span class="pp">|</span> A + A = 1     <span class="pp">|</span>     <span class="pp">|</span> A · A = 0     <span class="pp">|</span>     <span class="pp">|</span></span>
-<span id="cb1-675"><a href="#cb1-675"></a><span class="pp">|</span>       <span class="pp">|</span> 𝐵 + 𝐶 <span class="pp">|</span>      <span class="pp">|</span>             <span class="pp">|</span>               <span class="pp">|</span>     <span class="pp">|</span>               <span class="pp">|</span>     <span class="pp">|</span></span>
-<span id="cb1-676"><a href="#cb1-676"></a><span class="pp">|</span>       <span class="pp">|</span>       <span class="pp">|</span>      <span class="pp">|</span> Commutative <span class="pp">|</span> A + B = B + A <span class="pp">|</span>     <span class="pp">|</span> A · B = B · A <span class="pp">|</span>     <span class="pp">|</span></span>
-<span id="cb1-677"><a href="#cb1-677"></a>Associative (A + B) + C = A + (B + C) (A · B) · C = A · (B · C)</span>
-<span id="cb1-678"><a href="#cb1-678"></a>Distributive A · (B + C) = (A · B) + (A · C) A + (B · C) = (A + B) · (A + C)</span>
-<span id="cb1-679"><a href="#cb1-679"></a><span class="pp">|</span>     <span class="pp">|</span>     <span class="pp">|</span>     <span class="pp">|</span> De Morgan’s <span class="pp">|</span> A +  B <span class="pp">|</span> = A ഥ  · B ഥ <span class="pp">|</span> A · B = A <span class="pp">|</span> ഥ + B ഥ <span class="pp">|</span></span>
-<span id="cb1-680"><a href="#cb1-680"></a><span class="pp">| ---</span> <span class="pp">| ---</span> <span class="pp">| ---</span> <span class="pp">| -----------</span> <span class="pp">| ------</span> <span class="pp">| ------------</span> <span class="pp">| ---------</span> <span class="pp">| -------</span> <span class="pp">|</span></span>
-<span id="cb1-681"><a href="#cb1-681"></a></span>
-<span id="cb1-682"><a href="#cb1-682"></a><span class="fu">## Recall: De Morgan’s Theorem</span></span>
-<span id="cb1-683"><a href="#cb1-683"></a></span>
-<span id="cb1-684"><a href="#cb1-684"></a>De Morgan’s Theorem:</span>
-<span id="cb1-685"><a href="#cb1-685"></a>express conjunctions &amp;</span>
-<span id="cb1-686"><a href="#cb1-686"></a>disjunctions (ANDS, ORS)</span>
-<span id="cb1-687"><a href="#cb1-687"></a>solely in terms of negation!</span>
-<span id="cb1-688"><a href="#cb1-688"></a><span class="pp">|</span>     <span class="pp">|</span>     <span class="pp">|</span>     <span class="pp">|</span>     <span class="pp">|</span> ഥ   <span class="pp">|</span> ഥ   <span class="pp">|</span>     <span class="pp">|</span></span>
-<span id="cb1-689"><a href="#cb1-689"></a><span class="pp">| ---</span> <span class="pp">| ---</span> <span class="pp">| ---</span> <span class="pp">| ---</span> <span class="pp">| ---</span> <span class="pp">| ---</span> <span class="pp">| ---</span> <span class="pp">|</span></span>
-<span id="cb1-690"><a href="#cb1-690"></a><span class="pp">|</span> A   <span class="pp">|</span> +   <span class="pp">|</span> B   <span class="pp">|</span> =   <span class="pp">|</span>   A <span class="pp">|</span> · B <span class="pp">|</span>     <span class="pp">|</span></span>
-<span id="cb1-691"><a href="#cb1-691"></a><span class="pp">|</span>     <span class="pp">|</span>     <span class="pp">|</span>     <span class="pp">|</span>     <span class="pp">|</span> ഥ   <span class="pp">|</span>     <span class="pp">|</span> ഥ   <span class="pp">|</span></span>
-<span id="cb1-692"><a href="#cb1-692"></a><span class="pp">|</span>     <span class="pp">|</span> AB  <span class="pp">|</span>     <span class="pp">|</span> =   <span class="pp">|</span>   A <span class="pp">|</span> +   <span class="pp">|</span> B   <span class="pp">|</span></span>
-<span id="cb1-693"><a href="#cb1-693"></a></span>
-<span id="cb1-694"><a href="#cb1-694"></a><span class="fu">## Applying DeMorgan’s</span></span>
-<span id="cb1-695"><a href="#cb1-695"></a></span>
-<span id="cb1-696"><a href="#cb1-696"></a><span class="pp">|</span> 𝐴𝐵  <span class="pp">|</span> + 𝐶𝐷 <span class="pp">|</span>     <span class="pp">|</span></span>
-<span id="cb1-697"><a href="#cb1-697"></a><span class="pp">| ---</span> <span class="pp">| ----</span> <span class="pp">| ---</span> <span class="pp">|</span></span>
-<span id="cb1-698"><a href="#cb1-698"></a>■ How would you apply DeMorgan’s to this expression?</span>
-<span id="cb1-699"><a href="#cb1-699"></a>– We group our terms based on the lowest operator precedence</span>
-<span id="cb1-700"><a href="#cb1-700"></a>under the bar</span>
-<span id="cb1-701"><a href="#cb1-701"></a>– The order of operations for Boolean Algebra is NOT, then AND,</span>
-<span id="cb1-702"><a href="#cb1-702"></a>then OR. Expressions inside brackets are always evaluated first.</span>
-<span id="cb1-703"><a href="#cb1-703"></a>– In this case, the operator with the lowest precedence is OR</span>
-<span id="cb1-704"><a href="#cb1-704"></a>(𝐴𝐵)(𝐶𝐷)</span>
-<span id="cb1-705"><a href="#cb1-705"></a><span class="pp">|</span> ҧ    <span class="pp">|</span> ത    <span class="pp">|</span> ҧ ഥ  <span class="pp">|</span></span>
-<span id="cb1-706"><a href="#cb1-706"></a><span class="pp">| ----</span> <span class="pp">| ----</span> <span class="pp">| ----</span> <span class="pp">|</span></span>
-<span id="cb1-707"><a href="#cb1-707"></a><span class="pp">|</span> (𝐴 + <span class="pp">|</span> 𝐵)(𝐶 <span class="pp">|</span> + 𝐷) <span class="pp">|</span></span>
-<span id="cb1-708"><a href="#cb1-708"></a></span>
-<span id="cb1-709"><a href="#cb1-709"></a><span class="fu">## DeMorgan’s Practice</span></span>
-<span id="cb1-710"><a href="#cb1-710"></a></span>
-<span id="cb1-711"><a href="#cb1-711"></a>ҧ ҧ</span>
-<span id="cb1-712"><a href="#cb1-712"></a>𝐴𝐵 + 𝐶</span>
-<span id="cb1-713"><a href="#cb1-713"></a>■ How would you apply DeMorgan’s to this expression?</span>
-<span id="cb1-714"><a href="#cb1-714"></a></span>
-<span id="cb1-715"><a href="#cb1-715"></a><span class="fu">## DeMorgan’s Practice</span></span>
-<span id="cb1-716"><a href="#cb1-716"></a></span>
-<span id="cb1-717"><a href="#cb1-717"></a>ҧ ҧ</span>
-<span id="cb1-718"><a href="#cb1-718"></a>𝐴𝐵 + 𝐶</span>
-<span id="cb1-719"><a href="#cb1-719"></a>■ How would you apply DeMorgan’s to this expression?</span>
-<span id="cb1-720"><a href="#cb1-720"></a>ҧ</span>
-<span id="cb1-721"><a href="#cb1-721"></a>𝐴𝐵𝐶</span>
-<span id="cb1-722"><a href="#cb1-722"></a>ത</span>
-<span id="cb1-723"><a href="#cb1-723"></a>(𝐴 + 𝐵)𝐶</span>
-<span id="cb1-724"><a href="#cb1-724"></a></span>
-<span id="cb1-725"><a href="#cb1-725"></a><span class="fu">## DeMorgan’s Practice</span></span>
-<span id="cb1-726"><a href="#cb1-726"></a></span>
-<span id="cb1-727"><a href="#cb1-727"></a>■ How would you apply DeMorgan’s to this expression?</span>
-<span id="cb1-728"><a href="#cb1-728"></a>ҧ</span>
-<span id="cb1-729"><a href="#cb1-729"></a><span class="pp">|</span> 𝐴 + <span class="pp">|</span> 𝐵 𝐶 <span class="pp">|</span> + 𝐷 <span class="pp">|</span> 𝐸 + <span class="pp">|</span> 𝐹 + <span class="pp">|</span> 𝐺   <span class="pp">|</span></span>
-<span id="cb1-730"><a href="#cb1-730"></a><span class="pp">| ---</span> <span class="pp">| ---</span> <span class="pp">| ---</span> <span class="pp">| ---</span> <span class="pp">| ---</span> <span class="pp">| ---</span> <span class="pp">|</span></span>
-<span id="cb1-731"><a href="#cb1-731"></a></span>
-<span id="cb1-732"><a href="#cb1-732"></a><span class="fu">## DeMorgan’s Practice</span></span>
-<span id="cb1-733"><a href="#cb1-733"></a></span>
-<span id="cb1-734"><a href="#cb1-734"></a>■ How would you apply DeMorgan’s to this expression?</span>
-<span id="cb1-735"><a href="#cb1-735"></a>ҧ</span>
-<span id="cb1-736"><a href="#cb1-736"></a><span class="pp">|</span> 𝐴   <span class="pp">|</span> +   <span class="pp">|</span> 𝐵   <span class="pp">|</span> 𝐶   <span class="pp">|</span> +   <span class="pp">|</span> 𝐷   <span class="pp">|</span> 𝐸 + <span class="pp">|</span> 𝐹   <span class="pp">|</span> +   <span class="pp">|</span> 𝐺    <span class="pp">|</span></span>
-<span id="cb1-737"><a href="#cb1-737"></a><span class="pp">| ---</span> <span class="pp">| ---</span> <span class="pp">| ---</span> <span class="pp">| ---</span> <span class="pp">| ---</span> <span class="pp">| ---</span> <span class="pp">| ---</span> <span class="pp">| ---</span> <span class="pp">| ---</span> <span class="pp">| ----</span> <span class="pp">|</span></span>
-<span id="cb1-738"><a href="#cb1-738"></a><span class="pp">|</span>     <span class="pp">|</span> ҧ   <span class="pp">|</span>     <span class="pp">|</span>     <span class="pp">|</span>     <span class="pp">|</span>     <span class="pp">|</span>     <span class="pp">|</span>     <span class="pp">|</span>     <span class="pp">|</span> ҧ    <span class="pp">|</span></span>
-<span id="cb1-739"><a href="#cb1-739"></a><span class="pp">|</span> 𝐴   <span class="pp">|</span> +   <span class="pp">|</span> 𝐵   <span class="pp">|</span> 𝐶   <span class="pp">|</span> +   <span class="pp">|</span> 𝐷   <span class="pp">|</span> 𝐸 + <span class="pp">|</span> 𝐹   <span class="pp">|</span>     <span class="pp">|</span> ∙ 𝐺  <span class="pp">|</span></span>
-<span id="cb1-740"><a href="#cb1-740"></a><span class="pp">|</span>     <span class="pp">|</span> ҧ   <span class="pp">|</span>     <span class="pp">|</span>     <span class="pp">|</span>     <span class="pp">|</span>     <span class="pp">|</span>     <span class="pp">|</span>     <span class="pp">|</span>     <span class="pp">|</span> ҧ    <span class="pp">|</span></span>
-<span id="cb1-741"><a href="#cb1-741"></a><span class="pp">|</span> ( 𝐴 <span class="pp">|</span> +   <span class="pp">|</span> 𝐵   <span class="pp">|</span> +   <span class="pp">|</span> 𝐶 + <span class="pp">|</span> 𝐷   <span class="pp">|</span> + 𝐸 <span class="pp">|</span> +   <span class="pp">|</span> 𝐹)  <span class="pp">|</span> ∙ 𝐺  <span class="pp">|</span></span>
-<span id="cb1-742"><a href="#cb1-742"></a><span class="pp">|</span>     <span class="pp">|</span>     <span class="pp">|</span> ത   <span class="pp">|</span>     <span class="pp">|</span> ҧ ഥ <span class="pp">|</span>     <span class="pp">|</span>     <span class="pp">|</span>     <span class="pp">|</span>     <span class="pp">|</span> ҧ    <span class="pp">|</span></span>
-<span id="cb1-743"><a href="#cb1-743"></a><span class="pp">|</span>     <span class="pp">|</span> (𝐴𝐵 <span class="pp">|</span>     <span class="pp">|</span> +   <span class="pp">|</span> 𝐶𝐷  <span class="pp">|</span> +   <span class="pp">|</span> 𝐸 + <span class="pp">|</span> 𝐹)  <span class="pp">|</span> ∙   <span class="pp">|</span> 𝐺    <span class="pp">|</span></span>
-<span id="cb1-744"><a href="#cb1-744"></a></span>
-<span id="cb1-745"><a href="#cb1-745"></a><span class="fu">## Can we optimize this?</span></span>
-<span id="cb1-746"><a href="#cb1-746"></a></span>
-<span id="cb1-747"><a href="#cb1-747"></a></span>
-<span id="cb1-748"><a href="#cb1-748"></a><span class="fu">## Simplify the following Boolean expression</span></span>
-<span id="cb1-749"><a href="#cb1-749"></a></span>
-<span id="cb1-750"><a href="#cb1-750"></a><span class="pp">|</span> 𝐴𝐵𝐶 <span class="pp">|</span> + 𝐴𝐵𝐶 <span class="pp">|</span> ҧ + 𝐴𝐶𝐵 <span class="pp">|</span> + 𝐴𝐶𝐵 <span class="pp">|</span> + 𝐴𝐵𝐶 𝐷 <span class="pp">|</span> ഥ ഥ + <span class="pp">|</span> 𝐴𝐵 ҧ + <span class="pp">|</span> 𝐶 ҧ <span class="pp">|</span></span>
-<span id="cb1-751"><a href="#cb1-751"></a><span class="pp">| ---</span> <span class="pp">| -----</span> <span class="pp">| -------</span> <span class="pp">| -----</span> <span class="pp">| -------</span> <span class="pp">| -----</span> <span class="pp">| ------</span> <span class="pp">| ---</span> <span class="pp">|</span></span>
-<span id="cb1-752"><a href="#cb1-752"></a></span>
-<span id="cb1-753"><a href="#cb1-753"></a><span class="fu">## Solution</span></span>
-<span id="cb1-754"><a href="#cb1-754"></a></span>
-<span id="cb1-755"><a href="#cb1-755"></a><span class="pp">|</span>     <span class="pp">|</span>     <span class="pp">|</span>       <span class="pp">|</span>     <span class="pp">|</span> ҧ   <span class="pp">|</span>     <span class="pp">|</span>      <span class="pp">|</span>     <span class="pp">|</span>     <span class="pp">|</span>     <span class="pp">|</span>       <span class="pp">|</span> ഥ    <span class="pp">|</span> ഥ     <span class="pp">|</span> ҧ       <span class="pp">|</span> ҧ   <span class="pp">|</span></span>
-<span id="cb1-756"><a href="#cb1-756"></a><span class="pp">| ---</span> <span class="pp">| ---</span> <span class="pp">| -----</span> <span class="pp">| ---</span> <span class="pp">| ---</span> <span class="pp">| ---</span> <span class="pp">| ----</span> <span class="pp">| ---</span> <span class="pp">| ---</span> <span class="pp">| ---</span> <span class="pp">| -----</span> <span class="pp">| ----</span> <span class="pp">| -----</span> <span class="pp">| -------</span> <span class="pp">| ---</span> <span class="pp">|</span></span>
-<span id="cb1-757"><a href="#cb1-757"></a><span class="pp">|</span> 𝐴𝐵𝐶 <span class="pp">|</span>     <span class="pp">|</span> + 𝐴𝐵𝐶 <span class="pp">|</span>     <span class="pp">|</span> +   <span class="pp">|</span> 𝐴𝐶𝐵 <span class="pp">|</span> +    <span class="pp">|</span> 𝐴𝐶𝐵 <span class="pp">|</span>     <span class="pp">|</span> +   <span class="pp">|</span> 𝐴𝐵𝐶 𝐷 <span class="pp">|</span>      <span class="pp">|</span> +     <span class="pp">|</span> 𝐴𝐵 +    <span class="pp">|</span> 𝐶   <span class="pp">|</span></span>
-<span id="cb1-758"><a href="#cb1-758"></a><span class="pp">|</span>     <span class="pp">|</span>     <span class="pp">|</span>       <span class="pp">|</span> ҧ   <span class="pp">|</span>     <span class="pp">|</span>     <span class="pp">|</span>      <span class="pp">|</span>     <span class="pp">|</span>     <span class="pp">|</span>     <span class="pp">|</span>       <span class="pp">|</span>      <span class="pp">|</span>       <span class="pp">|</span> ҧ       <span class="pp">|</span>     <span class="pp">|</span></span>
-<span id="cb1-759"><a href="#cb1-759"></a><span class="pp">|</span> 𝐴𝐵  <span class="pp">|</span> 𝐶   <span class="pp">|</span> + 𝐶   <span class="pp">|</span> +   <span class="pp">|</span> 𝐵   <span class="pp">|</span> 𝐴𝐶  <span class="pp">|</span> +    <span class="pp">|</span> 𝐴𝐶  <span class="pp">|</span> +   <span class="pp">|</span> 𝐴𝐵  <span class="pp">|</span> +     <span class="pp">|</span> 𝐶    <span class="pp">|</span> + 𝐷   <span class="pp">|</span> + (𝐴𝐵)𝐶 <span class="pp">|</span>     <span class="pp">|</span></span>
-<span id="cb1-760"><a href="#cb1-760"></a><span class="pp">|</span>     <span class="pp">|</span> 𝐴𝐵  <span class="pp">|</span> 1     <span class="pp">|</span> +   <span class="pp">|</span> 𝐵   <span class="pp">|</span> 1   <span class="pp">|</span> + 𝐴𝐵 <span class="pp">|</span>     <span class="pp">|</span> + 𝐶 <span class="pp">|</span> +   <span class="pp">|</span> 𝐷     <span class="pp">|</span> + (𝐴 <span class="pp">|</span> + 𝐵)𝐶 <span class="pp">|</span> ത       <span class="pp">|</span>     <span class="pp">|</span></span>
-<span id="cb1-761"><a href="#cb1-761"></a>ത</span>
-<span id="cb1-762"><a href="#cb1-762"></a><span class="pp">|</span>     <span class="pp">|</span>     <span class="pp">|</span> 𝐴𝐵  <span class="pp">|</span> +   <span class="pp">|</span> 𝐵   <span class="pp">|</span> +   <span class="pp">|</span> 𝐴𝐵  <span class="pp">|</span> + 𝐶 <span class="pp">|</span> +   <span class="pp">|</span> 𝐷   <span class="pp">|</span> + 𝐴𝐶 <span class="pp">|</span>     <span class="pp">|</span> + 𝐵𝐶 <span class="pp">|</span>     <span class="pp">|</span>     <span class="pp">|</span></span>
-<span id="cb1-763"><a href="#cb1-763"></a><span class="pp">| ---</span> <span class="pp">| ---</span> <span class="pp">| ---</span> <span class="pp">| ---</span> <span class="pp">| ---</span> <span class="pp">| ---</span> <span class="pp">| ---</span> <span class="pp">| ---</span> <span class="pp">| ---</span> <span class="pp">| ---</span> <span class="pp">| ----</span> <span class="pp">| ---</span> <span class="pp">| ----</span> <span class="pp">| ---</span> <span class="pp">| ---</span> <span class="pp">|</span></span>
-<span id="cb1-764"><a href="#cb1-764"></a>ത</span>
-<span id="cb1-765"><a href="#cb1-765"></a><span class="pp">|</span>     <span class="pp">|</span>     <span class="pp">|</span>     <span class="pp">|</span> 𝐴𝐵  <span class="pp">|</span> +   <span class="pp">|</span> 𝐵   <span class="pp">|</span> + 𝐶 <span class="pp">|</span> +   <span class="pp">|</span> 𝐷   <span class="pp">|</span> + 𝐴𝐶 <span class="pp">|</span>     <span class="pp">|</span> + 𝐵𝐶 <span class="pp">|</span>     <span class="pp">|</span>     <span class="pp">|</span>     <span class="pp">|</span></span>
-<span id="cb1-766"><a href="#cb1-766"></a><span class="pp">| ---</span> <span class="pp">| ---</span> <span class="pp">| ---</span> <span class="pp">| ---</span> <span class="pp">| ---</span> <span class="pp">| ---</span> <span class="pp">| ---</span> <span class="pp">| ---</span> <span class="pp">| ---</span> <span class="pp">| ----</span> <span class="pp">| ---</span> <span class="pp">| ----</span> <span class="pp">| ---</span> <span class="pp">| ---</span> <span class="pp">| ---</span> <span class="pp">|</span></span>
-<span id="cb1-767"><a href="#cb1-767"></a>ത</span>
-<span id="cb1-768"><a href="#cb1-768"></a><span class="pp">|</span>     <span class="pp">|</span>     <span class="pp">|</span>     <span class="pp">|</span> 𝐵   <span class="pp">|</span> 𝐴 + <span class="pp">|</span> 1   <span class="pp">|</span> +   <span class="pp">|</span> 𝐶   <span class="pp">|</span> 1 + <span class="pp">|</span> 𝐴   <span class="pp">|</span> + 𝐵𝐶 <span class="pp">|</span>     <span class="pp">|</span> + 𝐷 <span class="pp">|</span>     <span class="pp">|</span>     <span class="pp">|</span></span>
-<span id="cb1-769"><a href="#cb1-769"></a><span class="pp">| ---</span> <span class="pp">| ---</span> <span class="pp">| ---</span> <span class="pp">| ---</span> <span class="pp">| ---</span> <span class="pp">| ---</span> <span class="pp">| ---</span> <span class="pp">| ---</span> <span class="pp">| ---</span> <span class="pp">| ---</span> <span class="pp">| ----</span> <span class="pp">| ---</span> <span class="pp">| ---</span> <span class="pp">| ---</span> <span class="pp">| ---</span> <span class="pp">|</span></span>
-<span id="cb1-770"><a href="#cb1-770"></a>ത</span>
-<span id="cb1-771"><a href="#cb1-771"></a><span class="pp">|</span>     <span class="pp">|</span>     <span class="pp">|</span>     <span class="pp">|</span>     <span class="pp">|</span> 𝐵   <span class="pp">|</span> 1   <span class="pp">|</span> + 𝐶 <span class="pp">|</span> 1   <span class="pp">|</span> + 𝐵𝐶 <span class="pp">|</span>     <span class="pp">|</span>     <span class="pp">|</span> + 𝐷 <span class="pp">|</span>     <span class="pp">|</span>     <span class="pp">|</span>     <span class="pp">|</span></span>
-<span id="cb1-772"><a href="#cb1-772"></a><span class="pp">| ---</span> <span class="pp">| ---</span> <span class="pp">| ---</span> <span class="pp">| ---</span> <span class="pp">| ---</span> <span class="pp">| ---</span> <span class="pp">| ---</span> <span class="pp">| ---</span> <span class="pp">| ----</span> <span class="pp">| ---</span> <span class="pp">| ---</span> <span class="pp">| ---</span> <span class="pp">| ---</span> <span class="pp">| ---</span> <span class="pp">| ---</span> <span class="pp">|</span></span>
-<span id="cb1-773"><a href="#cb1-773"></a>ത</span>
-<span id="cb1-774"><a href="#cb1-774"></a><span class="pp">|</span>     <span class="pp">|</span>     <span class="pp">|</span>     <span class="pp">|</span>     <span class="pp">|</span>     <span class="pp">|</span> 𝐵   <span class="pp">|</span> + 𝐶 <span class="pp">|</span> + 𝐵𝐶 <span class="pp">|</span>     <span class="pp">|</span> +   <span class="pp">|</span> 𝐷   <span class="pp">|</span>     <span class="pp">|</span>     <span class="pp">|</span>     <span class="pp">|</span>     <span class="pp">|</span></span>
-<span id="cb1-775"><a href="#cb1-775"></a><span class="pp">| ---</span> <span class="pp">| ---</span> <span class="pp">| ---</span> <span class="pp">| ---</span> <span class="pp">| ---</span> <span class="pp">| ---</span> <span class="pp">| ---</span> <span class="pp">| ----</span> <span class="pp">| ---</span> <span class="pp">| ---</span> <span class="pp">| ---</span> <span class="pp">| ---</span> <span class="pp">| ---</span> <span class="pp">| ---</span> <span class="pp">| ---</span> <span class="pp">|</span></span>
-<span id="cb1-776"><a href="#cb1-776"></a>ത</span>
-<span id="cb1-777"><a href="#cb1-777"></a><span class="pp">|</span>     <span class="pp">|</span>     <span class="pp">|</span>     <span class="pp">|</span>     <span class="pp">|</span>     <span class="pp">|</span> 𝐵   <span class="pp">|</span> + 𝐶(1 <span class="pp">|</span>        <span class="pp">|</span> + 𝐵) <span class="pp">|</span>     <span class="pp">|</span> + 𝐷 <span class="pp">|</span>     <span class="pp">|</span>     <span class="pp">|</span>     <span class="pp">|</span>     <span class="pp">|</span></span>
-<span id="cb1-778"><a href="#cb1-778"></a><span class="pp">| ---</span> <span class="pp">| ---</span> <span class="pp">| ---</span> <span class="pp">| ---</span> <span class="pp">| ---</span> <span class="pp">| ---</span> <span class="pp">| -----</span> <span class="pp">| ------</span> <span class="pp">| ----</span> <span class="pp">| ---</span> <span class="pp">| ---</span> <span class="pp">| ---</span> <span class="pp">| ---</span> <span class="pp">| ---</span> <span class="pp">| ---</span> <span class="pp">|</span></span>
-<span id="cb1-779"><a href="#cb1-779"></a><span class="pp">|</span>     <span class="pp">|</span>     <span class="pp">|</span>     <span class="pp">|</span>     <span class="pp">|</span>     <span class="pp">|</span>     <span class="pp">|</span> 𝐵     <span class="pp">|</span> + 𝐶(1) <span class="pp">|</span>      <span class="pp">|</span> +   <span class="pp">|</span> 𝐷   <span class="pp">|</span>     <span class="pp">|</span>     <span class="pp">|</span>     <span class="pp">|</span>     <span class="pp">|</span></span>
-<span id="cb1-780"><a href="#cb1-780"></a><span class="pp">|</span>     <span class="pp">|</span>     <span class="pp">|</span>     <span class="pp">|</span>     <span class="pp">|</span>     <span class="pp">|</span>     <span class="pp">|</span> 𝐵     <span class="pp">|</span> + 𝐶    <span class="pp">|</span> +    <span class="pp">|</span> 𝐷   <span class="pp">|</span>     <span class="pp">|</span>     <span class="pp">|</span>     <span class="pp">|</span>     <span class="pp">|</span>     <span class="pp">|</span></span>
-<span id="cb1-781"><a href="#cb1-781"></a></span>
-<span id="cb1-782"><a href="#cb1-782"></a><span class="fu">## Optimizing Our Gates</span></span>
-<span id="cb1-783"><a href="#cb1-783"></a></span>
-<span id="cb1-784"><a href="#cb1-784"></a>Yay! We did it!</span>
-<span id="cb1-785"><a href="#cb1-785"></a></span>
-<span id="cb1-786"><a href="#cb1-786"></a><span class="fu">## Recall: Our Problem from Earlier</span></span>
-<span id="cb1-787"><a href="#cb1-787"></a></span>
-<span id="cb1-788"><a href="#cb1-788"></a><span class="pp">|</span> A   <span class="pp">|</span> A   <span class="pp">|</span> B   <span class="pp">|</span> B   <span class="pp">|</span> Y   <span class="pp">|</span>     <span class="pp">|</span>     <span class="pp">|</span>     <span class="pp">|</span></span>
-<span id="cb1-789"><a href="#cb1-789"></a><span class="pp">| ---</span> <span class="pp">| ---</span> <span class="pp">| ---</span> <span class="pp">| ---</span> <span class="pp">| ---</span> <span class="pp">| ---</span> <span class="pp">| ---</span> <span class="pp">| ---</span> <span class="pp">|</span></span>
-<span id="cb1-790"><a href="#cb1-790"></a><span class="pp">|</span> 1   <span class="pp">|</span> 0   <span class="pp">|</span> 1   <span class="pp">|</span> 0   <span class="pp">|</span>     <span class="pp">|</span>     <span class="pp">|</span>     <span class="pp">|</span>     <span class="pp">|</span></span>
-<span id="cb1-791"><a href="#cb1-791"></a>I want to build a circuit that will output 1 if</span>
-<span id="cb1-792"><a href="#cb1-792"></a><span class="pp">|</span> 0   <span class="pp">|</span> 0   <span class="pp">|</span> 0   <span class="pp">|</span> 0   <span class="pp">|</span> 0   <span class="pp">|</span>     <span class="pp">|</span>     <span class="pp">|</span>     <span class="pp">|</span></span>
-<span id="cb1-793"><a href="#cb1-793"></a><span class="pp">| ---</span> <span class="pp">| ---</span> <span class="pp">| ---</span> <span class="pp">| ---</span> <span class="pp">| ---</span> <span class="pp">| ---</span> <span class="pp">| ---</span> <span class="pp">| ---</span> <span class="pp">|</span></span>
-<span id="cb1-794"><a href="#cb1-794"></a>A &gt; B, and 0 if A &lt;= B. A and B are both</span>
-<span id="cb1-795"><a href="#cb1-795"></a><span class="pp">|</span> 0   <span class="pp">|</span> 0   <span class="pp">|</span> 1   <span class="pp">|</span> 0   <span class="pp">|</span> 0   <span class="pp">|</span>     <span class="pp">|</span>     <span class="pp">|</span>     <span class="pp">|</span></span>
-<span id="cb1-796"><a href="#cb1-796"></a><span class="pp">| ---</span> <span class="pp">| ---</span> <span class="pp">| ---</span> <span class="pp">| ---</span> <span class="pp">| ---</span> <span class="pp">| ---</span> <span class="pp">| ---</span> <span class="pp">| ---</span> <span class="pp">|</span></span>
-<span id="cb1-797"><a href="#cb1-797"></a>two-bit unsigned numbers.</span>
-<span id="cb1-798"><a href="#cb1-798"></a><span class="pp">|</span> 0   <span class="pp">|</span> 0   <span class="pp">|</span> 0   <span class="pp">|</span> 1   <span class="pp">|</span> 0   <span class="pp">|</span>                        <span class="pp">|</span>       <span class="pp">|</span>                <span class="pp">|</span></span>
-<span id="cb1-799"><a href="#cb1-799"></a><span class="pp">| ---</span> <span class="pp">| ---</span> <span class="pp">| ---</span> <span class="pp">| ---</span> <span class="pp">| ---</span> <span class="pp">| ----------------------</span> <span class="pp">| -----</span> <span class="pp">| --------------</span> <span class="pp">|</span></span>
-<span id="cb1-800"><a href="#cb1-800"></a><span class="pp">|</span> 0   <span class="pp">|</span> 0   <span class="pp">|</span> 1   <span class="pp">|</span> 1   <span class="pp">|</span> 0   <span class="pp">|</span>                        <span class="pp">|</span>       <span class="pp">|</span>                <span class="pp">|</span></span>
-<span id="cb1-801"><a href="#cb1-801"></a><span class="pp">|</span>     <span class="pp">|</span>     <span class="pp">|</span>     <span class="pp">|</span>     <span class="pp">|</span>     <span class="pp">|</span> Additionally, define 𝐴 <span class="pp">|</span> and 𝐵 <span class="pp">|</span> as the left    <span class="pp">|</span></span>
-<span id="cb1-802"><a href="#cb1-802"></a><span class="pp">|</span> 1   <span class="pp">|</span> 0   <span class="pp">|</span> 0   <span class="pp">|</span> 0   <span class="pp">|</span> 1   <span class="pp">|</span>                        <span class="pp">|</span>       <span class="pp">|</span>                <span class="pp">|</span></span>
-<span id="cb1-803"><a href="#cb1-803"></a><span class="pp">|</span>     <span class="pp">|</span>     <span class="pp">|</span>     <span class="pp">|</span>     <span class="pp">|</span>     <span class="pp">|</span>                        <span class="pp">|</span> 1     <span class="pp">|</span> 1              <span class="pp">|</span></span>
-<span id="cb1-804"><a href="#cb1-804"></a><span class="pp">|</span> 1   <span class="pp">|</span> 0   <span class="pp">|</span> 1   <span class="pp">|</span> 0   <span class="pp">|</span> 0   <span class="pp">|</span> bits of A and B, and 𝐴 <span class="pp">|</span> and 𝐵 <span class="pp">|</span>  as the right  <span class="pp">|</span></span>
-<span id="cb1-805"><a href="#cb1-805"></a><span class="pp">|</span>     <span class="pp">|</span>     <span class="pp">|</span>     <span class="pp">|</span>     <span class="pp">|</span>     <span class="pp">|</span>                        <span class="pp">|</span> 0     <span class="pp">|</span> 0              <span class="pp">|</span></span>
-<span id="cb1-806"><a href="#cb1-806"></a>bits.</span>
-<span id="cb1-807"><a href="#cb1-807"></a><span class="pp">|</span> 1   <span class="pp">|</span> 0   <span class="pp">|</span> 0   <span class="pp">|</span> 1   <span class="pp">|</span> 1   <span class="pp">|</span>     <span class="pp">|</span>     <span class="pp">|</span>     <span class="pp">|</span></span>
-<span id="cb1-808"><a href="#cb1-808"></a><span class="pp">| ---</span> <span class="pp">| ---</span> <span class="pp">| ---</span> <span class="pp">| ---</span> <span class="pp">| ---</span> <span class="pp">| ---</span> <span class="pp">| ---</span> <span class="pp">| ---</span> <span class="pp">|</span></span>
-<span id="cb1-809"><a href="#cb1-809"></a><span class="pp">|</span> 1   <span class="pp">|</span> 0   <span class="pp">|</span> 1   <span class="pp">|</span> 1   <span class="pp">|</span> 0   <span class="pp">|</span>     <span class="pp">|</span>     <span class="pp">|</span>     <span class="pp">|</span></span>
-<span id="cb1-810"><a href="#cb1-810"></a><span class="pp">|</span> 0   <span class="pp">|</span> 1   <span class="pp">|</span> 0   <span class="pp">|</span> 0   <span class="pp">|</span> 1   <span class="pp">|</span>     <span class="pp">|</span>     <span class="pp">|</span>     <span class="pp">|</span></span>
-<span id="cb1-811"><a href="#cb1-811"></a><span class="pp">|</span> 0   <span class="pp">|</span> 1   <span class="pp">|</span> 1   <span class="pp">|</span> 0   <span class="pp">|</span> 0   <span class="pp">|</span>     <span class="pp">|</span>     <span class="pp">|</span>     <span class="pp">|</span></span>
-<span id="cb1-812"><a href="#cb1-812"></a><span class="pp">|</span> 0   <span class="pp">|</span> 1   <span class="pp">|</span> 0   <span class="pp">|</span> 1   <span class="pp">|</span> 0   <span class="pp">|</span>     <span class="pp">|</span>     <span class="pp">|</span>     <span class="pp">|</span></span>
-<span id="cb1-813"><a href="#cb1-813"></a><span class="pp">|</span> 0   <span class="pp">|</span> 1   <span class="pp">|</span> 1   <span class="pp">|</span> 1   <span class="pp">|</span> 0   <span class="pp">|</span>     <span class="pp">|</span>     <span class="pp">|</span>     <span class="pp">|</span></span>
-<span id="cb1-814"><a href="#cb1-814"></a><span class="pp">|</span> 1   <span class="pp">|</span> 1   <span class="pp">|</span> 0   <span class="pp">|</span> 0   <span class="pp">|</span> 1   <span class="pp">|</span>     <span class="pp">|</span>     <span class="pp">|</span>     <span class="pp">|</span></span>
-<span id="cb1-815"><a href="#cb1-815"></a><span class="pp">|</span> 1   <span class="pp">|</span> 1   <span class="pp">|</span> 1   <span class="pp">|</span> 0   <span class="pp">|</span> 1   <span class="pp">|</span>     <span class="pp">|</span>     <span class="pp">|</span>     <span class="pp">|</span></span>
-<span id="cb1-816"><a href="#cb1-816"></a>Is the simplest possible form??</span>
-<span id="cb1-817"><a href="#cb1-817"></a><span class="pp">|</span> 1   <span class="pp">|</span> 1   <span class="pp">|</span> 0   <span class="pp">|</span> 1   <span class="pp">|</span> 1   <span class="pp">|</span>     <span class="pp">|</span>     <span class="pp">|</span>     <span class="pp">|</span></span>
-<span id="cb1-818"><a href="#cb1-818"></a><span class="pp">| ---</span> <span class="pp">| ---</span> <span class="pp">| ---</span> <span class="pp">| ---</span> <span class="pp">| ---</span> <span class="pp">| ---</span> <span class="pp">| ---</span> <span class="pp">| ---</span> <span class="pp">|</span></span>
-<span id="cb1-819"><a href="#cb1-819"></a><span class="pp">|</span> 1   <span class="pp">|</span> 1   <span class="pp">|</span> 1   <span class="pp">|</span> 1   <span class="pp">|</span> 0   <span class="pp">|</span>     <span class="pp">|</span>     <span class="pp">|</span>     <span class="pp">|</span></span>
-<span id="cb1-820"><a href="#cb1-820"></a></span>
-<span id="cb1-821"><a href="#cb1-821"></a><span class="fu">## Simplify?</span></span>
-<span id="cb1-822"><a href="#cb1-822"></a></span>
-<span id="cb1-823"><a href="#cb1-823"></a></span>
-<span id="cb1-824"><a href="#cb1-824"></a><span class="fu">## Our Problem from Earlier</span></span>
-<span id="cb1-825"><a href="#cb1-825"></a></span>
-<span id="cb1-826"><a href="#cb1-826"></a><span class="pp">|</span> A   <span class="pp">|</span> A   <span class="pp">|</span> B   <span class="pp">|</span> B   <span class="pp">|</span> Y   <span class="pp">|</span>     <span class="pp">|</span>     <span class="pp">|</span>     <span class="pp">|</span></span>
-<span id="cb1-827"><a href="#cb1-827"></a><span class="pp">| ---</span> <span class="pp">| ---</span> <span class="pp">| ---</span> <span class="pp">| ---</span> <span class="pp">| ---</span> <span class="pp">| ---</span> <span class="pp">| ---</span> <span class="pp">| ---</span> <span class="pp">|</span></span>
-<span id="cb1-828"><a href="#cb1-828"></a><span class="pp">|</span> 1   <span class="pp">|</span> 0   <span class="pp">|</span> 1   <span class="pp">|</span> 0   <span class="pp">|</span>     <span class="pp">|</span>     <span class="pp">|</span>     <span class="pp">|</span>     <span class="pp">|</span></span>
-<span id="cb1-829"><a href="#cb1-829"></a>I want to build a circuit that will output 1 if</span>
-<span id="cb1-830"><a href="#cb1-830"></a><span class="pp">|</span> 0   <span class="pp">|</span> 0   <span class="pp">|</span> 0   <span class="pp">|</span> 0   <span class="pp">|</span> 0   <span class="pp">|</span>     <span class="pp">|</span>     <span class="pp">|</span>     <span class="pp">|</span></span>
-<span id="cb1-831"><a href="#cb1-831"></a><span class="pp">| ---</span> <span class="pp">| ---</span> <span class="pp">| ---</span> <span class="pp">| ---</span> <span class="pp">| ---</span> <span class="pp">| ---</span> <span class="pp">| ---</span> <span class="pp">| ---</span> <span class="pp">|</span></span>
-<span id="cb1-832"><a href="#cb1-832"></a>A &gt; B, and 0 if A &lt;= B. A and B are both</span>
-<span id="cb1-833"><a href="#cb1-833"></a><span class="pp">|</span> 0   <span class="pp">|</span> 0   <span class="pp">|</span> 1   <span class="pp">|</span> 0   <span class="pp">|</span> 0   <span class="pp">|</span>     <span class="pp">|</span>     <span class="pp">|</span>     <span class="pp">|</span></span>
-<span id="cb1-834"><a href="#cb1-834"></a><span class="pp">| ---</span> <span class="pp">| ---</span> <span class="pp">| ---</span> <span class="pp">| ---</span> <span class="pp">| ---</span> <span class="pp">| ---</span> <span class="pp">| ---</span> <span class="pp">| ---</span> <span class="pp">|</span></span>
-<span id="cb1-835"><a href="#cb1-835"></a>two-bit unsigned numbers.</span>
-<span id="cb1-836"><a href="#cb1-836"></a><span class="pp">|</span> 0   <span class="pp">|</span> 0   <span class="pp">|</span> 0   <span class="pp">|</span> 1   <span class="pp">|</span> 0   <span class="pp">|</span>                        <span class="pp">|</span>       <span class="pp">|</span>                <span class="pp">|</span></span>
-<span id="cb1-837"><a href="#cb1-837"></a><span class="pp">| ---</span> <span class="pp">| ---</span> <span class="pp">| ---</span> <span class="pp">| ---</span> <span class="pp">| ---</span> <span class="pp">| ----------------------</span> <span class="pp">| -----</span> <span class="pp">| --------------</span> <span class="pp">|</span></span>
-<span id="cb1-838"><a href="#cb1-838"></a><span class="pp">|</span> 0   <span class="pp">|</span> 0   <span class="pp">|</span> 1   <span class="pp">|</span> 1   <span class="pp">|</span> 0   <span class="pp">|</span>                        <span class="pp">|</span>       <span class="pp">|</span>                <span class="pp">|</span></span>
-<span id="cb1-839"><a href="#cb1-839"></a><span class="pp">|</span>     <span class="pp">|</span>     <span class="pp">|</span>     <span class="pp">|</span>     <span class="pp">|</span>     <span class="pp">|</span> Additionally, define 𝐴 <span class="pp">|</span> and 𝐵 <span class="pp">|</span> as the left    <span class="pp">|</span></span>
-<span id="cb1-840"><a href="#cb1-840"></a><span class="pp">|</span> 1   <span class="pp">|</span> 0   <span class="pp">|</span> 0   <span class="pp">|</span> 0   <span class="pp">|</span> 1   <span class="pp">|</span>                        <span class="pp">|</span>       <span class="pp">|</span>                <span class="pp">|</span></span>
-<span id="cb1-841"><a href="#cb1-841"></a><span class="pp">|</span>     <span class="pp">|</span>     <span class="pp">|</span>     <span class="pp">|</span>     <span class="pp">|</span>     <span class="pp">|</span>                        <span class="pp">|</span> 1     <span class="pp">|</span> 1              <span class="pp">|</span></span>
-<span id="cb1-842"><a href="#cb1-842"></a><span class="pp">|</span> 1   <span class="pp">|</span> 0   <span class="pp">|</span> 1   <span class="pp">|</span> 0   <span class="pp">|</span> 0   <span class="pp">|</span> bits of A and B, and 𝐴 <span class="pp">|</span> and 𝐵 <span class="pp">|</span>  as the right  <span class="pp">|</span></span>
-<span id="cb1-843"><a href="#cb1-843"></a><span class="pp">|</span>     <span class="pp">|</span>     <span class="pp">|</span>     <span class="pp">|</span>     <span class="pp">|</span>     <span class="pp">|</span>                        <span class="pp">|</span> 0     <span class="pp">|</span> 0              <span class="pp">|</span></span>
-<span id="cb1-844"><a href="#cb1-844"></a>bits.</span>
-<span id="cb1-845"><a href="#cb1-845"></a><span class="pp">|</span> 1   <span class="pp">|</span> 0   <span class="pp">|</span> 0   <span class="pp">|</span> 1   <span class="pp">|</span> 1   <span class="pp">|</span>     <span class="pp">|</span>     <span class="pp">|</span>     <span class="pp">|</span></span>
-<span id="cb1-846"><a href="#cb1-846"></a><span class="pp">| ---</span> <span class="pp">| ---</span> <span class="pp">| ---</span> <span class="pp">| ---</span> <span class="pp">| ---</span> <span class="pp">| ---</span> <span class="pp">| ---</span> <span class="pp">| ---</span> <span class="pp">|</span></span>
-<span id="cb1-847"><a href="#cb1-847"></a><span class="pp">|</span> 1   <span class="pp">|</span> 0   <span class="pp">|</span> 1   <span class="pp">|</span> 1   <span class="pp">|</span> 0   <span class="pp">|</span>     <span class="pp">|</span>     <span class="pp">|</span>     <span class="pp">|</span></span>
-<span id="cb1-848"><a href="#cb1-848"></a><span class="pp">|</span> 0   <span class="pp">|</span> 1   <span class="pp">|</span> 0   <span class="pp">|</span> 0   <span class="pp">|</span> 1   <span class="pp">|</span>     <span class="pp">|</span>     <span class="pp">|</span>     <span class="pp">|</span></span>
-<span id="cb1-849"><a href="#cb1-849"></a><span class="pp">|</span> 0   <span class="pp">|</span> 1   <span class="pp">|</span> 1   <span class="pp">|</span> 0   <span class="pp">|</span> 1   <span class="pp">|</span>     <span class="pp">|</span>     <span class="pp">|</span>     <span class="pp">|</span></span>
-<span id="cb1-850"><a href="#cb1-850"></a><span class="pp">|</span> 0   <span class="pp">|</span> 1   <span class="pp">|</span> 0   <span class="pp">|</span> 1   <span class="pp">|</span> 0   <span class="pp">|</span>     <span class="pp">|</span>     <span class="pp">|</span>     <span class="pp">|</span></span>
-<span id="cb1-851"><a href="#cb1-851"></a><span class="pp">|</span> 0   <span class="pp">|</span> 1   <span class="pp">|</span> 1   <span class="pp">|</span> 1   <span class="pp">|</span> 0   <span class="pp">|</span>     <span class="pp">|</span>     <span class="pp">|</span>     <span class="pp">|</span></span>
-<span id="cb1-852"><a href="#cb1-852"></a><span class="pp">|</span> 1   <span class="pp">|</span> 1   <span class="pp">|</span> 0   <span class="pp">|</span> 0   <span class="pp">|</span> 1   <span class="pp">|</span>     <span class="pp">|</span>     <span class="pp">|</span>     <span class="pp">|</span></span>
-<span id="cb1-853"><a href="#cb1-853"></a><span class="pp">|</span> 1   <span class="pp">|</span> 1   <span class="pp">|</span> 1   <span class="pp">|</span> 0   <span class="pp">|</span> 1   <span class="pp">|</span>     <span class="pp">|</span>     <span class="pp">|</span>     <span class="pp">|</span></span>
-<span id="cb1-854"><a href="#cb1-854"></a><span class="pp">|</span> 1   <span class="pp">|</span> 1   <span class="pp">|</span> 0   <span class="pp">|</span> 1   <span class="pp">|</span> 1   <span class="pp">|</span>     <span class="pp">|</span>     <span class="pp">|</span>     <span class="pp">|</span></span>
-<span id="cb1-855"><a href="#cb1-855"></a><span class="pp">|</span> 1   <span class="pp">|</span> 1   <span class="pp">|</span> 1   <span class="pp">|</span> 1   <span class="pp">|</span> 0   <span class="pp">|</span>     <span class="pp">|</span>     <span class="pp">|</span>     <span class="pp">|</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button" data-in-quarto-modal=""><i class="bi"></i></button></div>
+<span id="cb1-595"><a href="#cb1-595"></a>| Name         | OR Form       | AND Form      |</span>
+<span id="cb1-596"><a href="#cb1-596"></a>| --------     | ------------- | ------------- |</span>
+<span id="cb1-597"><a href="#cb1-597"></a>| Identity     | $A + 0 = A$  | $A \times 1 = A$|</span>
+<span id="cb1-598"><a href="#cb1-598"></a>| Null         | $A + 1 = 1$  | $A \times 0 = 0$|</span>
+<span id="cb1-599"><a href="#cb1-599"></a>| Idempotent   | $A + A  = A$  | $A \times A = A$|</span>
+<span id="cb1-600"><a href="#cb1-600"></a>| Complement   | $A + \overline{A} = 1$  | $A \times \overline{A} = 0$|</span>
+<span id="cb1-601"><a href="#cb1-601"></a>| Commutative  | $A + B = B + A$  | $A \times B = B \times A$|</span>
+<span id="cb1-602"><a href="#cb1-602"></a>| Associative  | $(A + B) + C = A + (B + C)$ | $(A \times B) \times C = A \times (B \times C)$| </span>
+<span id="cb1-603"><a href="#cb1-603"></a>| Distributive |  $A \times (B + C) = (A \times B) + (A \times C)$ | $A + (B \times C) = (A + B) \times (A + C)$ |</span>
+<span id="cb1-604"><a href="#cb1-604"></a>| De Morgan’s |     $\overline{A+B} = \overline{A}  \times \overline{B}$ |  $\overline{A}  \times \overline{B} = \overline{A+B}$ |</span>
+<span id="cb1-605"><a href="#cb1-605"></a></span>
+<span id="cb1-606"><a href="#cb1-606"></a><span class="fu">## Practice</span></span>
+<span id="cb1-607"><a href="#cb1-607"></a></span>
+<span id="cb1-608"><a href="#cb1-608"></a>Using the laws that you have just learned, simplify the following Boolean expression:</span>
+<span id="cb1-609"><a href="#cb1-609"></a></span>
+<span id="cb1-610"><a href="#cb1-610"></a>$$</span>
+<span id="cb1-611"><a href="#cb1-611"></a>A \times (A + B)</span>
+<span id="cb1-612"><a href="#cb1-612"></a>$$</span>
+<span id="cb1-613"><a href="#cb1-613"></a></span>
+<span id="cb1-614"><a href="#cb1-614"></a><span class="fu">## Number of Transistors</span></span>
+<span id="cb1-615"><a href="#cb1-615"></a></span>
+<span id="cb1-616"><a href="#cb1-616"></a>&lt;details&gt;</span>
+<span id="cb1-617"><a href="#cb1-617"></a></span>
+<span id="cb1-618"><a href="#cb1-618"></a>$$</span>
+<span id="cb1-619"><a href="#cb1-619"></a>A \times (A + B) = A</span>
+<span id="cb1-620"><a href="#cb1-620"></a>$$</span>
+<span id="cb1-621"><a href="#cb1-621"></a></span>
+<span id="cb1-622"><a href="#cb1-622"></a>| Original | Simplified |</span>
+<span id="cb1-623"><a href="#cb1-623"></a>|-|-|</span>
+<span id="cb1-624"><a href="#cb1-624"></a>| 1 by AND (6) | No AND |</span>
+<span id="cb1-625"><a href="#cb1-625"></a>| 1 by OR (6) | No OR |</span>
+<span id="cb1-626"><a href="#cb1-626"></a>| 12 total | 0 total |</span>
+<span id="cb1-627"><a href="#cb1-627"></a></span>
+<span id="cb1-628"><a href="#cb1-628"></a>&lt;/details&gt;</span></code><button title="Copy to Clipboard" class="code-copy-button" data-in-quarto-modal=""><i class="bi"></i></button></pre></div>
 </div></div></div></div></div>
 </div> <!-- /content -->
 
